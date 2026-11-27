@@ -13,11 +13,11 @@ MonoBehaviour:
   m_Name: Gilbert Ullakko
   m_EditorClassIdentifier: Assembly-CSharp::GuestData
   characterName: Gilbert Ullakko
-  region: {fileID: 11400000, guid: f921205a827214d19af1e524076bc2fb, type: 2}
+  region: {fileID: 11400000, guid: c7cfc26c41295f149918af0c76bd964a, type: 2}
   weapon: {fileID: 0}
   work: {fileID: 11400000, guid: 11d2049202bff4aff948062d63b7b43b, type: 2}
-  invitationExpDate: 
-  workLicense: 
+  invitationExpDate: 16.June
+  workLicense: Licenced
   photo: {fileID: 0}
   weaponCertificate: 
   dialogue: 

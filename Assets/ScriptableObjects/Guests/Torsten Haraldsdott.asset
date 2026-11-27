@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 153678f160cad4b9fb3e276c6f124040, type: 3}
+  m_Name: Torsten Haraldsdott
+  m_EditorClassIdentifier: Assembly-CSharp::GuestData
+  characterName: Torsten Haraldsdott
+  region: {fileID: 11400000, guid: 879b5e9d2da63ae46b39cae674e0547f, type: 2}
+  weapon: {fileID: 11400000, guid: 9a5d87d05828a2944b886f1d62a79270, type: 2}
+  work: {fileID: 11400000, guid: 3dc44f5e74ca5654f9534c099ab17076, type: 2}
+  invitationExpDate: 15.June
+  workLicense: 
+  photo: {fileID: 0}
+  weaponCertificate: No certificate
+  dialogue: 

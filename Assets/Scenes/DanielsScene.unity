@@ -337,6 +337,10 @@ MonoBehaviour:
     RefIds:
     - rid: -2
       type: {class: , ns: , asm: }
+    - rid: 2504973985647427594
+      type: {class: 'Provider2DCache`1[[UnityEngine.Rendering.Universal.Light2DProvider, Unity.RenderPipelines.Universal.2D.Runtime]]', ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+      data:
+        m_Cache: []
     - rid: 6965727638369861721
       type: {class: Light2DProviderSources, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data:
@@ -344,7 +348,7 @@ MonoBehaviour:
         m_SelectedSource:
           rid: -2
         m_Provider2DCache:
-          rid: -2
+          rid: 2504973985647427594
 --- !u!4 &619394802
 Transform:
   m_ObjectHideFlags: 0
@@ -507,7 +511,7 @@ MonoBehaviour:
   - characterName: Bellatrix Grimwald
     region: Darkwyn
     weapon: Sword
-    work: Knight/Dame
+    work: Knight
     invitationExpDate: 21.June
     workLicense: Licensed
     photo: 
@@ -542,7 +546,7 @@ MonoBehaviour:
     dialogue: 
   - characterName: George Guard
     region: Eldermere
-    weapon: Rusty Sword
+    weapon: Sword
     work: Knight
     invitationExpDate: 21.June
     workLicense: Licensed
@@ -585,7 +589,7 @@ MonoBehaviour:
     photo: 
     weaponCertificate: 
     dialogue: 
-  - characterName: LowKi Breaveheart
+  - characterName: LowKi Braveheart
     region: Eldermere
     weapon: Stick
     work: Tambourine
@@ -801,7 +805,6 @@ MonoBehaviour:
     photo: 
     weaponCertificate: Verificated
     dialogue: 
-  allschedules: []
   todayscharacters:
   - characterName: 
     region: 

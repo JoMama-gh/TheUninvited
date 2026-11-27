@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 153678f160cad4b9fb3e276c6f124040, type: 3}
+  m_Name: Ophelia Nightgale
+  m_EditorClassIdentifier: Assembly-CSharp::GuestData
+  characterName: Ophelia Nightgale
+  region: {fileID: 11400000, guid: b6c7752f007a7a64fbfc07fe37bee97d, type: 2}
+  weapon: {fileID: 0}
+  work: {fileID: 11400000, guid: c8967a68d1ad9344294a8b6edd6aeadd, type: 2}
+  invitationExpDate: 16.June
+  workLicense: 
+  photo: {fileID: 0}
+  weaponCertificate: 
+  dialogue: 
