@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 153678f160cad4b9fb3e276c6f124040, type: 3}
+  m_Name: Gilbert Ullakko
+  m_EditorClassIdentifier: Assembly-CSharp::GuestData
+  characterName: Gilbert Ullakko
+  region: {fileID: 11400000, guid: f921205a827214d19af1e524076bc2fb, type: 2}
+  weapon: {fileID: 0}
+  work: {fileID: 11400000, guid: 11d2049202bff4aff948062d63b7b43b, type: 2}
+  invitationExpDate: 
+  workLicense: 
+  photo: {fileID: 0}
+  weaponCertificate: 
+  dialogue: 

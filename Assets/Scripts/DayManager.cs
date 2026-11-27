@@ -8,7 +8,7 @@ public class daymanager : MonoBehaviour
     public List<CharacterData> allcharacters;
 
     [Header("päiväkohtaiset nimilistat")]
-    public List<DailySchedule> allschedules;
+    //public List<DailySchedule> allschedules;
 
     // tässä listassa ovat vain tänään paikalla olevat henkilöt tietoineen
     [Header("tämän päivän aktiiviset henkilöt (vain luku)")]
@@ -16,54 +16,54 @@ public class daymanager : MonoBehaviour
 
     private int currentday = 1;
 
-    void Start()
-    {
-        startday(currentday);
-    }
-
-    public void nextday()
-    {
-        currentday++;
-        startday(currentday);
-    }
-
-    public void startday(int day)
-    {
+    // void Start()
+    // {
+    //     startday(currentday);
+    // }
+    //
+    // public void nextday()
+    // {
+    //     currentday++;
+    //     startday(currentday);
+    // }
+    //
+    // public void startday(int day)
+    // {
         // 1. tyhjennä edellisen päivän lista
-        todayscharacters.Clear();
+       // todayscharacters.Clear();
 
         // 2. etsi tämän päivän nimilista
-        DailySchedule todayschedule = allschedules.Find(s => s.dayNumber == day);
+        //DailySchedule todayschedule = allschedules.Find(s => s.dayNumber == day);
 
         // 3. etsi nimeä vastaavat tiedot ja lisää ne tämän päivän listaan
-        if (todayschedule != null)
-        {
-            foreach (string nametofind in todayschedule.arrivingNames)
-            {
-                CharacterData foundperson = allcharacters.Find(c =>
-                    c.characterName.Equals(nametofind.Trim(), System.StringComparison.OrdinalIgnoreCase));
-
-                if (foundperson != null)
-                {
-                    todayscharacters.Add(foundperson);
-                }
-                else
-                {
-                    Debug.LogWarning($"henkilöä '{nametofind}' ei löytynyt tietokannasta!");
-                }
-            }
-        }
-
-        // testitulostus console-ikkunaan, jotta näet järjestelmän toimivan
-        printtodayscharacters();
-    }
-
-    void printtodayscharacters()
-    {
-        Debug.Log($"--- päivä {currentday} ---");
-        foreach (CharacterData person in todayscharacters)
-        {
-            Debug.Log($"nimi: {person.characterName}, ammatti: {person.region}, viesti: {person.dialogue}");
-        }
-    }
+    //     if (todayschedule != null)
+    //     {
+    //         foreach (string nametofind in todayschedule.arrivingNames)
+    //         {
+    //             CharacterData foundperson = allcharacters.Find(c =>
+    //                 c.characterName.Equals(nametofind.Trim(), System.StringComparison.OrdinalIgnoreCase));
+    //
+    //             if (foundperson != null)
+    //             {
+    //                 todayscharacters.Add(foundperson);
+    //             }
+    //             else
+    //             {
+    //                 Debug.LogWarning($"henkilöä '{nametofind}' ei löytynyt tietokannasta!");
+    //             }
+    //         }
+    //     }
+    //
+    //     // testitulostus console-ikkunaan, jotta näet järjestelmän toimivan
+    //     printtodayscharacters();
+    // }
+    //
+    // void printtodayscharacters()
+    // {
+    //     Debug.Log($"--- päivä {currentday} ---");
+    //     foreach (CharacterData person in todayscharacters)
+    //     {
+    //         Debug.Log($"nimi: {person.characterName}, ammatti: {person.region}, viesti: {person.dialogue}");
+    //     }
+    // }
 }

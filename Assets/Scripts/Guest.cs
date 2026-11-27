@@ -8,6 +8,6 @@ public class Guest : MonoBehaviour {
         RefreshUI();
     }
     public void RefreshUI() {
-        bodySprite.sprite = data.spriteMain;
+        //bodySprite.sprite = data.spriteMain;
     }
 }

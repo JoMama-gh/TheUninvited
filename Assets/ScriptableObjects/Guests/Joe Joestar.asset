@@ -10,8 +10,14 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 153678f160cad4b9fb3e276c6f124040, type: 3}
-  m_Name: TestGuest
+  m_Name: Joe Joestar
   m_EditorClassIdentifier: Assembly-CSharp::GuestData
-  name: Joe
-  region: Kingsfield
-  spriteMain: {fileID: 2544839637854227290, guid: e47a9aee7bae12449b80fcb902614951, type: 3}
+  characterName: Henry Wycliffe
+  region: {fileID: 11400000, guid: 422100488d9c941e3bbf4b9e1e84a07a, type: 2}
+  weapon: {fileID: 11400000, guid: f3493284855ddea4a89f2d7fc8dfaeec, type: 2}
+  work: {fileID: 11400000, guid: 1c2b1bc8d90954ae58fdca03cd6a2a03, type: 2}
+  invitationExpDate: 
+  workLicense: 
+  photo: {fileID: 0}
+  weaponCertificate: 
+  dialogue: 
