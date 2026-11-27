@@ -97,73 +97,7 @@ ScriptedImporter:
     spritePosition: {x: 0, y: 0}
   multiSpriteImportData: []
   layeredSpriteImportData:
-  - name: Layer 6
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    customData: 
-    rect:
-      serializedVersion: 2
-      x: 4
-      y: 637
-      width: 1000
-      height: 263
-    spriteID: 759892e0cf1d36443a94920512e82e75
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 4, y: 637}
-    spritePosition: {x: 0, y: 0}
-  - name: Layer 5
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    customData: 
-    rect:
-      serializedVersion: 2
-      x: 4
-      y: 359
-      width: 1000
-      height: 270
-    spriteID: 1cd4c199fa876f249aa84befc1977ec3
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 4, y: 359}
-    spritePosition: {x: 0, y: 77}
-  - name: Table Shading
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    customData: 
-    rect:
-      serializedVersion: 2
-      x: 4
-      y: 908
-      width: 1000
-      height: 95
-    spriteID: cff6dd62bc3d01148920a47df3a76f7a
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 4, y: 908}
-    spritePosition: {x: 0, y: 0}
-  - name: Desk Flatcolors
+  - name: Layer 4
     originalName: 
     pivot: {x: 0.5, y: 0.5}
     alignment: 0
@@ -174,8 +108,8 @@ ScriptedImporter:
       x: 4
       y: 4
       width: 1000
-      height: 347
-    spriteID: 81fedc749e8a5e0408cd04009b560852
+      height: 1150
+    spriteID: e3b8012f320538648a1cc338942a1800
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -185,6 +119,160 @@ ScriptedImporter:
     tessellationDetail: 0
     uvTransform: {x: 4, y: 4}
     spritePosition: {x: 0, y: 0}
+  - name: Main Lineart
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 2083
+      width: 1000
+      height: 912
+    spriteID: f0e56a29ec65f844c8789646596c001b
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 2083}
+    spritePosition: {x: 0, y: 238}
+  - name: Arch Highlights
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1012
+      y: 918
+      width: 999
+      height: 748
+    spriteID: 3341d388c4a8d874e9cd82fdef176c2f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1012, y: 918}
+    spritePosition: {x: 0, y: 336}
+  - name: Arch Shading
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1012
+      y: 2492
+      width: 816
+      height: 815
+    spriteID: f01220dea76e5c740ab7bbf763e65cc8
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1012, y: 2492}
+    spritePosition: {x: 92, y: 313}
+  - name: Arch Flatcolors
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1012
+      y: 1674
+      width: 824
+      height: 810
+    spriteID: a004f7d72d634e94c8174a4cbcfd7052
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1012, y: 1674}
+    spritePosition: {x: 88, y: 313}
+  - name: Stone Shading
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 1162
+      width: 1000
+      height: 913
+    spriteID: f072b51850656f14696aed632cd3e76b
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 1162}
+    spritePosition: {x: 0, y: 237}
+  - name: Stone Whites
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 3003
+      width: 1000
+      height: 909
+    spriteID: 5ac8c31184251d046b7c41ed8483b85f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 3003}
+    spritePosition: {x: 0, y: 241}
+  - name: Stone Flatcolors
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1012
+      y: 4
+      width: 1000
+      height: 906
+    spriteID: 022fcac9aef083242b30b762050ac56c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1012, y: 4}
+    spritePosition: {x: 0, y: 244}
   spriteImportData: []
   rigSpriteImportData: []
   sharedRigSpriteImportData: []
@@ -241,26 +329,26 @@ ScriptedImporter:
     mosaicPosition: {x: 0, y: 0}
     flatten: 0
     isImported: 0
-    isVisible: 0
+    isVisible: 1
   - name: Layer 4
-    spriteName: 
+    spriteName: Layer 4
     isGroup: 0
     parentIndex: 0
     spriteID: e3b8012f320538648a1cc338942a1800
     layerID: 76
-    mosaicPosition: {x: 0, y: 0}
+    mosaicPosition: {x: 4, y: 4}
     flatten: 0
-    isImported: 0
+    isImported: 1
     isVisible: 1
   - name: Main Lineart
-    spriteName: 
+    spriteName: Main Lineart
     isGroup: 0
     parentIndex: 0
     spriteID: f0e56a29ec65f844c8789646596c001b
     layerID: 75
-    mosaicPosition: {x: 0, y: 0}
+    mosaicPosition: {x: 4, y: 2083}
     flatten: 0
-    isImported: 0
+    isImported: 1
     isVisible: 1
   - name: Arch
     spriteName: 
@@ -273,34 +361,34 @@ ScriptedImporter:
     isImported: 0
     isVisible: 1
   - name: Arch Highlights
-    spriteName: 
+    spriteName: Arch Highlights
     isGroup: 0
     parentIndex: 3
     spriteID: 3341d388c4a8d874e9cd82fdef176c2f
     layerID: 73
-    mosaicPosition: {x: 0, y: 0}
+    mosaicPosition: {x: 1012, y: 918}
     flatten: 0
-    isImported: 0
+    isImported: 1
     isVisible: 1
   - name: Arch Shading
-    spriteName: 
+    spriteName: Arch Shading
     isGroup: 0
     parentIndex: 3
     spriteID: f01220dea76e5c740ab7bbf763e65cc8
     layerID: 72
-    mosaicPosition: {x: 0, y: 0}
+    mosaicPosition: {x: 1012, y: 2492}
     flatten: 0
-    isImported: 0
+    isImported: 1
     isVisible: 1
   - name: Arch Flatcolors
-    spriteName: 
+    spriteName: Arch Flatcolors
     isGroup: 0
     parentIndex: 3
     spriteID: a004f7d72d634e94c8174a4cbcfd7052
     layerID: 71
-    mosaicPosition: {x: 0, y: 0}
+    mosaicPosition: {x: 1012, y: 1674}
     flatten: 0
-    isImported: 0
+    isImported: 1
     isVisible: 1
   - name: Stone
     spriteName: 
@@ -313,34 +401,34 @@ ScriptedImporter:
     isImported: 0
     isVisible: 1
   - name: Stone Shading
-    spriteName: 
+    spriteName: Stone Shading
     isGroup: 0
     parentIndex: 7
     spriteID: f072b51850656f14696aed632cd3e76b
     layerID: 68
-    mosaicPosition: {x: 0, y: 0}
+    mosaicPosition: {x: 4, y: 1162}
     flatten: 0
-    isImported: 0
+    isImported: 1
     isVisible: 1
   - name: Stone Whites
-    spriteName: 
+    spriteName: Stone Whites
     isGroup: 0
     parentIndex: 7
     spriteID: 5ac8c31184251d046b7c41ed8483b85f
     layerID: 67
-    mosaicPosition: {x: 0, y: 0}
+    mosaicPosition: {x: 4, y: 3003}
     flatten: 0
-    isImported: 0
+    isImported: 1
     isVisible: 1
   - name: Stone Flatcolors
-    spriteName: 
+    spriteName: Stone Flatcolors
     isGroup: 0
     parentIndex: 7
     spriteID: 022fcac9aef083242b30b762050ac56c
     layerID: 66
-    mosaicPosition: {x: 0, y: 0}
+    mosaicPosition: {x: 1012, y: 4}
     flatten: 0
-    isImported: 0
+    isImported: 1
     isVisible: 1
   - name: Desk
     spriteName: 
@@ -351,7 +439,7 @@ ScriptedImporter:
     mosaicPosition: {x: 0, y: 0}
     flatten: 0
     isImported: 0
-    isVisible: 1
+    isVisible: 0
   - name: Table Shading
     spriteName: 
     isGroup: 0
@@ -381,16 +469,16 @@ ScriptedImporter:
     mosaicPosition: {x: 0, y: 0}
     flatten: 0
     isImported: 0
-    isVisible: 1
+    isVisible: 0
   - name: Layer 6
     spriteName: Layer 6
     isGroup: 0
     parentIndex: 14
     spriteID: 759892e0cf1d36443a94920512e82e75
     layerID: 87
-    mosaicPosition: {x: 4, y: 637}
+    mosaicPosition: {x: 4, y: 1285}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: Layer 5
     spriteName: Layer 5
@@ -398,9 +486,9 @@ ScriptedImporter:
     parentIndex: 14
     spriteID: 1cd4c199fa876f249aa84befc1977ec3
     layerID: 86
-    mosaicPosition: {x: 4, y: 359}
+    mosaicPosition: {x: 1012, y: 930}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: Table Shading
     spriteName: Table Shading
@@ -408,9 +496,9 @@ ScriptedImporter:
     parentIndex: 14
     spriteID: cff6dd62bc3d01148920a47df3a76f7a
     layerID: 82
-    mosaicPosition: {x: 4, y: 908}
+    mosaicPosition: {x: 1012, y: 1285}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: Desk Flatcolors
     spriteName: Desk Flatcolors
@@ -418,9 +506,9 @@ ScriptedImporter:
     parentIndex: 14
     spriteID: 81fedc749e8a5e0408cd04009b560852
     layerID: 81
-    mosaicPosition: {x: 4, y: 4}
+    mosaicPosition: {x: 4, y: 930}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: Desk
     spriteName: 
@@ -481,7 +569,7 @@ ScriptedImporter:
     mosaicPosition: {x: 0, y: 0}
     flatten: 0
     isImported: 0
-    isVisible: 1
+    isVisible: 0
   - name: Arch
     spriteName: 
     isGroup: 1
@@ -491,7 +579,7 @@ ScriptedImporter:
     mosaicPosition: {x: 0, y: 0}
     flatten: 0
     isImported: 0
-    isVisible: 0
+    isVisible: 1
   - name: Arch Highlights
     spriteName: Arch Highlights
     isGroup: 0
@@ -531,7 +619,7 @@ ScriptedImporter:
     mosaicPosition: {x: 0, y: 0}
     flatten: 0
     isImported: 0
-    isVisible: 0
+    isVisible: 1
   - name: Stone Shading
     spriteName: Stone Shading
     isGroup: 0
@@ -578,7 +666,7 @@ ScriptedImporter:
     parentIndex: 33
     spriteID: f0e352d33ec32eb49b0179388b6bd98c
     layerID: 51
-    mosaicPosition: {x: 1012, y: 1674}
+    mosaicPosition: {x: 4, y: 4}
     flatten: 0
     isImported: 0
     isVisible: 1
@@ -588,7 +676,7 @@ ScriptedImporter:
     parentIndex: 33
     spriteID: e8e6122c29072cc4481ce1d0d83e1e1b
     layerID: 52
-    mosaicPosition: {x: 1012, y: 2600}
+    mosaicPosition: {x: 800, y: 4}
     flatten: 0
     isImported: 0
     isVisible: 1
