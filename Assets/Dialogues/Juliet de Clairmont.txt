@@ -1,0 +1,7 @@
+Invitation, please.
+Here. I'm coming to help with the coronation arrangements. Could you speed things up? I'm in a hurry.
+INTERROGATION
+ENDWELCOME
+Welcome to the party!
+ENDNOPE
+Your documents are not right. Have a good swim in the moat!
