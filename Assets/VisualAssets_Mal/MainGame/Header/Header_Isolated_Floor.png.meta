@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: ae0af06e0faaf8149b16a8141e8bd6a6
+guid: a1bb10ad4fa17ca42bf4fa96a3ceac35
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 4508442753063633984
-    second: StampTools_0
+      213: 340337252317564768
+    second: Header_Isolated_Floor_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: StampTools_0
+      name: Header_Isolated_Floor_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1000
-        height: 1000
+        width: 2500
+        height: 263
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 044ca821cc4319e30800000000000000
-      internalID: 4508442753063633984
+      spriteID: 06f88348dee19b400800000000000000
+      internalID: 340337252317564768
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      StampTools_0: 4508442753063633984
+      Header_Isolated_Floor_0: 340337252317564768
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: fb926e39858e32f41a6788bb18608f68
+guid: a3dedf2d97bad0344a06e1aeb2d6709c
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -579021242335907612
-    second: BoothBackground_0
+      213: 2431229447039187870
+    second: Header_Layer_2Middle_Gap_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: BoothBackground_0
+      name: Header_Layer_2Middle_Gap_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1000
-        height: 1000
+        width: 2500
+        height: 600
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4e0b9257f37e6f7f0800000000000000
-      internalID: -579021242335907612
+      spriteID: e9b7d360d467db120800000000000000
+      internalID: 2431229447039187870
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      BoothBackground_0: -579021242335907612
+      Header_Layer_2Middle_Gap_0: 2431229447039187870
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
