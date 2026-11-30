@@ -13,11 +13,13 @@ MonoBehaviour:
   m_Name: Olivier de Clairmont
   m_EditorClassIdentifier: Assembly-CSharp::GuestData
   characterName: Olivier de Clairmont
-  region: {fileID: 0}
+  region: {fileID: 11400000, guid: c7cfc26c41295f149918af0c76bd964a, type: 2}
   weapon: {fileID: 0}
   work: {fileID: 0}
-  invitationExpDate: 
+  invitationExpDate: 10.June
   workLicense: 
   photo: {fileID: 0}
   weaponCertificate: 
-  dialogue: 
+  discussionStart: 
+  discussionEnd: 
+  interrogation: 

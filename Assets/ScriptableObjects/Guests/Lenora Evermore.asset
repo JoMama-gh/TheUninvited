@@ -19,5 +19,7 @@ MonoBehaviour:
   invitationExpDate: 16.June
   workLicense: No licence
   photo: {fileID: 0}
-  weaponCertificate: 
-  dialogue: 
+  weaponCertificate: Mages wand
+  discussionStart: 
+  discussionEnd: 
+  interrogation: 

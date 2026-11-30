@@ -17,7 +17,9 @@ MonoBehaviour:
   weapon: {fileID: 11400000, guid: b9937f8f14a498f4cb90982f1530525d, type: 2}
   work: {fileID: 11400000, guid: f1543f5f3c339cd489f630c9a645c3e2, type: 2}
   invitationExpDate: 
-  workLicense: No licence
+  workLicense: 
   photo: {fileID: 0}
   weaponCertificate: 
-  dialogue: 
+  discussionStart: 
+  discussionEnd: 
+  interrogation: 

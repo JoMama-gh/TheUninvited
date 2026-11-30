@@ -20,4 +20,6 @@ MonoBehaviour:
   workLicense: 
   photo: {fileID: 0}
   weaponCertificate: No certificate
-  dialogue: 
+  discussionStart: Invitation, please.
+  discussionEnd: Welcome to the party  OR You documents are not right. Have a good swim in the moat!
+  interrogation: You have an axe. Where is your weapon certificate? / Are you sure you need one for the little axe?
