@@ -20,4 +20,6 @@ MonoBehaviour:
   workLicense: 
   photo: {fileID: 0}
   weaponCertificate: 
-  dialogue: 
+  discussionStart: 
+  discussionEnd: 
+  interrogation: 

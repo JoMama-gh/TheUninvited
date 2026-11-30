@@ -1,0 +1,62 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.Rendering.Universal;
+
+public class Dialogues : MonoBehaviour
+{
+    // for debug only
+    public TextAsset dialogueText;
+
+    public List<string> beginLines = new List<string>();
+    public List<string> interrogationLines = new List<string>();
+    public List<string> endWelcomeLines = new List<string>();
+    public List<string> endNopeLines = new List<string>();
+
+    public void LoadNewDialogue(TextAsset dialogueText) {
+        var lines = dialogueText.text.Split(System.Environment.NewLine);
+        
+        var output = beginLines;
+        foreach (var line in lines) {
+            
+            if (line.StartsWith("INTERROGATION")) {
+                output = interrogationLines;
+            }
+            else if (line.StartsWith("ENDWELCOME")) {
+                output = endWelcomeLines;
+            }
+            else if (line.StartsWith("ENDNOPE")) {
+                output = endNopeLines;
+            } else {
+                output.Add(line);
+            }
+        }
+    }
+    IEnumerator RunDialogue(List<string> lines) {
+        // TODO: disable UI interaction while dialogue is running
+        bool playerSpeaking = true;
+        foreach (var line in lines) {
+            if (line == "") {
+                playerSpeaking = !playerSpeaking;
+                continue;
+            }
+            Debug.Log((playerSpeaking ? "Player: " : "NPC: ") + line);
+            playerSpeaking = !playerSpeaking;
+            yield return new WaitForSeconds(1f);
+        }
+        // TODO: enable UI interaction
+
+    }
+
+    void Start()
+    {
+        // debug only
+        LoadNewDialogue(dialogueText);
+        StartCoroutine(RunDialogue(beginLines));
+    }
+
+    void Update()
+    {
+        
+    }
+}
