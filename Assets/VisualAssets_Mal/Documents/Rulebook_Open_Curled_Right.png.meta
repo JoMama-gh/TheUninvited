@@ -1,10 +1,19 @@
 fileFormatVersion: 2
-guid: 843221a4f33a7ae42a70600f1d95c8d0
+guid: 706d31b477feb5946ad1a6235dbce22b
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -7664160589412549988
-    second: PLACEHOLDER_Scroll_Open_0
+      213: 4046882560162221358
+    second: Rulebook_Open_Curled_Right_0
+  - first:
+      213: -4074556380325622389
+    second: Rulebook_Open_Curled_Right_1
+  - first:
+      213: -3131362342957404453
+    second: Rulebook_Open_Curled_Right_2
+  - first:
+      213: 6553418537204893874
+    second: Rulebook_Open_Curled_Right_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,13 +124,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: PLACEHOLDER_Scroll_Open_0
+      name: Rulebook_Open_Curled_Right_0
       rect:
         serializedVersion: 2
-        x: 191
-        y: 92
-        width: 612
-        height: 874
+        x: 7
+        y: 313
+        width: 57
+        height: 19
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +139,74 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c9a3486ec8e63a590800000000000000
-      internalID: -7664160589412549988
+      spriteID: e2d41364f3a692830800000000000000
+      internalID: 4046882560162221358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rulebook_Open_Curled_Right_1
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 100
+        width: 1912
+        height: 1691
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8dc36d5f844477c0800000000000000
+      internalID: -4074556380325622389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rulebook_Open_Curled_Right_2
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 300
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde2dfc2a8a2b84d0800000000000000
+      internalID: -3131362342957404453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rulebook_Open_Curled_Right_3
+      rect:
+        serializedVersion: 2
+        x: 1943
+        y: 312
+        width: 39
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b8ce86207b62fa50800000000000000
+      internalID: 6553418537204893874
       vertices: []
       indices: 
       edges: []
@@ -150,7 +225,10 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      PLACEHOLDER_Scroll_Open_0: -7664160589412549988
+      Rulebook_Open_Curled_Right_0: 4046882560162221358
+      Rulebook_Open_Curled_Right_1: -4074556380325622389
+      Rulebook_Open_Curled_Right_2: -3131362342957404453
+      Rulebook_Open_Curled_Right_3: 6553418537204893874
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

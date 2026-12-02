@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: df996197064dcbf45a786c16a595470b
+guid: 6b2cae4a55425704caac0a4f7a154b44
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 3953141177649440130
-    second: PLACEHOLDER_Rulebook_Open_0
+      213: -6926662707039587338
+    second: Scroll_Open_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: PLACEHOLDER_Rulebook_Open_0
+      name: Scroll_Open_0
       rect:
         serializedVersion: 2
-        x: 27
-        y: 189
-        width: 922
-        height: 643
+        x: 339
+        y: 168
+        width: 1323
+        height: 1682
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 285a3c8d4f06cd630800000000000000
-      internalID: 3953141177649440130
+      spriteID: 6f3b5fb87fc8fdf90800000000000000
+      internalID: -6926662707039587338
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      PLACEHOLDER_Rulebook_Open_0: 3953141177649440130
+      Scroll_Open_0: -6926662707039587338
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
