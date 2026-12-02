@@ -13,4 +13,5 @@ public class GuestData : ScriptableObject {
     public string discussionStart;
     public string discussionEnd;
     public string interrogation;
+    public bool shouldAllowIn = true;
 }
