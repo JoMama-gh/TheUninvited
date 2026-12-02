@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using TMPro;
 using UnityEngine.Rendering.Universal;
 
 public class Dialogues : MonoBehaviour
@@ -12,6 +13,7 @@ public class Dialogues : MonoBehaviour
     public List<string> interrogationLines = new List<string>();
     public List<string> endWelcomeLines = new List<string>();
     public List<string> endNopeLines = new List<string>();
+    public TMP_Text dialogueDisplay;
 
     public void LoadNewDialogue(TextAsset dialogueText) {
         var lines = dialogueText.text.Split(System.Environment.NewLine);
@@ -31,6 +33,7 @@ public class Dialogues : MonoBehaviour
                 output.Add(line);
             }
         }
+
     }
     IEnumerator RunDialogue(List<string> lines) {
         // TODO: disable UI interaction while dialogue is running
@@ -40,11 +43,14 @@ public class Dialogues : MonoBehaviour
                 playerSpeaking = !playerSpeaking;
                 continue;
             }
-            Debug.Log((playerSpeaking ? "Player: " : "NPC: ") + line);
+
+            dialogueDisplay.text = (playerSpeaking ? "Player: " : "NPC: ") + line;
             playerSpeaking = !playerSpeaking;
             yield return new WaitForSeconds(1f);
         }
         // TODO: enable UI interaction
+
+
 
     }
 

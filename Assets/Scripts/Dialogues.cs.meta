@@ -1,2 +1,13 @@
 fileFormatVersion: 2
 guid: 46906d99faf01c645ad87b0c35aec665
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - dialogueText: {fileID: 4900000, guid: abc2696f7c6b4a4458d3e2440fccf5d8, type: 3}
+  - textMeshPro: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
