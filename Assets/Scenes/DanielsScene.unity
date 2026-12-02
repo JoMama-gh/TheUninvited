@@ -805,52 +805,12 @@ MonoBehaviour:
     photo: 
     weaponCertificate: Verificated
     dialogue: 
-  todayscharacters:
-  - characterName: 
-    region: 
-    weapon: 
-    work: 
-    invitationExpDate: 
-    workLicense: 
-    photo: 
-    weaponCertificate: 
-    dialogue: 
-  - characterName: 
-    region: 
-    weapon: 
-    work: 
-    invitationExpDate: 
-    workLicense: 
-    photo: 
-    weaponCertificate: 
-    dialogue: 
-  - characterName: 
-    region: 
-    weapon: 
-    work: 
-    invitationExpDate: 
-    workLicense: 
-    photo: 
-    weaponCertificate: 
-    dialogue: 
-  - characterName: 
-    region: 
-    weapon: 
-    work: 
-    invitationExpDate: 
-    workLicense: 
-    photo: 
-    weaponCertificate: 
-    dialogue: 
-  - characterName: 
-    region: 
-    weapon: 
-    work: 
-    invitationExpDate: 
-    workLicense: 
-    photo: 
-    weaponCertificate: 
-    dialogue: 
+  allschedules:
+  - dayNumber: 1
+    arrivingNames:
+    - Henry Wycliffe
+    - Robert Blackthorn
+  todayscharacters: []
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
