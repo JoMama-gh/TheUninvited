@@ -1,16 +1,10 @@
 fileFormatVersion: 2
-guid: 68aba54e686018447b016c750c04a267
+guid: a5e34c4ca95c9984bb384fc1f9a6ddef
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -2731204439034349152
-    second: PLACEHOLDER_Seal_Northwatch_0
-  - first:
-      213: -5586746658580816909
-    second: PLACEHOLDER_Seal_Northwatch_1
-  - first:
-      213: -2857294496738855242
-    second: PLACEHOLDER_Seal_Northwatch_2
+      213: -2775538712090282509
+    second: Seal_Ravenmarch_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -121,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: PLACEHOLDER_Seal_Northwatch_0
+      name: Seal_Ravenmarch_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 802
-        width: 5
-        height: 12
+        x: 543
+        y: 582
+        width: 869
+        height: 920
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -136,52 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0a933628800d81ad0800000000000000
-      internalID: -2731204439034349152
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: PLACEHOLDER_Seal_Northwatch_1
-      rect:
-        serializedVersion: 2
-        x: 227
-        y: 381
-        width: 773
-        height: 437
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3fb903d8383e772b0800000000000000
-      internalID: -5586746658580816909
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: PLACEHOLDER_Seal_Northwatch_2
-      rect:
-        serializedVersion: 2
-        x: 613
-        y: 359
-        width: 10
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6b6b3373bc9d858d0800000000000000
-      internalID: -2857294496738855242
+      spriteID: 3f5738d2f3e4b79d0800000000000000
+      internalID: -2775538712090282509
       vertices: []
       indices: 
       edges: []
@@ -200,9 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      PLACEHOLDER_Seal_Northwatch_0: -2731204439034349152
-      PLACEHOLDER_Seal_Northwatch_1: -5586746658580816909
-      PLACEHOLDER_Seal_Northwatch_2: -2857294496738855242
+      Seal_Ravenmarch_0: -2775538712090282509
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

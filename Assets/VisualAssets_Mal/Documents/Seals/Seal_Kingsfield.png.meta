@@ -1,13 +1,19 @@
 fileFormatVersion: 2
-guid: 6cc99dcc058b2604085baabdcad707e7
+guid: e2d363acbb813aa4aa5294e5ef9851a2
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -2005201273455503016
-    second: PLACEHOLDER_Rulebook_Closed_0
+      213: 2436594637518469725
+    second: Seal_Kingsfield_0
   - first:
-      213: 2441550130631841592
-    second: PLACEHOLDER_Rulebook_Closed_1
+      213: -3306305160833941931
+    second: Seal_Kingsfield_1
+  - first:
+      213: 26136373244634713
+    second: Seal_Kingsfield_2
+  - first:
+      213: -8352649158067243668
+    second: Seal_Kingsfield_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -118,13 +124,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: PLACEHOLDER_Rulebook_Closed_0
+      name: Seal_Kingsfield_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 233
-        width: 819
-        height: 492
+        x: 543
+        y: 582
+        width: 869
+        height: 920
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -133,20 +139,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8591688d0181c24e0800000000000000
-      internalID: -2005201273455503016
+      spriteID: d5af8e6c9e580d120800000000000000
+      internalID: 2436594637518469725
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PLACEHOLDER_Rulebook_Closed_1
+      name: Seal_Kingsfield_1
       rect:
         serializedVersion: 2
-        x: 361
-        y: 131
-        width: 39
-        height: 11
+        x: 1273
+        y: 515
+        width: 6
+        height: 12
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -155,8 +161,52 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8379e9d68e022e120800000000000000
-      internalID: 2441550130631841592
+      spriteID: 55eb37949f4ad12d0800000000000000
+      internalID: -3306305160833941931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seal_Kingsfield_2
+      rect:
+        serializedVersion: 2
+        x: 1501
+        y: 94
+        width: 402
+        height: 437
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956a6fa94eadc5000800000000000000
+      internalID: 26136373244634713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seal_Kingsfield_3
+      rect:
+        serializedVersion: 2
+        x: 1887
+        y: 72
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c65bfef48dd651c80800000000000000
+      internalID: -8352649158067243668
       vertices: []
       indices: 
       edges: []
@@ -175,8 +225,10 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      PLACEHOLDER_Rulebook_Closed_0: -2005201273455503016
-      PLACEHOLDER_Rulebook_Closed_1: 2441550130631841592
+      Seal_Kingsfield_0: 2436594637518469725
+      Seal_Kingsfield_1: -3306305160833941931
+      Seal_Kingsfield_2: 26136373244634713
+      Seal_Kingsfield_3: -8352649158067243668
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

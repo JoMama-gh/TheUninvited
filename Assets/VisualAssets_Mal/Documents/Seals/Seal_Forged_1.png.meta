@@ -1,16 +1,10 @@
 fileFormatVersion: 2
-guid: 9a2e2bc97c523af44a7e2bbb6fd891a9
+guid: 075c4f2cb173c0d4fb8b9e2ec274da06
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -2295915563687629453
-    second: PLACEHOLDER_Seal_Eldermere_0
-  - first:
-      213: -4387955010193392471
-    second: PLACEHOLDER_Seal_Eldermere_1
-  - first:
-      213: 6344328002834152324
-    second: PLACEHOLDER_Seal_Eldermere_2
+      213: -7277368189645073083
+    second: Seal_Forged_1_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -121,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: PLACEHOLDER_Seal_Eldermere_0
+      name: Seal_Forged_1_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 802
-        width: 5
-        height: 12
+        x: 543
+        y: 582
+        width: 869
+        height: 920
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -136,52 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 37dab1885f44320e0800000000000000
-      internalID: -2295915563687629453
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: PLACEHOLDER_Seal_Eldermere_1
-      rect:
-        serializedVersion: 2
-        x: 227
-        y: 381
-        width: 773
-        height: 437
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9acf607aa2ada13c0800000000000000
-      internalID: -4387955010193392471
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: PLACEHOLDER_Seal_Eldermere_2
-      rect:
-        serializedVersion: 2
-        x: 613
-        y: 359
-        width: 10
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 48b3e7374b49b0850800000000000000
-      internalID: 6344328002834152324
+      spriteID: 5455a7c4038910b90800000000000000
+      internalID: -7277368189645073083
       vertices: []
       indices: 
       edges: []
@@ -200,9 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      PLACEHOLDER_Seal_Eldermere_0: -2295915563687629453
-      PLACEHOLDER_Seal_Eldermere_1: -4387955010193392471
-      PLACEHOLDER_Seal_Eldermere_2: 6344328002834152324
+      Seal_Forged_1_0: -7277368189645073083
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

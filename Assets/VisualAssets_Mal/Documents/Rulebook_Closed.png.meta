@@ -1,16 +1,10 @@
 fileFormatVersion: 2
-guid: 598485de2554a4248b757cbc549e3ef5
+guid: 813cdbb6ca5770e44809d6438c31be29
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -7968073268411633861
-    second: PLACEHOLDER_Seal_Approval_0
-  - first:
-      213: -2057427196260751172
-    second: PLACEHOLDER_Seal_Approval_1
-  - first:
-      213: 7582755898195410424
-    second: PLACEHOLDER_Seal_Approval_2
+      213: -2326309762284761142
+    second: Rulebook_Closed_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -121,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: PLACEHOLDER_Seal_Approval_0
+      name: Rulebook_Closed_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 802
-        width: 5
-        height: 12
+        x: 511
+        y: 578
+        width: 880
+        height: 805
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -136,52 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b3fe90c3497bb6190800000000000000
-      internalID: -7968073268411633861
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: PLACEHOLDER_Seal_Approval_1
-      rect:
-        serializedVersion: 2
-        x: 227
-        y: 381
-        width: 773
-        height: 437
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cb866af9ddc8273e0800000000000000
-      internalID: -2057427196260751172
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: PLACEHOLDER_Seal_Approval_2
-      rect:
-        serializedVersion: 2
-        x: 613
-        y: 359
-        width: 10
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8fd7f62705c5b3960800000000000000
-      internalID: 7582755898195410424
+      spriteID: acf4e75b89947bfd0800000000000000
+      internalID: -2326309762284761142
       vertices: []
       indices: 
       edges: []
@@ -200,9 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      PLACEHOLDER_Seal_Approval_0: -7968073268411633861
-      PLACEHOLDER_Seal_Approval_1: -2057427196260751172
-      PLACEHOLDER_Seal_Approval_2: 7582755898195410424
+      Rulebook_Closed_0: -2326309762284761142
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

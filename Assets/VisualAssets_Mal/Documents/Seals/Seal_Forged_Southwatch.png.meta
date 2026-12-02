@@ -1,16 +1,10 @@
 fileFormatVersion: 2
-guid: 164ac6e15f92ede4f8f548c25e81d3f2
+guid: da0e6548aeb1cab4aa1d01fb12e190a1
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -741189131929872841
-    second: PLACEHOLDER_Seal_Darkwyn_0
-  - first:
-      213: 3365562774767630313
-    second: PLACEHOLDER_Seal_Darkwyn_1
-  - first:
-      213: 5546797435954966008
-    second: PLACEHOLDER_Seal_Darkwyn_2
+      213: -7016483481501161483
+    second: Seal_Forged_Southwatch_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -121,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: PLACEHOLDER_Seal_Darkwyn_0
+      name: Seal_Forged_Southwatch_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 802
-        width: 5
-        height: 12
+        x: 543
+        y: 582
+        width: 869
+        height: 920
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -136,52 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 73690f75964c6b5f0800000000000000
-      internalID: -741189131929872841
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: PLACEHOLDER_Seal_Darkwyn_1
-      rect:
-        serializedVersion: 2
-        x: 227
-        y: 381
-        width: 773
-        height: 437
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9e77d4b1381e4be20800000000000000
-      internalID: 3365562774767630313
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: PLACEHOLDER_Seal_Darkwyn_2
-      rect:
-        serializedVersion: 2
-        x: 613
-        y: 359
-        width: 10
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8fda42b31ee2afc40800000000000000
-      internalID: 5546797435954966008
+      spriteID: 5f72ab0d27170ae90800000000000000
+      internalID: -7016483481501161483
       vertices: []
       indices: 
       edges: []
@@ -200,9 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      PLACEHOLDER_Seal_Darkwyn_0: -741189131929872841
-      PLACEHOLDER_Seal_Darkwyn_1: 3365562774767630313
-      PLACEHOLDER_Seal_Darkwyn_2: 5546797435954966008
+      Seal_Forged_Southwatch_0: -7016483481501161483
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
