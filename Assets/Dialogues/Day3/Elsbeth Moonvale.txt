@@ -1,6 +1,14 @@
-Invitation, please.
+Invitation.
+
+Hmph, that's not how you ask for a Lady's belongings.
+
+My apologies, my lady. Can you hand me the envelope?
+
+That's better.
+
 INTERROGATION
+
 ENDWELCOME
 Welcome to the party!
 ENDNOPE
-Your document are not right. Enjoy your little dip!
+Your document are not right. Enjoy your little dip my lady.

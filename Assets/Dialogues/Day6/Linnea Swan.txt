@@ -1,0 +1,15 @@
+Invitation, please.
+
+Listen, I am not entering for the party. My friend was here earlier. Here is a portrait sketch. Take a good look at it and then give it back to me. You must let this woman in, no matter what invitation she has. You must trust me on this one. It will change everything. It will help Roland.
+
+
+INTERROGATION
+Umm... what???
+
+Ugh... Just do as I say. Now pull the lever.
+
+ENDWELCOME
+Come on in.
+
+ENDNOPE
+Ok.

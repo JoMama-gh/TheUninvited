@@ -1,0 +1,15 @@
+Invitation, please.
+
+They're taking the Hobbits to Isengard. I must warn others.
+
+INTERROGATION
+
+You are MAGE right!?!
+
+Well, of course.
+
+ENDWELCOME
+Go and save those gnomes.
+
+ENDNOPE
+You are in the wrong game pal.
