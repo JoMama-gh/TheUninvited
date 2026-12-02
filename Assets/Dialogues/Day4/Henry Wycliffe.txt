@@ -1,0 +1,9 @@
+Invitation, please.
+You are looking partuculary attractive today, my love! Please, find me during the coronation and I'll promise to take you dancing!
+INTERROGATION
+I see that you are carrying a dagger. Where is the weapon verification?
+Oh, it's just a little dagger. I always carry it with me. I just peel apples with it!
+ENDWELCOME
+Welcome to the coronation!
+ENDNOPE
+Your documents are not right. Hope you enjoy the moat!

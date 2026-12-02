@@ -1,0 +1,9 @@
+Invitation, please.
+Here.
+INTERROGATION
+Your invitation has expired.
+It should not be...?
+ENDWELCOME
+Welcome to the party!
+ENDNOPE
+Your documents are not right. Try not to swallow too much moat water!

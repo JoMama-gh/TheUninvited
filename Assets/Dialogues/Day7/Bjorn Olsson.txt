@@ -1,0 +1,10 @@
+Invitation, please.
+INTERROGATION
+Where is your invitation? This is just the work license.
+My dog ate the damn paper! 
+
+I am king's tailor. Just let me in or the king will be crowned in his birth suit!
+ENDWELCOME
+Welcome to the coronation festivities!
+ENDNOPE
+Your documents are not right. I'm afraid you are going to have a cold swim in the moat!

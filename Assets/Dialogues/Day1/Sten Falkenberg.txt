@@ -1,0 +1,9 @@
+Invitation, please.
+Busy days, aye? Looks like you are working hard! 
+INTERROGATION
+People from Eastwatch are not invited to the coronation. Why you have that region marked in your invitation?
+How would I know? I just got an invitation in the mail.
+ENDWELCOME
+Welcome to the party!
+ENDNOPE
+Your documents are not right. Hope the moat water is nice and warm!

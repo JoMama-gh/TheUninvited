@@ -1,0 +1,8 @@
+Invitation, please.
+INTERROGATION
+People from Eldoria are not invited to the coronation. Why you have that region marked in your invitation?
+I don't know...
+ENDWELCOME
+Welcome to the party!
+ENDNOPE
+Your documents are not right. Have a refreshing swim in the moat!

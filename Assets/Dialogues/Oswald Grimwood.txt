@@ -1,7 +1,0 @@
-Invitation, please.
-Here you are. Hope the party will be worth the long journey.
-INTERROGATION
-ENDWELCOME
-Welcome to the party!
-ENDNOPE
-Your documents are not right. Have a good swim in the moat!

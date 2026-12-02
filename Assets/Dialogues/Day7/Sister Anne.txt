@@ -1,0 +1,11 @@
+Invitation, please.
+Here you are.
+INTERROGATION
+I see that you are carrying a sling. Where is the weapon certificate?
+I use the sling just for catching birds. We cook the pigeons and feed the poor. 
+Really?
+I might be an old woman, but I am hell of a hunter! Pardon my language...
+ENDWELCOME
+Welcome to the party!
+ENDNOPE
+Your documents are not right. Have a lovely dip in the moat!
