@@ -1,9 +1,8 @@
 Invitation, please.
-
 INTERROGATION
 I see that you are carrying a stiletto. Where is the weapon verification?
 When a woman travels alone, she must be armed. Roads are not that safe these days. Please, let me in, it was a very long journey. 
 ENDWELCOME
-Welcome to the party!
+Welcome to the festivities!
 ENDNOPE
-Your documents are not right. Have a good swim in the moat!
+Your documents are not right. Hope the moat water is nice and warm!

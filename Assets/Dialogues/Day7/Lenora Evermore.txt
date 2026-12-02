@@ -1,0 +1,8 @@
+Invitation, please.
+INTERROGATION
+Where is you work license?
+I was told dancers need do licenses...
+ENDWELCOME
+Welcome to join the party!
+ENDNOPE
+Your documents are not ok. Hope you enjoy the moat!
