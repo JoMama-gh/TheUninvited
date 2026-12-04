@@ -97,6 +97,402 @@ ScriptedImporter:
     spritePosition: {x: 0, y: 0}
   multiSpriteImportData: []
   layeredSpriteImportData:
+  - name: WaxSplashline
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 2072
+      y: 8585
+      width: 310
+      height: 322
+    spriteID: af159bad45394084f9cc74233f383f15
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 2072, y: 8585}
+    spritePosition: {x: 1564, y: 686}
+  - name: Line
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 2072
+      y: 9680
+      width: 447
+      height: 324
+    spriteID: 6a823bac2c27178458de78d7dcf6cac2
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 2072, y: 9680}
+    spritePosition: {x: 1661, y: 762}
+  - name: Light
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 5018
+      y: 1825
+      width: 86
+      height: 157
+    spriteID: 400585e29f695184cb10033690fc76fc
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 5018, y: 1825}
+    spritePosition: {x: 1578, y: 787}
+  - name: Layer 9
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 2072
+      y: 8915
+      width: 296
+      height: 250
+    spriteID: fae1c4ed051ee3b43a06d523972ee41e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 2072, y: 8915}
+    spritePosition: {x: 1573, y: 696}
+  - name: WaxSplash
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 528
+      y: 14739
+      width: 297
+      height: 278
+    spriteID: 17a9744c6893a8b42874b985f1df9737
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 528, y: 14739}
+    spritePosition: {x: 1571, y: 692}
+  - name: Shadow
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4986
+      y: 2369
+      width: 116
+      height: 68
+    spriteID: 885d180fa6291974992f74c1dce8ce28
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4986, y: 2369}
+    spritePosition: {x: 1794, y: 817}
+  - name: Flat
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4881
+      y: 1825
+      width: 129
+      height: 185
+    spriteID: e3aa1c922c57272408e9b92ec63a334a
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4881, y: 1825}
+    spritePosition: {x: 1786, y: 816}
+  - name: Light
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 5040
+      y: 836
+      width: 86
+      height: 157
+    spriteID: 42d54c75931ff17469f5dd06d7f552ff
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 5040, y: 836}
+    spritePosition: {x: 1578, y: 787}
+  - name: Layer 8
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 528
+      y: 15976
+      width: 296
+      height: 250
+    spriteID: 668f85e770c3c9348924742b488adc3e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 528, y: 15976}
+    spritePosition: {x: 1573, y: 696}
+  - name: WaxSplash
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 528
+      y: 15025
+      width: 297
+      height: 278
+    spriteID: 37639719104b06d4296eef997f6424a0
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 528, y: 15025}
+    spritePosition: {x: 1571, y: 692}
+  - name: Shadow
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 874
+      y: 15688
+      width: 116
+      height: 68
+    spriteID: 159b76662cea7154cb81b8e5790078ea
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 874, y: 15688}
+    spritePosition: {x: 1794, y: 817}
+  - name: Flat
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4853
+      y: 2479
+      width: 129
+      height: 185
+    spriteID: 4d6d61fba63b10446b384c17763eb0e1
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4853, y: 2479}
+    spritePosition: {x: 1786, y: 816}
+  - name: Light
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4853
+      y: 2820
+      width: 163
+      height: 149
+    spriteID: 2c4c4661f06c46d4ea2db781874afd6b
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4853, y: 2820}
+    spritePosition: {x: 1903, y: 919}
+  - name: Shadow
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 528
+      y: 16234
+      width: 396
+      height: 137
+    spriteID: 28e288cb27138b5419b69a54c041c0a0
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 528, y: 16234}
+    spritePosition: {x: 1704, y: 806}
+  - name: Flats
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 2072
+      y: 8302
+      width: 399
+      height: 275
+    spriteID: 29c82f779fbc5ad4ca49a4f91f78ea9d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 2072, y: 8302}
+    spritePosition: {x: 1700, y: 806}
+  - name: Light
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 5024
+      y: 2820
+      width: 50
+      height: 111
+    spriteID: 2f0bdfac13d07e84fa75269ff0304a03
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 5024, y: 2820}
+    spritePosition: {x: 1675, y: 826}
+  - name: Shadow
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 727
+      y: 15688
+      width: 139
+      height: 123
+    spriteID: f67bab3ba6ec05a45a29d326747785fd
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 727, y: 15688}
+    spritePosition: {x: 1663, y: 770}
+  - name: Flat
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4986
+      y: 2174
+      width: 132
+      height: 187
+    spriteID: 85ccd0ae85b771c42ac72db067865c65
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4986, y: 2174}
+    spritePosition: {x: 1666, y: 765}
   - name: Lines
     originalName: 
     pivot: {x: 0.5, y: 0.5}
@@ -105,8 +501,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 2193
-      y: 8565
+      x: 528
+      y: 15574
       width: 191
       height: 394
     spriteID: 0a09fe843d874c94ca3191e3828e0ea7
@@ -117,7 +513,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 2193, y: 8565}
+    uvTransform: {x: 528, y: 15574}
     spritePosition: {x: 2238, y: 615}
   - name: CorrectLines
     originalName: 
@@ -127,8 +523,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 2401
-      y: 12250
+      x: 954
+      y: 15906
       width: 50
       height: 38
     spriteID: b18db40227e39c34abb70f89d6527fc2
@@ -139,7 +535,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 2401, y: 12250}
+    uvTransform: {x: 954, y: 15906}
     spritePosition: {x: 2310, y: 708}
   - name: Shade
     originalName: 
@@ -149,8 +545,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 5100
-      y: 2078
+      x: 978
+      y: 15819
       width: 22
       height: 63
     spriteID: 54ae5c98185ba384a90a1fe7563eaa3e
@@ -161,7 +557,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 5100, y: 2078}
+    uvTransform: {x: 978, y: 15819}
     spritePosition: {x: 2359, y: 701}
   - name: Flat
     originalName: 
@@ -172,7 +568,7 @@ ScriptedImporter:
     rect:
       serializedVersion: 2
       x: 4853
-      y: 2713
+      y: 2672
       width: 103
       height: 75
     spriteID: 4b139759af0cd9e45aef68ffd97654ba
@@ -183,7 +579,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 4853, y: 2713}
+    uvTransform: {x: 4853, y: 2672}
     spritePosition: {x: 2282, y: 693}
   - name: Light
     originalName: 
@@ -215,8 +611,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 832
-      y: 13910
+      x: 833
+      y: 14934
       width: 169
       height: 83
     spriteID: 727bf2fbb39f1f046b7fc127157cd494
@@ -227,7 +623,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 832, y: 13910}
+    uvTransform: {x: 833, y: 14934}
     spritePosition: {x: 2253, y: 918}
   - name: Flat
     originalName: 
@@ -237,8 +633,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 2206
-      y: 12250
+      x: 508
+      y: 13845
       width: 187
       height: 89
     spriteID: 699bf2820c1e05a4c86106c32d378d70
@@ -249,7 +645,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 2206, y: 12250}
+    uvTransform: {x: 508, y: 13845}
     spritePosition: {x: 2240, y: 918}
   - name: Light
     originalName: 
@@ -259,8 +655,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 938
-      y: 14033
+      x: 2507
+      y: 8585
       width: 51
       height: 269
     spriteID: 8dbc77acac097c34aa7f47efe187e3a4
@@ -271,7 +667,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 938, y: 14033}
+    uvTransform: {x: 2507, y: 8585}
     spritePosition: {x: 2293, y: 643}
   - name: Shadow
     originalName: 
@@ -303,8 +699,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 5007
-      y: 2479
+      x: 2390
+      y: 8585
       width: 109
       height: 300
     spriteID: 3a7d707e89cb468409d7043a8791fb6d
@@ -315,7 +711,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 5007, y: 2479}
+    uvTransform: {x: 2390, y: 8585}
     spritePosition: {x: 2279, y: 623}
   - name: Lines
     originalName: 
@@ -347,8 +743,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 4964
-      y: 2713
+      x: 982
+      y: 13845
       width: 15
       height: 67
     spriteID: 7e6979e9108e30744919206fdf5a55ab
@@ -359,7 +755,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 4964, y: 2713}
+    uvTransform: {x: 982, y: 13845}
     spritePosition: {x: 2019, y: 803}
   - name: Shadow
     originalName: 
@@ -369,8 +765,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 5035
-      y: 1825
+      x: 5029
+      y: 2018
       width: 62
       height: 135
     spriteID: 79254ce6cf2b6a241a99b8183687b291
@@ -381,7 +777,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 5035, y: 1825}
+    uvTransform: {x: 5029, y: 2018}
     spritePosition: {x: 2012, y: 740}
   - name: KnobFlats
     originalName: 
@@ -501,8 +897,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 2405
-      y: 9680
+      x: 832
+      y: 15976
       width: 153
       height: 249
     spriteID: b297965ca1cdb174ab4bc32505fb3883
@@ -513,7 +909,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 2405, y: 9680}
+    uvTransform: {x: 832, y: 15976}
     spritePosition: {x: 291, y: 88}
   - name: Layer 28
     originalName: 
@@ -523,8 +919,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 5100
-      y: 2149
+      x: 982
+      y: 13920
       width: 21
       height: 13
     spriteID: be9c7ffa46a7f3a4883d886ed403bec1
@@ -535,7 +931,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 5100, y: 2149}
+    uvTransform: {x: 982, y: 13920}
     spritePosition: {x: 352, y: 224}
   - name: Layer 27
     originalName: 
@@ -545,8 +941,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 2463
-      y: 10870
+      x: 5024
+      y: 2939
       width: 48
       height: 29
     spriteID: 181e9581452500e448155ea29a060b33
@@ -557,7 +953,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 2463, y: 10870}
+    uvTransform: {x: 5024, y: 2939}
     spritePosition: {x: 343, y: 216}
   - name: Layer 26
     originalName: 
@@ -567,8 +963,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 2474
-      y: 8967
+      x: 2463
+      y: 10590
       width: 75
       height: 178
     spriteID: f163622262274bb45ad386de79c386fb
@@ -579,7 +975,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 2474, y: 8967}
+    uvTransform: {x: 2463, y: 10590}
     spritePosition: {x: 308, y: 145}
   - name: Sash
     originalName: 
@@ -589,8 +985,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 938
-      y: 14310
+      x: 2507
+      y: 8862
       width: 54
       height: 44
     spriteID: 574ebdf2dbce06b42ab04f51baa83283
@@ -601,7 +997,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 938, y: 14310}
+    uvTransform: {x: 2507, y: 8862}
     spritePosition: {x: 344, y: 200}
   - name: Layer 25
     originalName: 
@@ -611,8 +1007,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 4853
-      y: 2479
+      x: 2376
+      y: 8915
       width: 146
       height: 226
     spriteID: 60bdf64e6abfdf945b1d38aaf8246ea3
@@ -623,7 +1019,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 4853, y: 2479}
+    uvTransform: {x: 2376, y: 8915}
     spritePosition: {x: 294, y: 89}
   - name: Flat
     originalName: 
@@ -633,8 +1029,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 4881
-      y: 1825
+      x: 857
+      y: 15311
       width: 146
       height: 245
     spriteID: 579a7e52af6173e47a8a3edb948aca63
@@ -645,7 +1041,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 4881, y: 1825}
+    uvTransform: {x: 857, y: 15311}
     spritePosition: {x: 294, y: 91}
   - name: Layer 23
     originalName: 
@@ -655,8 +1051,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 656
-      y: 13910
+      x: 727
+      y: 15574
       width: 168
       height: 106
     spriteID: 24e264070f424e64887608e7b72d474e
@@ -667,7 +1063,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 656, y: 13910}
+    uvTransform: {x: 727, y: 15574}
     spritePosition: {x: 108, y: 232}
   - name: Lines
     originalName: 
@@ -677,8 +1073,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 2072
-      y: 9680
+      x: 4
+      y: 15094
       width: 325
       height: 297
     spriteID: 5f2dc42abb4116943ad197c550237e20
@@ -689,7 +1085,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 2072, y: 9680}
+    uvTransform: {x: 4, y: 15094}
     spritePosition: {x: 18, y: 68}
   - name: Text
     originalName: 
@@ -699,8 +1095,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 7907
-      y: 116
+      x: 818
+      y: 12626
       width: 163
       height: 40
     spriteID: 108e88effebde0b4fb8b6ecfcc68b9b1
@@ -711,7 +1107,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 7907, y: 116}
+    uvTransform: {x: 818, y: 12626}
     spritePosition: {x: 111, y: 298}
   - name: Layer 22
     originalName: 
@@ -721,8 +1117,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 2519
-      y: 10870
+      x: 865
+      y: 13907
       width: 37
       height: 27
     spriteID: e3ee991c500c2bd45901022ed64d16d9
@@ -733,7 +1129,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 2519, y: 10870}
+    uvTransform: {x: 865, y: 13907}
     spritePosition: {x: 131, y: 241}
   - name: Crown
     originalName: 
@@ -765,8 +1161,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 5035
-      y: 1968
+      x: 5040
+      y: 1001
       width: 84
       height: 80
     spriteID: d368a5c5bfd505544b1200d276f6cf00
@@ -777,7 +1173,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 5035, y: 1968}
+    uvTransform: {x: 5040, y: 1001}
     spritePosition: {x: 27, y: 72}
   - name: Layer 21
     originalName: 
@@ -787,8 +1183,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 4
-      y: 15094
+      x: 3793
+      y: 3153
       width: 306
       height: 239
     spriteID: 6ae31378aff133b45876bb3f06cb4ae5
@@ -799,7 +1195,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 4, y: 15094}
+    uvTransform: {x: 3793, y: 3153}
     spritePosition: {x: 24, y: 123}
   - name: Paper shade
     originalName: 
@@ -831,8 +1227,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 2193
-      y: 8967
+      x: 4
+      y: 16194
       width: 273
       height: 169
     spriteID: de0b5609f465a2640bc8d31145417e51
@@ -843,7 +1239,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 2193, y: 8967}
+    uvTransform: {x: 4, y: 16194}
     spritePosition: {x: 48, y: 132}
   - name: Cover flat
     originalName: 
@@ -853,8 +1249,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 2193
-      y: 8302
+      x: 528
+      y: 15311
       width: 321
       height: 255
     spriteID: c5da94099ad516f4d8e594cb77e6e411
@@ -865,7 +1261,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 2193, y: 8302}
+    uvTransform: {x: 528, y: 15311}
     spritePosition: {x: 18, y: 107}
   - name: Sketch clean
     originalName: 
@@ -919,8 +1315,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 2072
-      y: 8302
+      x: 4
+      y: 15399
       width: 113
       height: 787
     spriteID: cda8d306355a8b04cb9c0e89f5eb8819
@@ -931,7 +1327,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 2072, y: 8302}
+    uvTransform: {x: 4, y: 15399}
     spritePosition: {x: 1425, y: 292}
   - name: Shade
     originalName: 
@@ -1623,8 +2019,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 2072
-      y: 9985
+      x: 703
+      y: 13845
       width: 203
       height: 54
     spriteID: 9e26a14837d5aee47997d673ef4edefa
@@ -1635,7 +2031,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 2072, y: 9985}
+    uvTransform: {x: 703, y: 13845}
     spritePosition: {x: 1420, y: 1199}
   - name: Flat
     originalName: 
@@ -1645,8 +2041,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 7705
-      y: 116
+      x: 508
+      y: 13942
       width: 194
       height: 50
     spriteID: d3d7309f2486bf342b65cb247b77a790
@@ -1657,7 +2053,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 7705, y: 116}
+    uvTransform: {x: 508, y: 13942}
     spritePosition: {x: 1424, y: 1201}
   - name: FLoorline Open
     originalName: 
@@ -1689,8 +2085,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 2206
-      y: 12347
+      x: 727
+      y: 15906
       width: 219
       height: 51
     spriteID: 6aa8fc99b2314e94db2f709c48565201
@@ -1701,7 +2097,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 2206, y: 12347}
+    uvTransform: {x: 727, y: 15906}
     spritePosition: {x: 0, y: 1185}
   - name: Brick
     originalName: 
@@ -1799,8 +2195,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 2392
-      y: 8565
+      x: 833
+      y: 14739
       width: 154
       height: 187
     spriteID: 3de72b8b4f7d45b4baff35abb8d85207
@@ -1811,7 +2207,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 2392, y: 8565}
+    uvTransform: {x: 833, y: 14739}
     spritePosition: {x: 0, y: 1408}
   - name: Treelight
     originalName: 
@@ -1821,8 +2217,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 4986
-      y: 2330
+      x: 4990
+      y: 2479
       width: 136
       height: 132
     spriteID: d411e000411d52f439bbf5dfd0c88aa7
@@ -1833,7 +2229,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 4986, y: 2330}
+    uvTransform: {x: 4990, y: 2479}
     spritePosition: {x: 0, y: 1460}
   - name: Treeflat
     originalName: 
@@ -1843,8 +2239,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 2392
-      y: 8760
+      x: 833
+      y: 15025
       width: 153
       height: 174
     spriteID: 23a86033de2648741a337b659862fc6e
@@ -1855,7 +2251,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 2392, y: 8760}
+    uvTransform: {x: 833, y: 15025}
     spritePosition: {x: 0, y: 1418}
   - name: BackWallLine
     originalName: 
@@ -1887,8 +2283,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 4881
-      y: 2078
+      x: 727
+      y: 15819
       width: 211
       height: 79
     spriteID: e79096fb748c629499e0f57888dc8889
@@ -1899,7 +2295,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 4881, y: 2078}
+    uvTransform: {x: 727, y: 15819}
     spritePosition: {x: 2348, y: 1315}
   - name: BottlesFlat
     originalName: 
@@ -1909,8 +2305,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 2500
-      y: 9937
+      x: 914
+      y: 13845
       width: 60
       height: 87
     spriteID: 7fadab7e2750a4046819ec16ebd23e9b
@@ -1921,7 +2317,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 2500, y: 9937}
+    uvTransform: {x: 914, y: 13845}
     spritePosition: {x: 2213, y: 1317}
   - name: GlassFlat
     originalName: 
@@ -1931,8 +2327,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 2433
-      y: 12347
+      x: 946
+      y: 15819
       width: 24
       height: 69
     spriteID: 964b8a42e0939cb4f8388bdad43734c4
@@ -1943,7 +2339,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 2433, y: 12347}
+    uvTransform: {x: 946, y: 15819}
     spritePosition: {x: 2199, y: 1316}
   - name: Table shading
     originalName: 
@@ -2041,8 +2437,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 656
-      y: 13845
+      x: 7705
+      y: 116
       width: 339
       height: 57
     spriteID: 43cecec659d25f34fb2c03def91f3f95
@@ -2053,7 +2449,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 656, y: 13844}
+    uvTransform: {x: 7705, y: 115}
     spritePosition: {x: 2220, y: 1542}
   - name: bannerLight
     originalName: 
@@ -2063,8 +2459,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 2463
-      y: 10590
+      x: 2479
+      y: 8302
       width: 64
       height: 272
     spriteID: 6dc619cdcd094f04cac15bad2787af18
@@ -2075,7 +2471,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 2463, y: 10590}
+    uvTransform: {x: 2479, y: 8302}
     spritePosition: {x: 2019, y: 1327}
   - name: BannerFlat
     originalName: 
@@ -2107,8 +2503,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 2401
-      y: 12296
+      x: 5018
+      y: 1401
       width: 48
       height: 33
     spriteID: 2abbe63995b69d84bbe2238af203f37a
@@ -2119,7 +2515,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 2401, y: 12296}
+    uvTransform: {x: 5018, y: 1401}
     spritePosition: {x: 1843, y: 1559}
   - name: ShieldFlat
     originalName: 
@@ -2129,8 +2525,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 2405
-      y: 9937
+      x: 8097
+      y: 4
       width: 87
       height: 102
     spriteID: d186bf7fe93a46f459720b26715a1f4e
@@ -2141,7 +2537,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 2405, y: 9937}
+    uvTransform: {x: 8097, y: 4}
     spritePosition: {x: 1821, y: 1497}
   - name: BackLight
     originalName: 
@@ -2151,8 +2547,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 5040
-      y: 836
+      x: 2463
+      y: 10776
       width: 50
       height: 116
     spriteID: 6b942288fd6c53540a4ce43f28bf7a7e
@@ -2163,7 +2559,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 5040, y: 836}
+    uvTransform: {x: 2463, y: 10776}
     spritePosition: {x: 1876, y: 1483}
   - name: BackShade
     originalName: 
@@ -2173,8 +2569,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 8097
-      y: 4
+      x: 932
+      y: 16234
       width: 71
       height: 143
     spriteID: a720658af10391b48a4a2459887b18ce
@@ -2185,7 +2581,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 8097, y: 4}
+    uvTransform: {x: 932, y: 16234}
     spritePosition: {x: 1801, y: 1456}
   - name: ShieldBackFlat
     originalName: 
@@ -2195,8 +2591,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 508
-      y: 13845
+      x: 4853
+      y: 2977
       width: 140
       height: 142
     spriteID: 7934a6736361ed2479050b8d16bea385
@@ -2207,7 +2603,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 508, y: 13845}
+    uvTransform: {x: 4853, y: 2977}
     spritePosition: {x: 1796, y: 1457}
   - name: Shading
     originalName: 
@@ -2261,8 +2657,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 832
-      y: 14001
+      x: 703
+      y: 13907
       width: 154
       height: 23
     spriteID: 17a83a3d96f1ece44bdf006df51c2e2c
@@ -2273,7 +2669,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 832, y: 14001}
+    uvTransform: {x: 703, y: 13907}
     spritePosition: {x: 1444, y: 1329}
   - name: GateFlat
     originalName: 
@@ -2283,8 +2679,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 4986
-      y: 2174
+      x: 4881
+      y: 2018
       width: 140
       height: 148
     spriteID: c313049100d4a2545a897e7df77e5c1e
@@ -2295,7 +2691,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 4986, y: 2174}
+    uvTransform: {x: 4881, y: 2018}
     spritePosition: {x: 1455, y: 1348}
   - name: Layer 13
     originalName: 
@@ -2415,8 +2811,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 1945
-      y: 12250
+      x: 5001
+      y: 2977
       width: 122
       height: 147
     spriteID: b705cd335be83ec40b7ba17967b51fec
@@ -2427,7 +2823,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 1945, y: 12250}
+    uvTransform: {x: 5001, y: 2977}
     spritePosition: {x: 1463, y: 1427}
   - name: Shading
     originalName: 
@@ -2459,8 +2855,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 2075
-      y: 12250
+      x: 4990
+      y: 2619
       width: 123
       height: 141
     spriteID: 34c26310089758e45aa9925a0cf4ac43
@@ -2471,7 +2867,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 2075, y: 12250}
+    uvTransform: {x: 4990, y: 2619}
     spritePosition: {x: 1462, y: 1430}
   - name: DayFlat
     originalName: 
@@ -2821,7 +3217,7 @@ ScriptedImporter:
     mosaicPosition: {x: 0, y: 0}
     flatten: 0
     isImported: 0
-    isVisible: 0
+    isVisible: 1
   - name: Wax
     spriteName: 
     isGroup: 1
@@ -2838,9 +3234,9 @@ ScriptedImporter:
     parentIndex: 6
     spriteID: af159bad45394084f9cc74233f383f15
     layerID: 266
-    mosaicPosition: {x: 7864, y: 1095}
+    mosaicPosition: {x: 2072, y: 8585}
     flatten: 0
-    isImported: 0
+    isImported: 1
     isVisible: 1
   - name: WaxLine
     spriteName: 
@@ -2858,9 +3254,9 @@ ScriptedImporter:
     parentIndex: 5
     spriteID: 6a823bac2c27178458de78d7dcf6cac2
     layerID: 263
-    mosaicPosition: {x: 1529, y: 5287}
+    mosaicPosition: {x: 2072, y: 9680}
     flatten: 0
-    isImported: 0
+    isImported: 1
     isVisible: 1
   - name: Incorrect
     spriteName: 
@@ -2871,7 +3267,7 @@ ScriptedImporter:
     mosaicPosition: {x: 0, y: 0}
     flatten: 0
     isImported: 0
-    isVisible: 0
+    isVisible: 1
   - name: WaxSplash
     spriteName: 
     isGroup: 1
@@ -2883,34 +3279,34 @@ ScriptedImporter:
     isImported: 0
     isVisible: 1
   - name: Light
-    spriteName: 
+    spriteName: Light
     isGroup: 0
     parentIndex: 11
     spriteID: 400585e29f695184cb10033690fc76fc
     layerID: 260
-    mosaicPosition: {x: 0, y: 0}
+    mosaicPosition: {x: 5018, y: 1825}
     flatten: 0
-    isImported: 0
+    isImported: 1
     isVisible: 1
   - name: Layer 9
-    spriteName: 
+    spriteName: Layer 9
     isGroup: 0
     parentIndex: 11
     spriteID: fae1c4ed051ee3b43a06d523972ee41e
     layerID: 259
-    mosaicPosition: {x: 0, y: 0}
+    mosaicPosition: {x: 2072, y: 8915}
     flatten: 0
-    isImported: 0
+    isImported: 1
     isVisible: 1
   - name: WaxSplash
-    spriteName: 
+    spriteName: WaxSplash
     isGroup: 0
     parentIndex: 11
     spriteID: 17a9744c6893a8b42874b985f1df9737
     layerID: 258
-    mosaicPosition: {x: 0, y: 0}
+    mosaicPosition: {x: 528, y: 14739}
     flatten: 0
-    isImported: 0
+    isImported: 1
     isVisible: 1
   - name: WaxNormal
     spriteName: 
@@ -2963,24 +3359,24 @@ ScriptedImporter:
     isImported: 0
     isVisible: 1
   - name: Shadow
-    spriteName: 
+    spriteName: Shadow
     isGroup: 0
     parentIndex: 19
     spriteID: 885d180fa6291974992f74c1dce8ce28
     layerID: 250
-    mosaicPosition: {x: 0, y: 0}
+    mosaicPosition: {x: 4986, y: 2369}
     flatten: 0
-    isImported: 0
+    isImported: 1
     isVisible: 1
   - name: Flat
-    spriteName: 
+    spriteName: Flat
     isGroup: 0
     parentIndex: 19
     spriteID: e3aa1c922c57272408e9b92ec63a334a
     layerID: 249
-    mosaicPosition: {x: 0, y: 0}
+    mosaicPosition: {x: 4881, y: 1825}
     flatten: 0
-    isImported: 0
+    isImported: 1
     isVisible: 1
   - name: Correct
     spriteName: 
@@ -3008,9 +3404,9 @@ ScriptedImporter:
     parentIndex: 23
     spriteID: 42d54c75931ff17469f5dd06d7f552ff
     layerID: 244
-    mosaicPosition: {x: 7611, y: 5017}
+    mosaicPosition: {x: 5040, y: 836}
     flatten: 0
-    isImported: 0
+    isImported: 1
     isVisible: 1
   - name: Layer 8
     spriteName: Layer 8
@@ -3018,9 +3414,9 @@ ScriptedImporter:
     parentIndex: 23
     spriteID: 668f85e770c3c9348924742b488adc3e
     layerID: 243
-    mosaicPosition: {x: 7146, y: 5017}
+    mosaicPosition: {x: 528, y: 15976}
     flatten: 0
-    isImported: 0
+    isImported: 1
     isVisible: 1
   - name: WaxSplash
     spriteName: WaxSplash
@@ -3028,9 +3424,9 @@ ScriptedImporter:
     parentIndex: 23
     spriteID: 37639719104b06d4296eef997f6424a0
     layerID: 242
-    mosaicPosition: {x: 616, y: 4974}
+    mosaicPosition: {x: 528, y: 15025}
     flatten: 0
-    isImported: 0
+    isImported: 1
     isVisible: 1
   - name: WaxNormal
     spriteName: 
@@ -3088,9 +3484,9 @@ ScriptedImporter:
     parentIndex: 31
     spriteID: 159b76662cea7154cb81b8e5790078ea
     layerID: 234
-    mosaicPosition: {x: 3119, y: 4562}
+    mosaicPosition: {x: 874, y: 15688}
     flatten: 0
-    isImported: 0
+    isImported: 1
     isVisible: 1
   - name: Flat
     spriteName: Flat
@@ -3098,9 +3494,9 @@ ScriptedImporter:
     parentIndex: 31
     spriteID: 4d6d61fba63b10446b384c17763eb0e1
     layerID: 233
-    mosaicPosition: {x: 1292, y: 5052}
+    mosaicPosition: {x: 4853, y: 2479}
     flatten: 0
-    isImported: 0
+    isImported: 1
     isVisible: 1
   - name: Wood
     spriteName: 
@@ -3118,9 +3514,9 @@ ScriptedImporter:
     parentIndex: 34
     spriteID: 2c4c4661f06c46d4ea2db781874afd6b
     layerID: 229
-    mosaicPosition: {x: 7864, y: 1425}
+    mosaicPosition: {x: 4853, y: 2820}
     flatten: 0
-    isImported: 0
+    isImported: 1
     isVisible: 1
   - name: Shadow
     spriteName: Shadow
@@ -3128,9 +3524,9 @@ ScriptedImporter:
     parentIndex: 34
     spriteID: 28e288cb27138b5419b69a54c041c0a0
     layerID: 228
-    mosaicPosition: {x: 4449, y: 5125}
+    mosaicPosition: {x: 528, y: 16234}
     flatten: 0
-    isImported: 0
+    isImported: 1
     isVisible: 1
   - name: Flats
     spriteName: Flats
@@ -3138,9 +3534,9 @@ ScriptedImporter:
     parentIndex: 34
     spriteID: 29c82f779fbc5ad4ca49a4f91f78ea9d
     layerID: 227
-    mosaicPosition: {x: 7659, y: 3479}
+    mosaicPosition: {x: 2072, y: 8302}
     flatten: 0
-    isImported: 0
+    isImported: 1
     isVisible: 1
   - name: Metal
     spriteName: 
@@ -3158,9 +3554,9 @@ ScriptedImporter:
     parentIndex: 38
     spriteID: 2f0bdfac13d07e84fa75269ff0304a03
     layerID: 224
-    mosaicPosition: {x: 8120, y: 2259}
+    mosaicPosition: {x: 5024, y: 2820}
     flatten: 0
-    isImported: 0
+    isImported: 1
     isVisible: 1
   - name: Shadow
     spriteName: Shadow
@@ -3168,9 +3564,9 @@ ScriptedImporter:
     parentIndex: 38
     spriteID: f67bab3ba6ec05a45a29d326747785fd
     layerID: 223
-    mosaicPosition: {x: 3250, y: 4413}
+    mosaicPosition: {x: 727, y: 15688}
     flatten: 0
-    isImported: 0
+    isImported: 1
     isVisible: 1
   - name: Flat
     spriteName: Flat
@@ -3178,9 +3574,9 @@ ScriptedImporter:
     parentIndex: 38
     spriteID: 85ccd0ae85b771c42ac72db067865c65
     layerID: 222
-    mosaicPosition: {x: 1152, y: 5052}
+    mosaicPosition: {x: 4986, y: 2174}
     flatten: 0
-    isImported: 0
+    isImported: 1
     isVisible: 1
   - name: Stamptool
     spriteName: 
@@ -3198,7 +3594,7 @@ ScriptedImporter:
     parentIndex: 42
     spriteID: 0a09fe843d874c94ca3191e3828e0ea7
     layerID: 145
-    mosaicPosition: {x: 2193, y: 8565}
+    mosaicPosition: {x: 528, y: 15574}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -3258,7 +3654,7 @@ ScriptedImporter:
     parentIndex: 48
     spriteID: b18db40227e39c34abb70f89d6527fc2
     layerID: 138
-    mosaicPosition: {x: 2401, y: 12250}
+    mosaicPosition: {x: 954, y: 15906}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -3278,7 +3674,7 @@ ScriptedImporter:
     parentIndex: 48
     spriteID: 54ae5c98185ba384a90a1fe7563eaa3e
     layerID: 136
-    mosaicPosition: {x: 5100, y: 2078}
+    mosaicPosition: {x: 978, y: 15819}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -3288,7 +3684,7 @@ ScriptedImporter:
     parentIndex: 48
     spriteID: 4b139759af0cd9e45aef68ffd97654ba
     layerID: 135
-    mosaicPosition: {x: 4853, y: 2713}
+    mosaicPosition: {x: 4853, y: 2672}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -3318,7 +3714,7 @@ ScriptedImporter:
     parentIndex: 53
     spriteID: 727bf2fbb39f1f046b7fc127157cd494
     layerID: 131
-    mosaicPosition: {x: 832, y: 13910}
+    mosaicPosition: {x: 833, y: 14934}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -3328,7 +3724,7 @@ ScriptedImporter:
     parentIndex: 53
     spriteID: 699bf2820c1e05a4c86106c32d378d70
     layerID: 130
-    mosaicPosition: {x: 2206, y: 12250}
+    mosaicPosition: {x: 508, y: 13845}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -3348,7 +3744,7 @@ ScriptedImporter:
     parentIndex: 57
     spriteID: 8dbc77acac097c34aa7f47efe187e3a4
     layerID: 127
-    mosaicPosition: {x: 938, y: 14033}
+    mosaicPosition: {x: 2507, y: 8585}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -3368,7 +3764,7 @@ ScriptedImporter:
     parentIndex: 57
     spriteID: 3a7d707e89cb468409d7043a8791fb6d
     layerID: 125
-    mosaicPosition: {x: 5007, y: 2479}
+    mosaicPosition: {x: 2390, y: 8585}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -3448,7 +3844,7 @@ ScriptedImporter:
     parentIndex: 67
     spriteID: 7e6979e9108e30744919206fdf5a55ab
     layerID: 113
-    mosaicPosition: {x: 4964, y: 2713}
+    mosaicPosition: {x: 982, y: 13845}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -3458,7 +3854,7 @@ ScriptedImporter:
     parentIndex: 67
     spriteID: 79254ce6cf2b6a241a99b8183687b291
     layerID: 112
-    mosaicPosition: {x: 5035, y: 1825}
+    mosaicPosition: {x: 5029, y: 2018}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -3548,7 +3944,7 @@ ScriptedImporter:
     parentIndex: 77
     spriteID: b297965ca1cdb174ab4bc32505fb3883
     layerID: 867
-    mosaicPosition: {x: 2405, y: 9680}
+    mosaicPosition: {x: 832, y: 15976}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -3558,7 +3954,7 @@ ScriptedImporter:
     parentIndex: 77
     spriteID: be9c7ffa46a7f3a4883d886ed403bec1
     layerID: 866
-    mosaicPosition: {x: 5100, y: 2149}
+    mosaicPosition: {x: 982, y: 13920}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -3568,7 +3964,7 @@ ScriptedImporter:
     parentIndex: 77
     spriteID: 181e9581452500e448155ea29a060b33
     layerID: 865
-    mosaicPosition: {x: 2463, y: 10870}
+    mosaicPosition: {x: 5024, y: 2939}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -3578,7 +3974,7 @@ ScriptedImporter:
     parentIndex: 77
     spriteID: f163622262274bb45ad386de79c386fb
     layerID: 864
-    mosaicPosition: {x: 2474, y: 8967}
+    mosaicPosition: {x: 2463, y: 10590}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -3588,7 +3984,7 @@ ScriptedImporter:
     parentIndex: 77
     spriteID: 574ebdf2dbce06b42ab04f51baa83283
     layerID: 863
-    mosaicPosition: {x: 938, y: 14310}
+    mosaicPosition: {x: 2507, y: 8862}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -3598,7 +3994,7 @@ ScriptedImporter:
     parentIndex: 77
     spriteID: 60bdf64e6abfdf945b1d38aaf8246ea3
     layerID: 862
-    mosaicPosition: {x: 4853, y: 2479}
+    mosaicPosition: {x: 2376, y: 8915}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -3608,7 +4004,7 @@ ScriptedImporter:
     parentIndex: 77
     spriteID: 579a7e52af6173e47a8a3edb948aca63
     layerID: 861
-    mosaicPosition: {x: 4881, y: 1825}
+    mosaicPosition: {x: 857, y: 15311}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -3638,7 +4034,7 @@ ScriptedImporter:
     parentIndex: 86
     spriteID: 24e264070f424e64887608e7b72d474e
     layerID: 829
-    mosaicPosition: {x: 656, y: 13910}
+    mosaicPosition: {x: 727, y: 15574}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -3648,7 +4044,7 @@ ScriptedImporter:
     parentIndex: 86
     spriteID: 5f2dc42abb4116943ad197c550237e20
     layerID: 828
-    mosaicPosition: {x: 2072, y: 9680}
+    mosaicPosition: {x: 4, y: 15094}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -3658,7 +4054,7 @@ ScriptedImporter:
     parentIndex: 86
     spriteID: 108e88effebde0b4fb8b6ecfcc68b9b1
     layerID: 827
-    mosaicPosition: {x: 7907, y: 116}
+    mosaicPosition: {x: 818, y: 12626}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -3668,7 +4064,7 @@ ScriptedImporter:
     parentIndex: 86
     spriteID: e3ee991c500c2bd45901022ed64d16d9
     layerID: 826
-    mosaicPosition: {x: 2519, y: 10870}
+    mosaicPosition: {x: 865, y: 13907}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -3688,7 +4084,7 @@ ScriptedImporter:
     parentIndex: 86
     spriteID: d368a5c5bfd505544b1200d276f6cf00
     layerID: 824
-    mosaicPosition: {x: 5035, y: 1968}
+    mosaicPosition: {x: 5040, y: 1001}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -3698,7 +4094,7 @@ ScriptedImporter:
     parentIndex: 86
     spriteID: 6ae31378aff133b45876bb3f06cb4ae5
     layerID: 823
-    mosaicPosition: {x: 4, y: 15094}
+    mosaicPosition: {x: 3793, y: 3153}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -3718,7 +4114,7 @@ ScriptedImporter:
     parentIndex: 86
     spriteID: de0b5609f465a2640bc8d31145417e51
     layerID: 821
-    mosaicPosition: {x: 2193, y: 8967}
+    mosaicPosition: {x: 4, y: 16194}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -3728,7 +4124,7 @@ ScriptedImporter:
     parentIndex: 86
     spriteID: c5da94099ad516f4d8e594cb77e6e411
     layerID: 820
-    mosaicPosition: {x: 2193, y: 8302}
+    mosaicPosition: {x: 528, y: 15311}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -3798,7 +4194,7 @@ ScriptedImporter:
     parentIndex: 98
     spriteID: cda8d306355a8b04cb9c0e89f5eb8819
     layerID: 784
-    mosaicPosition: {x: 2072, y: 8302}
+    mosaicPosition: {x: 4, y: 15399}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -4338,7 +4734,7 @@ ScriptedImporter:
     parentIndex: 156
     spriteID: 9e26a14837d5aee47997d673ef4edefa
     layerID: 671
-    mosaicPosition: {x: 2072, y: 9985}
+    mosaicPosition: {x: 703, y: 13845}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -4348,7 +4744,7 @@ ScriptedImporter:
     parentIndex: 156
     spriteID: d3d7309f2486bf342b65cb247b77a790
     layerID: 670
-    mosaicPosition: {x: 7705, y: 116}
+    mosaicPosition: {x: 508, y: 13942}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -4368,7 +4764,7 @@ ScriptedImporter:
     parentIndex: 155
     spriteID: 6aa8fc99b2314e94db2f709c48565201
     layerID: 667
-    mosaicPosition: {x: 2206, y: 12347}
+    mosaicPosition: {x: 727, y: 15906}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -4508,7 +4904,7 @@ ScriptedImporter:
     parentIndex: 173
     spriteID: 3de72b8b4f7d45b4baff35abb8d85207
     layerID: 650
-    mosaicPosition: {x: 2392, y: 8565}
+    mosaicPosition: {x: 833, y: 14739}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -4518,7 +4914,7 @@ ScriptedImporter:
     parentIndex: 173
     spriteID: d411e000411d52f439bbf5dfd0c88aa7
     layerID: 649
-    mosaicPosition: {x: 4986, y: 2330}
+    mosaicPosition: {x: 4990, y: 2479}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -4528,7 +4924,7 @@ ScriptedImporter:
     parentIndex: 173
     spriteID: 23a86033de2648741a337b659862fc6e
     layerID: 648
-    mosaicPosition: {x: 2392, y: 8760}
+    mosaicPosition: {x: 833, y: 15025}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -4578,7 +4974,7 @@ ScriptedImporter:
     parentIndex: 180
     spriteID: e79096fb748c629499e0f57888dc8889
     layerID: 642
-    mosaicPosition: {x: 4881, y: 2078}
+    mosaicPosition: {x: 727, y: 15819}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -4588,7 +4984,7 @@ ScriptedImporter:
     parentIndex: 180
     spriteID: 7fadab7e2750a4046819ec16ebd23e9b
     layerID: 641
-    mosaicPosition: {x: 2500, y: 9937}
+    mosaicPosition: {x: 914, y: 13845}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -4598,7 +4994,7 @@ ScriptedImporter:
     parentIndex: 180
     spriteID: 964b8a42e0939cb4f8388bdad43734c4
     layerID: 640
-    mosaicPosition: {x: 2433, y: 12347}
+    mosaicPosition: {x: 946, y: 15819}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -4668,7 +5064,7 @@ ScriptedImporter:
     parentIndex: 186
     spriteID: 43cecec659d25f34fb2c03def91f3f95
     layerID: 632
-    mosaicPosition: {x: 656, y: 13845}
+    mosaicPosition: {x: 7705, y: 116}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -4688,7 +5084,7 @@ ScriptedImporter:
     parentIndex: 191
     spriteID: 6dc619cdcd094f04cac15bad2787af18
     layerID: 629
-    mosaicPosition: {x: 2463, y: 10590}
+    mosaicPosition: {x: 2479, y: 8302}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -4718,7 +5114,7 @@ ScriptedImporter:
     parentIndex: 194
     spriteID: 2abbe63995b69d84bbe2238af203f37a
     layerID: 625
-    mosaicPosition: {x: 2401, y: 12296}
+    mosaicPosition: {x: 5018, y: 1401}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -4728,7 +5124,7 @@ ScriptedImporter:
     parentIndex: 194
     spriteID: d186bf7fe93a46f459720b26715a1f4e
     layerID: 624
-    mosaicPosition: {x: 2405, y: 9937}
+    mosaicPosition: {x: 8097, y: 4}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -4738,7 +5134,7 @@ ScriptedImporter:
     parentIndex: 194
     spriteID: 6b942288fd6c53540a4ce43f28bf7a7e
     layerID: 623
-    mosaicPosition: {x: 5040, y: 836}
+    mosaicPosition: {x: 2463, y: 10776}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -4748,7 +5144,7 @@ ScriptedImporter:
     parentIndex: 194
     spriteID: a720658af10391b48a4a2459887b18ce
     layerID: 622
-    mosaicPosition: {x: 8097, y: 4}
+    mosaicPosition: {x: 932, y: 16234}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -4758,7 +5154,7 @@ ScriptedImporter:
     parentIndex: 194
     spriteID: 7934a6736361ed2479050b8d16bea385
     layerID: 621
-    mosaicPosition: {x: 508, y: 13845}
+    mosaicPosition: {x: 4853, y: 2977}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -4808,7 +5204,7 @@ ScriptedImporter:
     parentIndex: 203
     spriteID: 17a83a3d96f1ece44bdf006df51c2e2c
     layerID: 613
-    mosaicPosition: {x: 832, y: 14001}
+    mosaicPosition: {x: 703, y: 13907}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -4818,7 +5214,7 @@ ScriptedImporter:
     parentIndex: 203
     spriteID: c313049100d4a2545a897e7df77e5c1e
     layerID: 612
-    mosaicPosition: {x: 4986, y: 2174}
+    mosaicPosition: {x: 4881, y: 2018}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -4898,7 +5294,7 @@ ScriptedImporter:
     parentIndex: 212
     spriteID: b705cd335be83ec40b7ba17967b51fec
     layerID: 601
-    mosaicPosition: {x: 1945, y: 12250}
+    mosaicPosition: {x: 5001, y: 2977}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -4918,7 +5314,7 @@ ScriptedImporter:
     parentIndex: 212
     spriteID: 34c26310089758e45aa9925a0cf4ac43
     layerID: 599
-    mosaicPosition: {x: 2075, y: 12250}
+    mosaicPosition: {x: 4990, y: 2619}
     flatten: 0
     isImported: 1
     isVisible: 1
