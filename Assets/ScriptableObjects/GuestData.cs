@@ -7,11 +7,15 @@ public class GuestData : ScriptableObject {
     public WeaponData weapon;
     public WorkData work;
     public TextAsset dialogue;
-    public string invitationExpDate;
-    public string workLicense;
-    public Sprite photo;
-    public string weaponCertificate;
+
+
 
     public TextAsset crystalFailText;
+
+    public InvitationData invitation;
+    public LicenseData workLicense;
+    public Sprite photo;
+    public VerificationData weaponCertificate;
+
     public bool shouldAllowIn = true;
 }
