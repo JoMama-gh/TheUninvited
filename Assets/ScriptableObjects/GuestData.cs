@@ -6,12 +6,16 @@ public class GuestData : ScriptableObject {
     public RegionData region;
     public WeaponData weapon;
     public WorkData work;
-    public string invitationExpDate;
-    public string workLicense;
+    public TextAsset dialogue;
+
+
+
+    public TextAsset crystalFailText;
+
+    public InvitationData invitation;
+    public LicenseData workLicense;
     public Sprite photo;
-    public string weaponCertificate;
-    public string discussionStart;
-    public string discussionEnd;
-    public string interrogation;
+    public VerificationData weaponCertificate;
+
     public bool shouldAllowIn = true;
 }

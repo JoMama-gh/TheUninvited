@@ -16,8 +16,12 @@ public class Dialogues : MonoBehaviour
     public TMP_Text dialogueDisplay;
 
     public void LoadNewDialogue(TextAsset dialogueText) {
-        var lines = dialogueText.text.Split(System.Environment.NewLine);
         
+        var lines = dialogueText.text.Split(System.Environment.NewLine);
+        beginLines.Clear();
+        interrogationLines.Clear();
+        endWelcomeLines.Clear();
+        endNopeLines.Clear();
         var output = beginLines;
         foreach (var line in lines) {
             
@@ -35,7 +39,7 @@ public class Dialogues : MonoBehaviour
         }
 
     }
-    IEnumerator RunDialogue(List<string> lines) {
+    public IEnumerator RunDialogue(List<string> lines) {
         // TODO: disable UI interaction while dialogue is running
         bool playerSpeaking = true;
         foreach (var line in lines) {
@@ -57,8 +61,8 @@ public class Dialogues : MonoBehaviour
     void Start()
     {
         // debug only
-        LoadNewDialogue(dialogueText);
-        StartCoroutine(RunDialogue(beginLines));
+       // LoadNewDialogue(dialogueText);
+        
     }
 
     void Update()
