@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 43fe7e3143daacd4abcb7d40267e967c
+guid: 546fd94b4643fd0468f3a5c2fb836be6
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 782016678871236772
-    second: PLACEHOLDER_Lever_Down_0
+      213: -2327950151068635646
+    second: MagicWand_BG_Small_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: PLACEHOLDER_Lever_Down_0
+      name: MagicWand_BG_Small_0
       rect:
         serializedVersion: 2
-        x: 225
-        y: 239
-        width: 456
-        height: 485
+        x: 467
+        y: 614
+        width: 920
+        height: 965
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4a00d80b6084ada00800000000000000
-      internalID: 782016678871236772
+      spriteID: 20eacbeeba571bfd0800000000000000
+      internalID: -2327950151068635646
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      PLACEHOLDER_Lever_Down_0: 782016678871236772
+      MagicWand_BG_Small_0: -2327950151068635646
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
