@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 5f2b6b1af0c43dd4cad774d2f9fb6ef0
+guid: 93b93f5990bb2654e92d5763ff4a2306
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 3618930184946709005
-    second: PLACEHOLDER_MagicWand_0
+      213: 6405100956897766455
+    second: Lever_Base_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: PLACEHOLDER_MagicWand_0
+      name: Lever_Base_0
       rect:
         serializedVersion: 2
-        x: 157
-        y: 349
-        width: 443
-        height: 523
+        x: 987
+        y: 615
+        width: 514
+        height: 730
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d02ffac44d5093230800000000000000
-      internalID: 3618930184946709005
+      spriteID: 73ce766726d73e850800000000000000
+      internalID: 6405100956897766455
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      PLACEHOLDER_MagicWand_0: 3618930184946709005
+      Lever_Base_0: 6405100956897766455
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

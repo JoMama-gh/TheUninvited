@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 0129ac901d07d5a4389a0d911df97ae3
+guid: 4479902a5da872945828f7ef26c658a6
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 2053969574507119288
-    second: PLACEHOLDER_Lever_Up_0
+      213: 8170731564894290517
+    second: WeaponCertificate_Sword_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: PLACEHOLDER_Lever_Up_0
+      name: WeaponCertificate_Sword_0
       rect:
         serializedVersion: 2
-        x: 225
-        y: 324
-        width: 425
-        height: 557
+        x: 0
+        y: 0
+        width: 463
+        height: 628
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8b205f3127a218c10800000000000000
-      internalID: 2053969574507119288
+      spriteID: 55288906115446170800000000000000
+      internalID: 8170731564894290517
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      PLACEHOLDER_Lever_Up_0: 2053969574507119288
+      WeaponCertificate_Sword_0: 8170731564894290517
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
