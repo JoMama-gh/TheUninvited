@@ -8,6 +8,7 @@ using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 using System.Collections.Generic;
 using UnityEngine.UI;
+using TMPro;
 
 public class GameManager : MonoBehaviour { 
     enum GameState { Menu, GameRunning };
@@ -17,6 +18,7 @@ public class GameManager : MonoBehaviour {
 
     [SerializeField] Image guestVisual;
     [SerializeField] Dialogues dialogues;
+    [SerializeField] TextMeshProUGUI InvitationTexts;
 
     // [SerializeField] int currentDay = 0; // visible just for debug
     // [SerializeField] int currentGuest = 0; // visible just for debug
@@ -85,6 +87,13 @@ public class GameManager : MonoBehaviour {
 
 
         // TODO: spawn documents
+        var inv = guest.invitation;
+        if (inv != null)
+        {
+            InvitationTexts.transform.parent.gameObject.SetActive(true);
+            InvitationTexts.text = inv.personName +
+                "\n"+inv.region.regionName;
+        }
         // TODO: enable guest interaction UI
 
         // wait for guest handling logic to call EndGuestInteraction()
