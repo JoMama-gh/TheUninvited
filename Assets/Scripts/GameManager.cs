@@ -8,13 +8,18 @@ using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 using System.Collections.Generic;
 using UnityEngine.UI;
+using TMPro;
 
-public class GameManager : MonoBehaviour, IDragHandler {
+public class GameManager : MonoBehaviour { 
     enum GameState { Menu, GameRunning };
     GameState gameState = GameState.Menu;
+    enum GuestOutCome { Undisided, Welcome, Nope};
+    GuestOutCome current = GuestOutCome.Undisided;
 
-    
-    //[SerializeField] 
+    [SerializeField] Image guestVisual;
+    [SerializeField] Dialogues dialogues;
+    [SerializeField] TextMeshProUGUI InvitationTexts;
+
     // [SerializeField] int currentDay = 0; // visible just for debug
     // [SerializeField] int currentGuest = 0; // visible just for debug
     [SerializeField] List<DayData> days;
@@ -68,27 +73,54 @@ public class GameManager : MonoBehaviour, IDragHandler {
     }
 
     IEnumerator RunGuest(GuestData guest) {
+        current = GuestOutCome.Undisided;
         print(guest.characterName + " entered the chat");
+        guestVisual.gameObject.SetActive(true);
+        guestVisual.sprite = guest.photo;
+        dialogues.LoadNewDialogue(guest.dialogue);
+
         // TODO: load guest data
         // TODO: animate entry
         // TODO: run guest entry dialogue 
+
+        yield return dialogues.RunDialogue(dialogues.beginLines);
+
+
         // TODO: spawn documents
+        var inv = guest.invitation;
+        if (inv != null)
+        {
+            InvitationTexts.transform.parent.gameObject.SetActive(true);
+            InvitationTexts.text = inv.personName +
+                "\n"+inv.region.regionName;
+        }
         // TODO: enable guest interaction UI
-        
+
         // wait for guest handling logic to call EndGuestInteraction()
         yield return new WaitUntil(() => guestInteractionOver);
         guestInteractionOver = false;
-        
+        yield return new WaitForSeconds(0.5f);
         // TODO: disable guest interaction UI
+
+        if (current == GuestOutCome.Undisided)
+            Debug.LogError("no decision for guest");
+        // TODO: run game logic based on decision
+        // dialogs etc!
+
         // TODO: guest departure
+        guestVisual.gameObject.SetActive(false);
         print(guest.characterName + " left the chat");
     }
 
-    public void OnDrag(PointerEventData eventData) {
-        // Haetaan hiiren/sormen sijainti uudella Input Systemillä
-        if (Pointer.current != null) {
-            Vector2 mousePos = Pointer.current.position.ReadValue();
-            transform.position = mousePos;
+    public void LetGuestIn(bool allowed)
+    {
+      if (allowed)
+        {
+           current = GuestOutCome.Welcome;
+           
         }
+      else { current = GuestOutCome.Nope; }
+
     }
-}
+   }
+   

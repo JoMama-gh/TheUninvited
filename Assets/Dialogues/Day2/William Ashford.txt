@@ -1,0 +1,9 @@
+Invitation, please.
+
+INTERROGATION
+Where is your invitation?
+I forgot it home, but is not a problem, is it? I am a very important royal guest.
+ENDWELCOME
+Welcome to the party!
+ENDNOPE
+Your documents are not right. Have a good swim in the moat!
