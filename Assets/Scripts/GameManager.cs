@@ -7,11 +7,14 @@ using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 using System.Collections.Generic;
+using UnityEngine.UI;
 
 public class GameManager : MonoBehaviour, IDragHandler {
     enum GameState { Menu, GameRunning };
     GameState gameState = GameState.Menu;
+
     
+    //[SerializeField] 
     // [SerializeField] int currentDay = 0; // visible just for debug
     // [SerializeField] int currentGuest = 0; // visible just for debug
     [SerializeField] List<DayData> days;
