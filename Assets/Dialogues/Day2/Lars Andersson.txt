@@ -1,0 +1,8 @@
+Invitation, please.
+Do you really need it? My charming personality should be enough, miss!
+
+INTERROGATION
+ENDWELCOME
+Welcome to the party!
+ENDNOPE
+Your documents are not right. Have a good splash in the moat!

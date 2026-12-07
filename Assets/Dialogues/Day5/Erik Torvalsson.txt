@@ -1,0 +1,13 @@
+Invitation, please.
+Marian, I do not have much time, so listen carefully.
+Who are you and how do you know my name?
+Roland sent me. My friend will come to see you soon. Our plan can change the future.
+What do you mean?
+I have no time to explain. Drop me into the moat, before the guards find me!
+
+INTERROGATION
+ENDWELCOME
+Welcome to the party!
+ENDNOPE
+Your documents are not right. Into the moat you go!
+

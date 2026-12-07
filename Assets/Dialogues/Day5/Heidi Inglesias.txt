@@ -1,0 +1,8 @@
+Invitation, please.
+
+INTERROGATION
+ENDWELCOME
+Welcome to the party!
+ENDNOPE
+Your documents are not right. Into the moat you go!
+

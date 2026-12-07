@@ -1,0 +1,11 @@
+Invitation, please.
+Are you entering the party on your own?
+No, with my husband.
+
+INTERROGATION
+How come you do not look like your portrait?
+I have just gained weigth.
+ENDWELCOME
+Welcome to the party!
+ENDNOPE
+Your documents are not right. Have a splash in the moat!
