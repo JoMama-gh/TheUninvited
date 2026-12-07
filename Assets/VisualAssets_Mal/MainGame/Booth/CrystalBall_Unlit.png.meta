@@ -1,16 +1,10 @@
 fileFormatVersion: 2
-guid: 579d78ddc853414478fee24faa628a73
+guid: 32b2e1182464f8b458742bf0b9032a4b
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5039038033681493847
-    second: PLACEHOLDER_Seal_Forged_0
-  - first:
-      213: 7516795400147625511
-    second: PLACEHOLDER_Seal_Forged_1
-  - first:
-      213: -3861230233112978903
-    second: PLACEHOLDER_Seal_Forged_2
+      213: 3684230285154607497
+    second: CrystalBall_Unlit_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -121,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: PLACEHOLDER_Seal_Forged_0
+      name: CrystalBall_Unlit_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 802
-        width: 5
-        height: 12
+        x: 491
+        y: 425
+        width: 1018
+        height: 1246
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -136,52 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9a05bb83b9db11ab0800000000000000
-      internalID: -5039038033681493847
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: PLACEHOLDER_Seal_Forged_1
-      rect:
-        serializedVersion: 2
-        x: 227
-        y: 381
-        width: 773
-        height: 437
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 726e61b3795015860800000000000000
-      internalID: 7516795400147625511
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: PLACEHOLDER_Seal_Forged_2
-      rect:
-        serializedVersion: 2
-        x: 613
-        y: 359
-        width: 10
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 92a5d478f872a6ac0800000000000000
-      internalID: -3861230233112978903
+      spriteID: 9816069ace3012330800000000000000
+      internalID: 3684230285154607497
       vertices: []
       indices: 
       edges: []
@@ -200,9 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      PLACEHOLDER_Seal_Forged_0: -5039038033681493847
-      PLACEHOLDER_Seal_Forged_1: 7516795400147625511
-      PLACEHOLDER_Seal_Forged_2: -3861230233112978903
+      CrystalBall_Unlit_0: 3684230285154607497
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
