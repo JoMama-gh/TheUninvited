@@ -16,8 +16,10 @@ MonoBehaviour:
   region: {fileID: 11400000, guid: 9da39698044e299419d779efc4706231, type: 2}
   weapon: {fileID: 0}
   work: {fileID: 11400000, guid: ea537f2523429b7419934033d8702f3e, type: 2}
-  invitationExpDate: 16.June
-  workLicense: Licenced
+  dialogue: {fileID: 4900000, guid: 9ce51b648b97407468f02f2e20f5f7bb, type: 3}
+  crystalFailText: {fileID: 4900000, guid: 76c2b7b0de3eb104f8a3e19c176615ab, type: 3}
+  invitation: {fileID: 0}
+  workLicense: {fileID: 0}
   photo: {fileID: 0}
-  weaponCertificate: 
-  dialogue: 
+  weaponCertificate: {fileID: 0}
+  shouldAllowIn: 1

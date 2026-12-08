@@ -923,7 +923,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 892749959}
   m_HandleRect: {fileID: 892749958}
   m_Direction: 2
-  m_Value: -0.0000010899124
+  m_Value: -0.0000012207021
   m_Size: 0
   m_NumberOfSteps: 0
   m_OnValueChanged:
@@ -2216,7 +2216,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1477192402145295946, guid: 917ed3a8096ef72409d88853a6f1d619, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1494579397531313684, guid: 917ed3a8096ef72409d88853a6f1d619, type: 3}
       propertyPath: m_SizeDelta.x
@@ -2448,7 +2448,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5494039789088320878, guid: 917ed3a8096ef72409d88853a6f1d619, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -15.000061
+      value: -15
       objectReference: {fileID: 0}
     - target: {fileID: 5531950123055261361, guid: 917ed3a8096ef72409d88853a6f1d619, type: 3}
       propertyPath: m_IsActive
