@@ -1,17 +1,11 @@
 Invitation, please.
-
 Huh? I'm just coming to the party.
-
-
 INTERROGATION
-New King could use me as a bodyguard in the coronation.
-
-What about your work license?
-
-My hands are lethal enough?!? They dont need a license!!! Here you can try these biceps, miss.
-
+You need an invitation to enter. 
+I do not have one, but the new king could use me as a bodyguard in the coronation.
+What about your work license and weapon certificate?
+I have no weapons - my hands are lethal enough! They don't need a license!!! Here you can try these biceps, miss.
 ENDWELCOME
 Oh right! you are welcome to come in.
-
 ENDNOPE
-No license. No party.
+No invitation. No party. Try swimming instead!

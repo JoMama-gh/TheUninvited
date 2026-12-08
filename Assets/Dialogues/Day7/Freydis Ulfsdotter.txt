@@ -1,6 +1,8 @@
 Invitation, please.
 Here you are. I'm entering legally. My jokes, however, might be illegal! Ha ha!
 INTERROGATION
+The portrait is missing. 
+I don't know anything about portraits. I was booked to perform here ages ago.
 ENDWELCOME
 Welcome to the party!
 ENDNOPE

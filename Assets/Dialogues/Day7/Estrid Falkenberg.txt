@@ -1,6 +1,6 @@
 Invitation, please.
 INTERROGATION
 ENDWELCOME
-Welcome to the party!
+Welcome to the coronation!
 ENDNOPE
 Your documents are not right. Have a good swim in the moat!

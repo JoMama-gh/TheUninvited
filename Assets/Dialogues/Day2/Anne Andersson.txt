@@ -4,7 +4,7 @@ No, with my husband.
 
 INTERROGATION
 How come you do not look like your portrait?
-I have just gained weigth.
+Excuse me! I have just gained a little weigth.
 ENDWELCOME
 Welcome to the party!
 ENDNOPE

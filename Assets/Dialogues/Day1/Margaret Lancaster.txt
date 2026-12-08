@@ -4,4 +4,4 @@ INTERROGATION
 ENDWELCOME
 Welcome to the party!
 ENDNOPE
-Your documents are not right. Have a good swim in the moat!
+Your documents are not right. Have a good dip in the moat!

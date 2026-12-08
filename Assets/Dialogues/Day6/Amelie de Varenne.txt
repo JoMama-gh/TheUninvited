@@ -1,13 +1,7 @@
 Invitation, please.
-
 It was a long journey. Let me in now. I need to rest.
-
-
 INTERROGATION
-
-
 ENDWELCOME
-Everything seems ok. There is good inn after the gate to the right. 
-
+Everything seems ok. Welcome to the festivities! By the way, there is good inn after the gate to the right. 
 ENDNOPE
-Now you can rest.
+Your documents are not right. Now you can rest in the moat!

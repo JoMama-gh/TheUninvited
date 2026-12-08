@@ -1,12 +1,13 @@
 Invitation, please.
 Dear Marian, you look stressed! 
 How do you know my name? 
-You do not know me, but i know you.
-I have fresh bread in my bag. You must let me in, so i can take it to your loved one. He must be hungry.
+You do not know me, but i know you. 
+
+I have fresh bread in my bag. You must let me in, so i can take it to Roland. He is really hungry.
 INTERROGATION
 You don't have a work license.
 Nooo! I forgot it at home. You should still think about your Roland!
 ENDWELCOME
 Welcome, and hurry up!
 ENDNOPE
-I can feed him by myself. Make a splash in the moat!
+I can feed Roland by myself. Make a splash in the moat!

@@ -1,14 +1,11 @@
 Invitation, please.
-
-Here you go. I'm so excited to see my friends and family.
-
+Here you go. I'm so excited to see the coronation!
 INTERROGATION
-Invitation seems to have wrong date?
+Invitation seems to have a wrong date?
+Listen, I just bought it from the black market - was really expensive! Please let me in! 
 
-I just bought it. Please let me in.
-
+I won't cause any trouble. I'm just a big fan of LowKi and want to see the show!
 ENDWELCOME
-Welcome to the party!
-
+Welcome to the festivities!
 ENDNOPE
-Your documenAts are not right. Have a good swim in the moat!
+Your documents are not right. Have a long swim in the moat!

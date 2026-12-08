@@ -16,10 +16,10 @@ MonoBehaviour:
   region: {fileID: 11400000, guid: 9da39698044e299419d779efc4706231, type: 2}
   weapon: {fileID: 11400000, guid: 51f71898f1f0780459e27a3a965f0839, type: 2}
   work: {fileID: 11400000, guid: dabfd9ba6bf551d429d8999bfad4574d, type: 2}
-  invitationExpDate: 16.June
-  workLicense: No licence
+  dialogue: {fileID: 4900000, guid: c099d5288ff58ac46ac53f6695781f61, type: 3}
+  crystalFailText: {fileID: 4900000, guid: 38278b993c9658d4d8f6a233f8ac4461, type: 3}
+  invitation: {fileID: 0}
+  workLicense: {fileID: 0}
   photo: {fileID: 0}
-  weaponCertificate: Mages wand
-  discussionStart: 
-  discussionEnd: 
-  interrogation: 
+  weaponCertificate: {fileID: 0}
+  shouldAllowIn: 1

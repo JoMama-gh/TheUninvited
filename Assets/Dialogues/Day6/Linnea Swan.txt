@@ -1,15 +1,13 @@
 Invitation, please.
+Listen, I am not entering for the party. My friend was here earlier. 
+Umm... who?
+Here is a portrait sketch. Take a good look at it and then give it back to me. 
+Who is this...?
+You must let this woman in. Trust me on this one. It will change everything. Roland sends his love to you.
 
-Listen, I am not entering for the party. My friend was here earlier. Here is a portrait sketch. Take a good look at it and then give it back to me. You must let this woman in, no matter what invitation she has. You must trust me on this one. It will change everything. It will help Roland.
-
-
+Now pull the lever, before the guards get me! 
 INTERROGATION
-Umm... what???
-
-Ugh... Just do as I say. Now pull the lever.
-
 ENDWELCOME
-Come on in.
-
+Welcome to the coronation.
 ENDNOPE
-Ok.
+Hope the water is warm!

@@ -3,8 +3,8 @@ You are wearing a lovely dress today, my friend. The color suits your eyes!
 
 INTERROGATION
 I have never seen such a region.
-I think you need to wash ur eyes...
+I think you need to wash your eyes...
 ENDWELCOME
 Welcome to the coronation!
 ENDNOPE
-Your documents are not right. Have a good splash in the moat!
+Your documents are not right. Go swimming in the moat!

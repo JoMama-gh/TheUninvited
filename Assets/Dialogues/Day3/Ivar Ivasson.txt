@@ -1,8 +1,8 @@
 Invitation, please.
 INTERROGATION
 Interesting region you have there.
-I think you are seeing things.
+I think you are just seeing things.
 ENDWELCOME
 Welcome to the party!
 ENDNOPE
-I'll see you at the bottom of moat. Good day.
+Your documents are not right. I'll see you at the bottom of moat. Good day.

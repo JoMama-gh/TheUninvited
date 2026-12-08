@@ -2,8 +2,7 @@ Invitation, please.
 Such a lovely day, miss.
 .... yes.
 INTERROGATION
-
-ENDWELCOME
+ENDWELCOMES
 Have fun at the party.
 ENDNOPE
 To the MOAT!!!!

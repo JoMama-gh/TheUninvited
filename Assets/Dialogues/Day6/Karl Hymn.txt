@@ -1,18 +1,9 @@
 Invitation, please.
-
-Here. I'm sorry that I do not look like my photo.
-
+Here. I'm sorry that I do not look like my portrait much.
 Why is that?
-
-Try practising Sacbut for two weeks in a row and see if your appearance stays the same.
-
-
+Try practising sacbut for two weeks in a row and see if your appearance stays the same!
 INTERROGATION
-
-Hmm... is that so.
-
 ENDWELCOME
 Everything seems ok. Welcome!
-
 ENDNOPE
-Your documents are not right. Have a good swim in the moat.
+Your documents are not right. Go swimming in the moat!

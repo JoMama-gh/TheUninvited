@@ -5,8 +5,6 @@ I know your secret. I have a message from Roland.
 Oh...
 I went to see him in prison. You must send him food or he will starve.
 INTERROGATION
-I have never seen such a region.
-I think you need to wash ur eyes...
 ENDWELCOME
 Welcome to the festivities!
 ENDNOPE

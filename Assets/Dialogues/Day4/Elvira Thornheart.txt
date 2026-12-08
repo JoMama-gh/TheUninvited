@@ -1,13 +1,11 @@
 Invitation, please.
 Don't you know who I am?
 Everyone must bring an invitation.
-How dare you! I am the great black witch of the King!
+How dare you! The great black witch of the King needs no invitation!
 I'm sorry, I didn't recognise you, Elvira... 
 I will turn you into a frog for a moment to teach you a lesson!
 Please, no! I beg you...
 Do your job better in the future!
 INTERROGATION
 ENDWELCOME
-Welcome to the party!
 ENDNOPE
-Your documents are not right. Have a good swim in the moat!

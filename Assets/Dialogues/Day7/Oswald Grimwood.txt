@@ -2,6 +2,6 @@ Invitation, please.
 Here you are. Hope the party will be worth the long journey.
 INTERROGATION
 ENDWELCOME
-Welcome to the party!
+Welcome to the festivities!
 ENDNOPE
-Your documents are not right. Hope the moat water is nice and warm!
+Your documents are not right. Hope the moat water temperature is to your liking!

@@ -1,16 +1,10 @@
 Invitation, please.
-
 Here. Have you seen my brother yet?
-
 No I cant say I have.
-
 INTERROGATION
-Your picture does look quite odd?
-
-I hear that a lot. I'm afraid the artist was drunk doing that.
-
+Your portrait does look quite odd?
+I hear that a lot. I'm afraid the artist was drunk while doing that.
 ENDWELCOME
-Welcome to the party! You should get a new picture for the future.
-
+Welcome to the party! You should get a new portrait for the future. It's really bad...
 ENDNOPE
-I'm sorry, but maybe mudddy swim make it more accurate.
+Your documents are not right. I'm sorry, but maybe mudddy swim in the moat will make them more accurate...?

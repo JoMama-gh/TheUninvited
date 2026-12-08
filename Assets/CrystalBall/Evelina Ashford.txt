@@ -1,0 +1,1 @@
+You made a careless mistake by accepting a guest with an invalid invitation date!
