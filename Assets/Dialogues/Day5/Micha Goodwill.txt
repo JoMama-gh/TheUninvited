@@ -1,9 +1,12 @@
 Invitation, please.
 Great to be part of this great coronation. I get to sing for the new king!
-
 INTERROGATION
+There is a wrong region in the invitation. How come?
+That's where I come from! 
+
+Should there be some other region?
 ENDWELCOME
 Welcome to the party!
 ENDNOPE
-Your documents are not right. Have a fun swim in the moat!
+Your documents are not right. Have fun plunging into the moat!
 

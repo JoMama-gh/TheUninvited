@@ -1,14 +1,9 @@
 Invitation, please.
-
 Here you go miss.
-
 INTERROGATION
 You have an axe. Where is your weapon certification? 
-
-Are you sure its needed for little axe?
-
+Are you sure its needed for a little axe?
 ENDWELCOME
 Welcome to the party. Have fun.
-
 ENDNOPE
-It's big enough for me to see it.
+Your documents are not right. Have fun in the moat!

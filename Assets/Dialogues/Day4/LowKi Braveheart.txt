@@ -1,7 +1,10 @@
 Invitation, please.
-Kumbaya, My Lord, Kumbayaaa.... Oh, sorry, just practising for the party! Here are my documents.
+Kumbaya, My Lord, Kumbayaaa.... 
+
+Oh, sorry, just practising for the party! Here is my invitation.
 INTERROGATION
+Where is the working licence? / What licence? I know nothing about licences! I just sing, baby!
 ENDWELCOME
 Welcome to the party!
 ENDNOPE
-Your documents are not right. Have a good swim in the moat!
+Your documents are not right. Try singing in the moat!

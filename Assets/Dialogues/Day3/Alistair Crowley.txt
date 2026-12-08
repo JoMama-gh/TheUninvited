@@ -1,9 +1,9 @@
 Invitation, please.
-Here. I'm not smuggling anything. Except a few dad jokes. Hahaa!
+Here. I'm not smuggling anything. Except perhaps a few dad jokes. Ha ha!
 INTERROGATION
-Nice try Mr. Alistair, nice try. 
-What do you mean?
+Nice try there Mr. Alistair. Northwatch people are not allowed. 
+What do you mean? Of course we are!
 ENDWELCOME
 Hah! Welcome!
 ENDNOPE
-I hope you swim as good as you lie. You sick Northern.
+Your documents are not right. I hope you swim as good as you lie. You sick Northern.

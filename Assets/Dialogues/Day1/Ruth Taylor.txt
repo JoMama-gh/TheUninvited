@@ -2,7 +2,7 @@ Invitation, please.
 Here.
 INTERROGATION
 Your invitation has expired.
-It should not be...?
+It should be ok...?
 ENDWELCOME
 Welcome to the party!
 ENDNOPE

@@ -1,10 +1,9 @@
 Invitation, please.
 I am working for the King and I am in a great hurry. Let me in immediately!
-
 INTERROGATION
 Your work licence and weapon certificate are missing. Where are they?
-nly fools believe in documents...
+Only fools believe in documents...
 ENDWELCOME
 Welcome to the party!
 ENDNOPE
-Your documents are not right. Have a splash in the moat!
+Your documents are not right. I think you need a splash in the moat!

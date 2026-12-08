@@ -1,6 +1,5 @@
 Invitation, please.
 It was a long journey. Let me in quickly, I need to rest.
-
 INTERROGATION
 ENDWELCOME
 Welcome to the party!

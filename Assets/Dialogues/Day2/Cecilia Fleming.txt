@@ -3,7 +3,7 @@ You are wearing a lovely dress today, my friend. The color suits your eyes!
 
 INTERROGATION
 Where is the portrait?
-My dog ate it...
+What are you talking about? This is my invitation and it should be enough.
 ENDWELCOME
 Welcome to the party!
 ENDNOPE

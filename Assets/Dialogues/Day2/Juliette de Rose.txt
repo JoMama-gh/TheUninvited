@@ -1,6 +1,8 @@
 Invitation, please.
 
 INTERROGATION
+People from Westwatch are not invited.
+What do you mean? I just want to join the party and see the coronation!
 ENDWELCOME
 Welcome to the party!
 ENDNOPE
