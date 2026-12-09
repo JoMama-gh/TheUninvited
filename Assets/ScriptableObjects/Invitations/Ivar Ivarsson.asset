@@ -17,3 +17,4 @@ MonoBehaviour:
   picture: {fileID: 0}
   region: {fileID: 11400000, guid: 8c5b0e57c3d5a6341b20c725ab2bd23d, type: 2}
   title: {fileID: 11400000, guid: a1ebd76e977f5234fa500d2dfe364878, type: 2}
+  seal: {fileID: -7016483481501161483, guid: da0e6548aeb1cab4aa1d01fb12e190a1, type: 3}

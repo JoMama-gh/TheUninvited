@@ -14,4 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LicenseData
   personName: Robert Blackthorn
   title: {fileID: 11400000, guid: 31fbf971de6a1594bab865ac3954bf84, type: 2}
-  picture: {fileID: 0}
+  picture: {fileID: -6377408081112009089, guid: beef19e82850d0642bfc343e272b9bc1, type: 3}
