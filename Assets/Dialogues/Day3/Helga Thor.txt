@@ -5,8 +5,6 @@ You do not know me, but i know you.
 
 I have fresh bread in my bag. You must let me in, so i can take it to Roland. He is really hungry.
 INTERROGATION
-You don't have a work license.
-Nooo! I forgot it at home. You should still think about your Roland!
 ENDWELCOME
 Welcome, and hurry up!
 ENDNOPE

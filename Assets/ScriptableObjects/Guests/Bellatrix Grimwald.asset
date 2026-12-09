@@ -18,8 +18,8 @@ MonoBehaviour:
   work: {fileID: 11400000, guid: ef362147a6f199d4fa6ba69d84c04363, type: 2}
   dialogue: {fileID: 4900000, guid: 5cab4e8da7d50e84c9b902f987f547af, type: 3}
   crystalFailText: {fileID: 4900000, guid: b62b7d4c0769b5b4eb084450f1f16495, type: 3}
-  invitation: {fileID: 0}
+  invitation: {fileID: 11400000, guid: 062657a6b288eca4b9441a1d3570cfed, type: 2}
   workLicense: {fileID: 0}
   photo: {fileID: 0}
   weaponCertificate: {fileID: 0}
-  shouldAllowIn: 1
+  shouldAllowIn: 0

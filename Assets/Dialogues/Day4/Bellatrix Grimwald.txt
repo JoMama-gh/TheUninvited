@@ -1,8 +1,8 @@
 Invitation, please.
-I am working for the King and I am in a great hurry. Let me in immediately!
+I am working for the King and I am in a great hurry. Let me in immediately! I am one of king's bodyguards.
 INTERROGATION
-I see that you have a sword. Where is the verification for it?
-I don't need one! Can't you see, I am one of king's bodyguards.
+Where is your working licence?
+Let me in immediately! I am one of king's bodyguards!
 ENDWELCOME
 Welcome to the party!
 ENDNOPE

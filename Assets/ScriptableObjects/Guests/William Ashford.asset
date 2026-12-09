@@ -22,4 +22,4 @@ MonoBehaviour:
   workLicense: {fileID: 0}
   photo: {fileID: 0}
   weaponCertificate: {fileID: 0}
-  shouldAllowIn: 1
+  shouldAllowIn: 0

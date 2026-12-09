@@ -2,7 +2,7 @@ Invitation, please.
 I'm coming with my brother to cook for the party. We always cook together. 
 
 INTERROGATION
-How come you do not look like your photo?
+How come you do not look like your portrait?
 Oh, that. I went on a diet and lost a lot of weight.
 ENDWELCOME
 Welcome to the party!

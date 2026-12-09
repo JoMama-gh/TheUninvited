@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fbc364e26a4084a48a4d06b808547b7e, type: 3}
+  m_Name: Day1
+  m_EditorClassIdentifier: Assembly-CSharp::DayData
+  dayName: Monday
+  arrivingGuests:
+  - {fileID: 11400000, guid: 39a5d282f52f7234199292690b0bbf75, type: 2}
+  - {fileID: 11400000, guid: c43999b6d090f9146a522f2497ad95cf, type: 2}
+  - {fileID: 11400000, guid: 3fc19a1dff6bf804791c068c0dab69df, type: 2}
+  - {fileID: 11400000, guid: 0771723490d276c4c8e121347d83f5d4, type: 2}
+  - {fileID: 11400000, guid: e3476a81c8900d348bca658af10708c5, type: 2}
+  - {fileID: 11400000, guid: d3c1b6ae7ebcc3a459193024b16fc4f4, type: 2}
+  - {fileID: 11400000, guid: 154fc3179efc6b44fb86800939a74c6c, type: 2}
+  - {fileID: 11400000, guid: 80201789aae23a140a9f057b49557ced, type: 2}

@@ -1,9 +1,7 @@
 Invitation, please.
 I was invited to bring desserts for the coronation. Let me in quickly before my chocolates melt!
 INTERROGATION
-Do you have a work license?
-I'm the Masterchef of chocolates - you must let me in!
 ENDWELCOME
-Oh, of course. Welcome!
+Welcome!
 ENDNOPE
-Mmmm... Next time just bring the license. Have fun splashing in the moat!
+Have fun splashing in the moat!
