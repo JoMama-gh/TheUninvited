@@ -9,8 +9,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a909860657b8440fe833792e4ee76c06, type: 3}
+  m_Script: {fileID: 11500000, guid: b186f04232db143fc9ffbaedc2fdcc93, type: 3}
   m_Name: Roland Ulvheim
-  m_EditorClassIdentifier: Assembly-CSharp::WorkData
-  Title: {fileID: 11400000, guid: f1543f5f3c339cd489f630c9a645c3e2, type: 2}
-  name: Roland Ulvheim
+  m_EditorClassIdentifier: Assembly-CSharp::LicenseData
+  personName: Roland Ulvheim
+  title: {fileID: 11400000, guid: f1543f5f3c339cd489f630c9a645c3e2, type: 2}
+  picture: {fileID: 0}

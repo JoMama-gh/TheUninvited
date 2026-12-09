@@ -4,4 +4,5 @@ using UnityEngine;
 public class VerificationData : ScriptableObject {
     public string personName;
     public WeaponData weapon;
+    public Sprite picture;
 }

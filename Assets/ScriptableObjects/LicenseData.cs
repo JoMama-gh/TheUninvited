@@ -4,5 +4,6 @@ using UnityEngine;
 public class LicenseData : ScriptableObject {
     public string personName;
     public WorkData title;
-    // public Sprite icon; ?
+    public Sprite picture;
+    
 }
