@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790571f984aa648ad8d62199e086b148, type: 3}
+  m_Name: Robert Blackthorn
+  m_EditorClassIdentifier: Assembly-CSharp::InvitationData
+  personName: Robert Blackthorn
+  expirationDate: 15.6.
+  picture: {fileID: 0}
+  region: {fileID: 11400000, guid: 879b5e9d2da63ae46b39cae674e0547f, type: 2}
+  title: {fileID: 11400000, guid: 31fbf971de6a1594bab865ac3954bf84, type: 2}

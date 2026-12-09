@@ -3,7 +3,8 @@ Kumbaya, My Lord, Kumbayaaa....
 
 Oh, sorry, just practising for the party! Here is my invitation.
 INTERROGATION
-Where is the working licence? / What licence? I know nothing about licences! I just sing, baby!
+Where is the working licence?
+What licence? I know nothing about licences! I just sing, baby!
 ENDWELCOME
 Welcome to the party!
 ENDNOPE

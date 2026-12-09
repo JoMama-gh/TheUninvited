@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 153678f160cad4b9fb3e276c6f124040, type: 3}
+  m_Name: Erik Torvalsson
+  m_EditorClassIdentifier: Assembly-CSharp::GuestData
+  characterName: Eric Torvalsson
+  region: {fileID: 0}
+  weapon: {fileID: 0}
+  work: {fileID: 0}
+  dialogue: {fileID: 4900000, guid: 2304bf4b3c759ce4fbc2a728f6f64adc, type: 3}
+  crystalFailText: {fileID: 4900000, guid: f547d4ae26b03ba4e9c83dec6470018b, type: 3}
+  invitation: {fileID: 0}
+  workLicense: {fileID: 0}
+  photo: {fileID: 0}
+  weaponCertificate: {fileID: 0}
+  shouldAllowIn: 0
