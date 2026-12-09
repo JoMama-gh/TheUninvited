@@ -118,13 +118,13 @@ TextureImporter:
       name: WorkLicense_Plain_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 976
+        x: 495
+        y: 315
+        width: 1035
         height: 1600
       alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 141, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
@@ -140,7 +140,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 1e8b9b51a6862e2449521f35ddb84319
     internalID: 0
     vertices: []
     indices: 
