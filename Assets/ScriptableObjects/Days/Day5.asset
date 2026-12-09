@@ -12,5 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fbc364e26a4084a48a4d06b808547b7e, type: 3}
   m_Name: Day5
   m_EditorClassIdentifier: Assembly-CSharp::DayData
-  dayName: Tuesday
-  arrivingGuests: []
+  dayName: Friday
+  arrivingGuests:
+  - {fileID: 11400000, guid: 8804c966f2e74354481ea753413a3d40, type: 2}
+  - {fileID: 11400000, guid: bfb2aea6e1b5a5349ac72e56136fed30, type: 2}
+  - {fileID: 11400000, guid: 65198d8cbff093144b4a63fac402d136, type: 2}
+  - {fileID: 11400000, guid: fe65e53e0788038449cdf78ab7107967, type: 2}
+  - {fileID: 11400000, guid: eb3f2d8e6d9442d4093ce39f36cb3f53, type: 2}
+  - {fileID: 11400000, guid: ff7d380e90679d04b8e1df4ce7499022, type: 2}
+  - {fileID: 11400000, guid: 21a75c0d537cd9a418e1057c31a90fc0, type: 2}
+  - {fileID: 11400000, guid: 642e2abfc1bdd514ab38dc6b72cc2b85, type: 2}
