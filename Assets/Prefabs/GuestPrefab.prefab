@@ -137,4 +137,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0357233f01d9c43dea4d7bf1a3e32c6d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Guest
-  data: {fileID: 11400000, guid: 4c27e41e88d3f46749e5390434edf9b3, type: 2}
+  data: {fileID: 0}
