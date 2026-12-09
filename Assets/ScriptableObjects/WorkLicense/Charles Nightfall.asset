@@ -14,4 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LicenseData
   personName: Charles Nightfall
   title: {fileID: 11400000, guid: ef362147a6f199d4fa6ba69d84c04363, type: 2}
-  picture: {fileID: 0}
+  picture: {fileID: -939499780226556405, guid: bdacbca531e4c1f4cab6a9feae36d1b4, type: 3}

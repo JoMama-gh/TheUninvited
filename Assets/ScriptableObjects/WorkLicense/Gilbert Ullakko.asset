@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LicenseData
   personName: Gilbert Ullakko
   title: {fileID: 11400000, guid: 11d2049202bff4aff948062d63b7b43b, type: 2}
+  picture: {fileID: 7518851633905103579, guid: 204119b72481d3a42a4ecb383ce8ce61, type: 3}
