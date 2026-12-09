@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::VerificationData
   personName: Micha Goodwill
   weapon: {fileID: 11400000, guid: e095e4371ab840648be5b4e1a3030f4b, type: 2}
+  picture: {fileID: 1599589931090906041, guid: 8632499ced345254ca6dab4c30da9957, type: 3}

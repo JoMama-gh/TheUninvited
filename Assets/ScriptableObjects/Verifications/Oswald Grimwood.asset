@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::VerificationData
   personName: Oswald Grimwood
   weapon: {fileID: 11400000, guid: 57bb9d3aad431ae45885df87c74026ee, type: 2}
+  picture: {fileID: 8170731564894290517, guid: 4479902a5da872945828f7ef26c658a6, type: 3}

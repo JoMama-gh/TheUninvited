@@ -14,4 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LicenseData
   personName: Emma Hymn
   title: {fileID: 11400000, guid: d2d3b4e5f1bcab549b2eb28c15ac6d0a, type: 2}
-  picture: {fileID: 0}
+  picture: {fileID: 1727241335360327037, guid: 0d696fdfbf9c31b418f82808154e2e39, type: 3}

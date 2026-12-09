@@ -14,4 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LicenseData
   personName: Roland Ulvheim
   title: {fileID: 11400000, guid: f1543f5f3c339cd489f630c9a645c3e2, type: 2}
-  picture: {fileID: 0}
+  picture: {fileID: 5163618308776806895, guid: a8875e8f895ad7b42b4e91c4fdd5c078, type: 3}

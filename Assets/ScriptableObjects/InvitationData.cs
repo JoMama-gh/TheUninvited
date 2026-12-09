@@ -7,4 +7,5 @@ public class InvitationData : ScriptableObject {
     public Sprite picture;
     public RegionData region;
     public WorkData title;
+    public Sprite seal;
 }
