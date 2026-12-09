@@ -21,5 +21,5 @@ MonoBehaviour:
   invitation: {fileID: 11400000, guid: 3a44c63302ad86648976b9a9e428dae0, type: 2}
   workLicense: {fileID: 0}
   photo: {fileID: 0}
-  weaponCertificate: {fileID: 0}
+  weaponCertificate: {fileID: 11400000, guid: e1070c1593bd3a4488b870af351212ae, type: 2}
   shouldAllowIn: 1
