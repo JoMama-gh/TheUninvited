@@ -27,7 +27,7 @@ RectTransform:
   m_GameObject: {fileID: 6100730447788800520}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1.5, y: 1.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -35,7 +35,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 13.41, y: -167.70001}
-  m_SizeDelta: {x: 1946.81, y: 345.67}
+  m_SizeDelta: {x: 1280, y: 345.67}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7198533994988924617
 CanvasRenderer:
@@ -67,7 +67,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: -4335396999992442729, guid: b1c06416ac3b2dd4c9a54a2c02fc49bd, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
