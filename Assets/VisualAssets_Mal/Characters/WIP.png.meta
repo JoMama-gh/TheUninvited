@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 8740eaeab3eeb9c4a9fafc1d8b5d4a22
+guid: 1d67ca4771e1ed24e858e8b143bedad0
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1494958845586441042
-    second: Elvira_Thornheart_0
+      213: -691415874999278428
+    second: WIP_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Elvira_Thornheart_0
+      name: WIP_0
       rect:
         serializedVersion: 2
-        x: 191
+        x: 0
         y: 0
-        width: 1323
-        height: 1825
+        width: 1306
+        height: 1727
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 253020146292fb410800000000000000
-      internalID: 1494958845586441042
+      spriteID: 4a42a9acce89766f0800000000000000
+      internalID: -691415874999278428
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Elvira_Thornheart_0: 1494958845586441042
+      WIP_0: -691415874999278428
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
