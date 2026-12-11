@@ -118,12 +118,12 @@ TextureImporter:
       name: DateBG_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 1325
-        height: 614
+        x: 327
+        y: 751
+        width: 1346
+        height: 660
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -136,11 +136,33 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: DateBG_1
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 627
+        width: 55
+        height: 320
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c96f126d44a4431499f690ae1a01a9a3
+      internalID: 1905888508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: cd3d47dea6a390d4eb93c0fba4216143
     internalID: 0
     vertices: []
     indices: 
@@ -151,6 +173,7 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       DateBG_0: 1816000873882418855
+      DateBG_1: 1905888508
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

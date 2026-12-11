@@ -47,6 +47,9 @@ TagManager:
   - name: Desk
     uniqueID: 48982659
     locked: 0
+  - name: Header
+    uniqueID: 1529186651
+    locked: 0
   m_RenderingLayers:
   - Default
   m_MigratedRenderPipelines: []

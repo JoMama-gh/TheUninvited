@@ -19,6 +19,8 @@ public class GameManager : MonoBehaviour {
     [SerializeField] Image guestVisual;
     [SerializeField] Dialogues dialogues;
     [SerializeField] TextMeshProUGUI InvitationTexts;
+    [SerializeField] TextMeshProUGUI VerificationTexts;
+    [SerializeField] TextMeshProUGUI LicenceTexts;
 
     // [SerializeField] int currentDay = 0; // visible just for debug
     // [SerializeField] int currentGuest = 0; // visible just for debug
@@ -94,6 +96,23 @@ public class GameManager : MonoBehaviour {
             InvitationTexts.text = inv.personName +
                 "\n"+inv.region.regionName;
         }
+
+        var ver = guest.weaponCertificate;
+        if (ver != null)
+        {
+            VerificationTexts.transform.parent.gameObject.SetActive(true);
+            VerificationTexts.text = ver.personName +
+                "\n" + ver.weapon;
+        }
+
+        var lic = guest.workLicense;
+        if (lic != null)
+        {
+            LicenceTexts.transform.parent.gameObject.SetActive(true);
+            LicenceTexts.text = lic.personName +
+                "\n" + lic.title;
+        }
+
         // TODO: enable guest interaction UI
 
         // wait for guest handling logic to call EndGuestInteraction()
@@ -101,6 +120,13 @@ public class GameManager : MonoBehaviour {
         guestInteractionOver = false;
         yield return new WaitForSeconds(0.5f);
         // TODO: disable guest interaction UI
+        InvitationTexts.transform.parent.gameObject.SetActive(false);
+        yield return new WaitForSeconds(0.5f);
+        LicenceTexts.transform.parent.gameObject.SetActive(false);
+        yield return new WaitForSeconds(0.5f);
+        LicenceTexts.transform.parent.gameObject.SetActive(false);
+        yield return new WaitForSeconds(0.5f);
+
 
         if (current == GuestOutCome.Undisided)
             Debug.LogError("no decision for guest");
