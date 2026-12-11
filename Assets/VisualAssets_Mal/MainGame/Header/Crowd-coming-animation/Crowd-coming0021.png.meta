@@ -1,0 +1,457 @@
+fileFormatVersion: 2
+guid: f14bcd3405be8d943b1336131804fe6f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6999186394230870856
+    second: Crowd-coming0021_0
+  - first:
+      213: 2886576621900437914
+    second: Crowd-coming0021_1
+  - first:
+      213: 4487368199252222914
+    second: Crowd-coming0021_2
+  - first:
+      213: 1373148063012820344
+    second: Crowd-coming0021_3
+  - first:
+      213: 5372822907451346380
+    second: Crowd-coming0021_4
+  - first:
+      213: 1001240555239651742
+    second: Crowd-coming0021_5
+  - first:
+      213: 870397797153446378
+    second: Crowd-coming0021_6
+  - first:
+      213: 3379643120651347333
+    second: Crowd-coming0021_7
+  - first:
+      213: -4188076076314011174
+    second: Crowd-coming0021_8
+  - first:
+      213: -1236865760583998
+    second: Crowd-coming0021_9
+  - first:
+      213: 7229702907684014495
+    second: Crowd-coming0021_10
+  - first:
+      213: 1155958682075949928
+    second: Crowd-coming0021_11
+  - first:
+      213: -1848087655387001299
+    second: Crowd-coming0021_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Crowd-coming0021_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 16
+        width: 36
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc2f17ce05edde90800000000000000
+      internalID: -6999186394230870856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crowd-coming0021_1
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 16
+        width: 62
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a999255d42e2f0820800000000000000
+      internalID: 2886576621900437914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crowd-coming0021_2
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 16
+        width: 52
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c320d42a95564e30800000000000000
+      internalID: 4487368199252222914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crowd-coming0021_3
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 16
+        width: 40
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87515e753e66e0310800000000000000
+      internalID: 1373148063012820344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crowd-coming0021_4
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 16
+        width: 37
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd08b7c7f9109a40800000000000000
+      internalID: 5372822907451346380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crowd-coming0021_5
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 16
+        width: 44
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9936cdeafe15ed00800000000000000
+      internalID: 1001240555239651742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crowd-coming0021_6
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 16
+        width: 42
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae91d985f26441c00800000000000000
+      internalID: 870397797153446378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crowd-coming0021_7
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 16
+        width: 44
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 585240a1387e6ee20800000000000000
+      internalID: 3379643120651347333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crowd-coming0021_8
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 16
+        width: 37
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad9ddfa7ff6f0e5c0800000000000000
+      internalID: -4188076076314011174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crowd-coming0021_9
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 16
+        width: 40
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ce94bfb31b9bfff0800000000000000
+      internalID: -1236865760583998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crowd-coming0021_10
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 16
+        width: 52
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f994d1c6d70155460800000000000000
+      internalID: 7229702907684014495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crowd-coming0021_11
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 16
+        width: 62
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b6a2cfb4aca0010800000000000000
+      internalID: 1155958682075949928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crowd-coming0021_12
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 16
+        width: 37
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2e8fdaa1164a56e0800000000000000
+      internalID: -1848087655387001299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Crowd-coming0021_0: -6999186394230870856
+      Crowd-coming0021_1: 2886576621900437914
+      Crowd-coming0021_10: 7229702907684014495
+      Crowd-coming0021_11: 1155958682075949928
+      Crowd-coming0021_12: -1848087655387001299
+      Crowd-coming0021_2: 4487368199252222914
+      Crowd-coming0021_3: 1373148063012820344
+      Crowd-coming0021_4: 5372822907451346380
+      Crowd-coming0021_5: 1001240555239651742
+      Crowd-coming0021_6: 870397797153446378
+      Crowd-coming0021_7: 3379643120651347333
+      Crowd-coming0021_8: -4188076076314011174
+      Crowd-coming0021_9: -1236865760583998
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
