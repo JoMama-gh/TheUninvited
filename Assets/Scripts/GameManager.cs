@@ -9,6 +9,7 @@ using UnityEngine.InputSystem;
 using System.Collections.Generic;
 using UnityEngine.UI;
 using TMPro;
+using UnityEditor.Search;
 
 public class GameManager : MonoBehaviour { 
     enum GameState { Menu, GameRunning };
@@ -66,10 +67,13 @@ public class GameManager : MonoBehaviour {
         print("Game over because days are over");
     }
     IEnumerator RunDay(DayData day) {
+        AudioFW.PlayLoop("GameBackground");
         // TODO: start day stuff
         for (int guestIdx = 0; guestIdx < day.arrivingGuests.Count; guestIdx++) {
             yield return RunGuest(day.arrivingGuests[guestIdx]);
         }
+        AudioFW.StopLoop("GameBackground");
+        yield return new WaitForSeconds(1f);
         // yield return new WaitUntil(() => dayOver);
         // TODO: end day stuff
     }
@@ -142,6 +146,7 @@ public class GameManager : MonoBehaviour {
     {
       if (allowed)
         {
+            AudioFW.Play("Seal");
            current = GuestOutCome.Welcome;
            
         }
