@@ -100,7 +100,7 @@ MonoBehaviour:
   m_fontSizeMax: 72
   m_fontStyle: 0
   m_HorizontalAlignment: 1
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -205,7 +205,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -894985723032057346, guid: 53b140a2c4c075b4786eafce969b1241, type: 3}
+  m_Sprite: {fileID: -1710869243936838628, guid: ac13db3b3d8b72940a58f11364f66f44, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
