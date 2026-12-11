@@ -22,6 +22,7 @@ public class GameManager : MonoBehaviour {
     [SerializeField] TextMeshProUGUI InvitationTexts;
     [SerializeField] TextMeshProUGUI VerificationTexts;
     [SerializeField] TextMeshProUGUI LicenceTexts;
+    [SerializeField] TextMeshProUGUI Datetext;
 
     // [SerializeField] int currentDay = 0; // visible just for debug
     // [SerializeField] int currentGuest = 0; // visible just for debug
@@ -67,6 +68,7 @@ public class GameManager : MonoBehaviour {
         print("Game over because days are over");
     }
     IEnumerator RunDay(DayData day) {
+        Datetext.text = day.date;
         AudioFW.PlayLoop("GameBackground");
         // TODO: start day stuff
         for (int guestIdx = 0; guestIdx < day.arrivingGuests.Count; guestIdx++) {

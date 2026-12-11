@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Day6
   m_EditorClassIdentifier: Assembly-CSharp::DayData
   dayName: Saturday
+  date: 15.6.
   arrivingGuests:
   - {fileID: 11400000, guid: cfa79ba002dbb914b8589463a59f9971, type: 2}
   - {fileID: 11400000, guid: d5fb3645f7c8b8145941d1b01d2c080a, type: 2}
