@@ -26,7 +26,8 @@ public class GameManager : MonoBehaviour {
     [SerializeField] TextMeshProUGUI LicenceTexts;
     [SerializeField] TextMeshProUGUI Datetext;
     [SerializeField] TextMeshProUGUI Crystalsmoketext;
-
+    [SerializeField] TextMeshProUGUI scrollText;
+    [SerializeField] TextMeshProUGUI rulebookText;
 
     public Animator crystalballanimator;
     public Animator bell;
@@ -99,6 +100,8 @@ public class GameManager : MonoBehaviour {
         print("Game over because days are over");
     }
     IEnumerator RunDay(DayData day) {
+        scrollText.text = day.scrolldata.text;
+        rulebookText.text = day.rulebookdata.text;
         Datetext.text = day.date;
         AudioFW.PlayLoop("GameBackground");
         // TODO: start day stuff
