@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InvitationData
   personName: Olavi Laurinpoika
   expirationDate: 11.6.
-  picture: {fileID: -5236266739311931709, guid: bdefc13d9cb8eb746834466fda8a602d, type: 3}
+  picture: {fileID: -5236266739311931709, guid: d1433f49df403404db8e3c2656399b98, type: 3}
   region: {fileID: 11400000, guid: 9da39698044e299419d779efc4706231, type: 2}
   title: {fileID: 11400000, guid: a47d5c813718db64aa44d79fc1fd6338, type: 2}
   seal: {fileID: 2436594637518469725, guid: e2d363acbb813aa4aa5294e5ef9851a2, type: 3}
