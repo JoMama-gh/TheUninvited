@@ -32,6 +32,8 @@ public class GameManager : MonoBehaviour {
     public Animator bell;
     public GameObject crystalballsmoke;
     public GameObject Gameopeningimage;
+    public Animator guesttomoat;
+
 
     // [SerializeField] int currentDay = 0; // visible just for debug
     // [SerializeField] int currentGuest = 0; // visible just for debug
@@ -187,6 +189,7 @@ public class GameManager : MonoBehaviour {
         print(guest.characterName + " left the chat");
 
         if ((current == GuestOutCome.Welcome && !guest.shouldAllowIn) ||
+
             (current == GuestOutCome.Nope && guest.shouldAllowIn))
 
         {
