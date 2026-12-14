@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 6b37cb60fbac8ff459580c4a87fd5734
+guid: 3f50ee4bc0b1a8d43aaa40f96915d3c5
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 7422088730518470483
-    second: GuardRonald_0
+      213: 1094327370719892577
+    second: Roland_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: GuardRonald_0
+      name: Roland_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 5400
-        height: 7200
+        width: 800
+        height: 798
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 35fbbf1606e800760800000000000000
-      internalID: 7422088730518470483
+      spriteID: 1641fb712f4df2f00800000000000000
+      internalID: 1094327370719892577
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      GuardRonald_0: 7422088730518470483
+      Roland_0: 1094327370719892577
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

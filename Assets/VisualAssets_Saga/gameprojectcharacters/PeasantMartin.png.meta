@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 88d8ee92a9cdf0649bc4a51c1c70f34f
+guid: df61211aa5d3f4f459fd36f4fa5e0838
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5344344091851221837
-    second: DuchessColoring2_0
+      213: -6759228436200046179
+    second: PeasantMartin_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: DuchessColoring2_0
+      name: PeasantMartin_0
       rect:
         serializedVersion: 2
-        x: 0
+        x: 52
         y: 0
-        width: 5400
-        height: 7200
+        width: 696
+        height: 941
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3b410cf2d5315d5b0800000000000000
-      internalID: -5344344091851221837
+      spriteID: d91c3989c856232a0800000000000000
+      internalID: -6759228436200046179
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      DuchessColoring2_0: -5344344091851221837
+      PeasantMartin_0: -6759228436200046179
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: a058c7d8a981d594589aea131ae2953c
+guid: ef863e8ccfc34e04db39ab287e70ba19
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1915007997863445697
-    second: MaidenJuliet_0
+      213: 4898589748382026997
+    second: Juliet_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: MaidenJuliet_0
+      name: Juliet_0
       rect:
         serializedVersion: 2
-        x: 0
+        x: 60
         y: 0
-        width: 5400
-        height: 7200
+        width: 680
+        height: 880
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1c4ceaeb0a9739a10800000000000000
-      internalID: 1915007997863445697
+      spriteID: 5fc4eac1c694bf340800000000000000
+      internalID: 4898589748382026997
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      MaidenJuliet_0: 1915007997863445697
+      Juliet_0: 4898589748382026997
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

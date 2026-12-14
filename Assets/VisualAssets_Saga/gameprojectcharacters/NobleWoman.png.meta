@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: a382fd4ea2ed8174a8294f22a5267ded
+guid: 1667015881fce14409d24697e3943495
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -7640776418485582231
-    second: RoyalMemberMargaret_0
+      213: 6949240023604737893
+    second: NobleWoman_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: RoyalMemberMargaret_0
+      name: NobleWoman_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 5400
-        height: 7200
+        width: 800
+        height: 909
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9664cf7745286f590800000000000000
-      internalID: -7640776418485582231
+      spriteID: 56733e99bf8a07060800000000000000
+      internalID: 6949240023604737893
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      RoyalMemberMargaret_0: -7640776418485582231
+      NobleWoman_0: 6949240023604737893
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

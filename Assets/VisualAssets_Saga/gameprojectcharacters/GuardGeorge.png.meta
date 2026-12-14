@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 393180f122ad8bd48b7b826bb5b765cc
+guid: da65056d4e58a244c9ff29646e0e13d9
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 6219522014348240267
-    second: JesterHenry_0
+      213: -6620857786081273714
+    second: GuardGeorge_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: JesterHenry_0
+      name: GuardGeorge_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 5400
-        height: 7200
+        width: 800
+        height: 791
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b85e2f1d15e205650800000000000000
-      internalID: 6219522014348240267
+      spriteID: e881f302cecfd14a0800000000000000
+      internalID: -6620857786081273714
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      JesterHenry_0: 6219522014348240267
+      GuardGeorge_0: -6620857786081273714
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

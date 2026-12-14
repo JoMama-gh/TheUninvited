@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 09544a4448c156b40a87b834282e8561
+guid: 4e6235e96275e934e8c88af0607b831f
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -118,10 +118,10 @@ TextureImporter:
       name: PeasantRuth_0
       rect:
         serializedVersion: 2
-        x: 0
+        x: 37
         y: 0
-        width: 5400
-        height: 7200
+        width: 727
+        height: 895
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

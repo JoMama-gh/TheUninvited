@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 2611c2156dc837c489bb9622df7d0008
+guid: 0efd50f7b86b68744b45ca677cd1a169
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 7510565958113851267
-    second: NobleManOlavi_0
+      213: -851870163418199812
+    second: DuchessAstrid_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: NobleManOlavi_0
+      name: DuchessAstrid_0
       rect:
         serializedVersion: 2
-        x: 0
+        x: 78
         y: 0
-        width: 5400
-        height: 7200
+        width: 642
+        height: 1015
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 387748b32f3ea3860800000000000000
-      internalID: 7510565958113851267
+      spriteID: cf844ba899c8d24f0800000000000000
+      internalID: -851870163418199812
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      NobleManOlavi_0: 7510565958113851267
+      DuchessAstrid_0: -851870163418199812
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

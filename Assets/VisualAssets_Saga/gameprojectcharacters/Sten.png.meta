@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 7f89d696aedadb94e929c9856beefd7b
+guid: ac64257e88bc1594b9db5212a4830035
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 7877547886076304769
-    second: RoyalMemberIsabella_0
+      213: -6033911691745692149
+    second: Sten_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: RoyalMemberIsabella_0
+      name: Sten_0
       rect:
         serializedVersion: 2
-        x: 0
+        x: 55
         y: 0
-        width: 5400
-        height: 7200
+        width: 690
+        height: 892
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 18d15bab01ca25d60800000000000000
-      internalID: 7877547886076304769
+      spriteID: b06fb6f094d334ca0800000000000000
+      internalID: -6033911691745692149
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      RoyalMemberIsabella_0: 7877547886076304769
+      Sten_0: -6033911691745692149
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
