@@ -12,4 +12,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a909860657b8440fe833792e4ee76c06, type: 3}
   m_Name: Singer
   m_EditorClassIdentifier: Assembly-CSharp::WorkData
-  workName: Singer
+  name: Singer

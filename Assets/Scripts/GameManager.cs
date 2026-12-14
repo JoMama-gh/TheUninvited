@@ -20,6 +20,8 @@ public class GameManager : MonoBehaviour {
     [SerializeField] Image guestVisual;
     [SerializeField] Dialogues dialogues;
     [SerializeField] TextMeshProUGUI InvitationTexts;
+    [SerializeField] Image InvitationPicture;
+
     [SerializeField] TextMeshProUGUI VerificationTexts;
     [SerializeField] TextMeshProUGUI LicenceTexts;
     [SerializeField] TextMeshProUGUI Datetext;
@@ -40,7 +42,7 @@ public class GameManager : MonoBehaviour {
     public void EndGuestInteraction() {
         guestInteractionOver = true;
     }
-
+    
     public void ClosingUIdialog()
     {
         UIdialogopen = false;
@@ -109,12 +111,12 @@ public class GameManager : MonoBehaviour {
 
     IEnumerator RunGuest(GuestData guest)
     {
+        yield return new WaitForSeconds(2f);
         AudioFW.Play("Bell");
-        yield return new WaitForSeconds(0.5f);
 
-        bell.Play("Bell");
+        bell.Play("Bell-animation");
         yield return new WaitForSeconds(5f);
-        Crystalsmoketext.transform.parent.gameObject.SetActive(false);
+  
 
 
         current = GuestOutCome.Undisided;
@@ -136,7 +138,11 @@ public class GameManager : MonoBehaviour {
         {
             InvitationTexts.transform.parent.gameObject.SetActive(true);
             InvitationTexts.text = inv.personName +
-                "\n" + inv.region.regionName;
+                "\n" + inv.title.name +
+                "\n" + inv.region.regionName + 
+                "\n" + inv.expirationDate;
+
+            InvitationPicture.sprite = inv.picture;
         }
 
         var ver = guest.weaponCertificate;
