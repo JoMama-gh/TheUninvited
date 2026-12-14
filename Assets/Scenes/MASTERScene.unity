@@ -764,6 +764,17 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &546270991 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7077781407154515050, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
+  m_PrefabInstance: {fileID: 8539021297195147031}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
 --- !u!1 &582427499 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6007129963197456424, guid: 3ef283644180fb04da96e91480b38c8e, type: 3}
@@ -1345,7 +1356,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2041042382995232330, guid: f2fe2a66e0adba0498148e17b60e1f7f, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3170409967512233148, guid: f2fe2a66e0adba0498148e17b60e1f7f, type: 3}
       propertyPath: m_Pivot.x
@@ -1409,7 +1420,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3170409967512233148, guid: f2fe2a66e0adba0498148e17b60e1f7f, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -95.21649
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3170409967512233148, guid: f2fe2a66e0adba0498148e17b60e1f7f, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -1437,6 +1448,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3170409967512233148, guid: f2fe2a66e0adba0498148e17b60e1f7f, type: 3}
   m_PrefabInstance: {fileID: 1088205303}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1128190651 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6862733839975343098, guid: e53298325a30b39419e6e38642b20759, type: 3}
+  m_PrefabInstance: {fileID: 820547351734306154}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
 --- !u!1 &1366813231
 GameObject:
   m_ObjectHideFlags: 0
@@ -3194,6 +3216,14 @@ PrefabInstance:
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 3632853066778072680, guid: 658d6a28f59382a4f83f2bc586a53fd5, type: 3}
+      propertyPath: Crystalsmoketext
+      value: 
+      objectReference: {fileID: 1128190651}
+    - target: {fileID: 3632853066778072680, guid: 658d6a28f59382a4f83f2bc586a53fd5, type: 3}
+      propertyPath: crystalballsmoke
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3632853066778072680, guid: 658d6a28f59382a4f83f2bc586a53fd5, type: 3}
       propertyPath: VerificationTexts
       value: 
       objectReference: {fileID: 1644798374}
@@ -3205,10 +3235,14 @@ PrefabInstance:
       propertyPath: 'days.Array.data[1]'
       value: 
       objectReference: {fileID: 11400000, guid: 441464c5aee8449da9d5130ded1f154a, type: 2}
+    - target: {fileID: 3632853066778072680, guid: 658d6a28f59382a4f83f2bc586a53fd5, type: 3}
+      propertyPath: crystalballanimator
+      value: 
+      objectReference: {fileID: 1610462538}
     - target: {fileID: 4380116850932030819, guid: 658d6a28f59382a4f83f2bc586a53fd5, type: 3}
       propertyPath: dialogueDisplay
       value: 
-      objectReference: {fileID: 8773094665279224057}
+      objectReference: {fileID: 546270991}
     - target: {fileID: 8971279455426280542, guid: 658d6a28f59382a4f83f2bc586a53fd5, type: 3}
       propertyPath: m_Name
       value: Managers
@@ -3660,6 +3694,14 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 177
       objectReference: {fileID: 0}
+    - target: {fileID: 3845807379920032050, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
+      propertyPath: m_fontSize
+      value: 24
+      objectReference: {fileID: 0}
+    - target: {fileID: 3845807379920032050, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 24
+      objectReference: {fileID: 0}
     - target: {fileID: 4102731681901219862, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -3742,6 +3784,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6078947569986022756, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
       propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6440049915370981524, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
+      propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6481842754785150961, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
@@ -3944,7 +3990,8 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -202
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 3757114344993431510, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
     m_RemovedGameObjects:
     - {fileID: 902421882252834511, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
     - {fileID: 1457178207648205496, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
@@ -3960,17 +4007,6 @@ PrefabInstance:
       addedObject: {fileID: 1088205304}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
---- !u!114 &8773094665279224057 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 197950457830347277, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
-  m_PrefabInstance: {fileID: 8539021297195147031}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

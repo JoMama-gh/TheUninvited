@@ -23,8 +23,11 @@ public class GameManager : MonoBehaviour {
     [SerializeField] TextMeshProUGUI VerificationTexts;
     [SerializeField] TextMeshProUGUI LicenceTexts;
     [SerializeField] TextMeshProUGUI Datetext;
+    [SerializeField] TextMeshProUGUI Crystalsmoketext;
 
-    public Animator animator;
+
+    public Animator crystalballanimator;
+    public GameObject crystalballsmoke;
 
     // [SerializeField] int currentDay = 0; // visible just for debug
     // [SerializeField] int currentGuest = 0; // visible just for debug
@@ -42,6 +45,10 @@ public class GameManager : MonoBehaviour {
         }
         else if (gameState == GameState.GameRunning) {
             UpdateDuringGame();
+        }
+        if (Keyboard.current.qKey.wasPressedThisFrame)
+        {
+            crystalballanimator.Play("CrystalBall_Animation");
         }
     }
     
@@ -153,8 +160,11 @@ public class GameManager : MonoBehaviour {
         {
             AudioFW.Play("CrystalBall");
             yield return new WaitForSeconds(0.5f);
-            animator.Play("CrystalBall");
-
+            Crystalsmoketext.text = guest.crystalFailText.text;
+            Crystalsmoketext.transform.parent.gameObject.SetActive(true);
+            crystalballanimator.Play("CrystalBall_Animation");
+            yield return new WaitForSeconds(5f);
+            Crystalsmoketext.transform.parent.gameObject.SetActive(false);
 
         }
     }
