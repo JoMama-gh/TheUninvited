@@ -20,6 +20,8 @@ public class GameManager : MonoBehaviour {
     [SerializeField] Image guestVisual;
     [SerializeField] Dialogues dialogues;
     [SerializeField] TextMeshProUGUI InvitationTexts;
+    [SerializeField] Image InvitationPicture;
+
     [SerializeField] TextMeshProUGUI VerificationTexts;
     [SerializeField] TextMeshProUGUI LicenceTexts;
     [SerializeField] TextMeshProUGUI Datetext;
@@ -136,7 +138,11 @@ public class GameManager : MonoBehaviour {
         {
             InvitationTexts.transform.parent.gameObject.SetActive(true);
             InvitationTexts.text = inv.personName +
-                "\n" + inv.region.regionName;
+                "\n" + inv.title.name +
+                "\n" + inv.region.regionName + 
+                "\n" + inv.expirationDate;
+
+            InvitationPicture.sprite = inv.picture;
         }
 
         var ver = guest.weaponCertificate;

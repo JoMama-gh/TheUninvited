@@ -981,6 +981,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7628063218669056897, guid: 691702b4c01f94046b8a00fbf42e0905, type: 3}
   m_PrefabInstance: {fileID: 672071328}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &708051941 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8721692601333146044, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
+  m_PrefabInstance: {fileID: 8539021297195147031}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1 &721693329
 GameObject:
   m_ObjectHideFlags: 0
@@ -1385,6 +1396,27 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!1 &929290608 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8683864839648984550, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
+  m_PrefabInstance: {fileID: 8539021297195147031}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &929290613
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 929290608}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c46697c64e19def4794c3f467988cb5f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::QuickPhotoChanger
+  guestPhotos:
+  - {fileID: -5236266739311931709, guid: d1433f49df403404db8e3c2656399b98, type: 3}
+  - {fileID: -5236266739311931709, guid: d1433f49df403404db8e3c2656399b98, type: 3}
+  index: 0
 --- !u!1001 &938528202
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3774,6 +3806,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 0}
     - target: {fileID: 3632853066778072680, guid: 658d6a28f59382a4f83f2bc586a53fd5, type: 3}
+      propertyPath: InvitationPicture
+      value: 
+      objectReference: {fileID: 708051941}
+    - target: {fileID: 3632853066778072680, guid: 658d6a28f59382a4f83f2bc586a53fd5, type: 3}
       propertyPath: VerificationTexts
       value: 
       objectReference: {fileID: 1644798374}
@@ -4609,6 +4645,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 5410133222558200442, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 392544878}
+    - targetCorrespondingSourceObject: {fileID: 8683864839648984550, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 929290613}
   m_SourcePrefab: {fileID: 100100000, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
