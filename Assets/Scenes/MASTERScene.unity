@@ -511,6 +511,30 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 2041042382995232330, guid: f2fe2a66e0adba0498148e17b60e1f7f, type: 3}
   m_PrefabInstance: {fileID: 1088205303}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &392544872 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5410133222558200442, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
+  m_PrefabInstance: {fileID: 8539021297195147031}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &392544878
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 392544872}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d54a45047c80644d8563c3f6a2ec66e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DeskSwap
+  openedVersion: {fileID: 395989875}
+  screenSplitPercent: 0.42
+--- !u!1 &395989875 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7823291182630847720, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
+  m_PrefabInstance: {fileID: 8539021297195147031}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &411355737
 GameObject:
   m_ObjectHideFlags: 0
@@ -1158,6 +1182,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+--- !u!1 &894568514 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8454470275073007061, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
+  m_PrefabInstance: {fileID: 8539021297195147031}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &913920932
 GameObject:
   m_ObjectHideFlags: 0
@@ -1250,6 +1279,37 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!1 &975459275 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3161861604344449802, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
+  m_PrefabInstance: {fileID: 8539021297195147031}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &975459280
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 975459275}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d54a45047c80644d8563c3f6a2ec66e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DeskSwap
+  openedVersion: {fileID: 894568514}
+  screenSplitPercent: 0.42
+--- !u!114 &975459281
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 975459275}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f87eb952c3c2154797a8d54f0b78cf7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DocumentDragger
 --- !u!1 &1038119359
 GameObject:
   m_ObjectHideFlags: 0
@@ -1355,6 +1415,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1075649371}
     m_Modifications:
+    - target: {fileID: 1262706879255187393, guid: f2fe2a66e0adba0498148e17b60e1f7f, type: 3}
+      propertyPath: m_text
+      value: 'Saga Kotilainen-Dwyer, Eeli Karhunen, Saimi Palmanto, Mal Rosendahl, Johanna Tahvanainen, Daniel Vihervuori '
+      objectReference: {fileID: 0}
+    - target: {fileID: 1262706879255187393, guid: f2fe2a66e0adba0498148e17b60e1f7f, type: 3}
+      propertyPath: m_fontSize
+      value: 33
+      objectReference: {fileID: 0}
+    - target: {fileID: 1262706879255187393, guid: f2fe2a66e0adba0498148e17b60e1f7f, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 33
+      objectReference: {fileID: 0}
     - target: {fileID: 2041042382995232330, guid: f2fe2a66e0adba0498148e17b60e1f7f, type: 3}
       propertyPath: m_Name
       value: GameOpeningImage
@@ -3994,7 +4066,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7823291182630847720, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7837628319697277197, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
       propertyPath: m_AnchoredPosition.x
@@ -4079,7 +4151,16 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 278461731562851187, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1088205304}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 3161861604344449802, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 975459280}
+    - targetCorrespondingSourceObject: {fileID: 3161861604344449802, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 975459281}
+    - targetCorrespondingSourceObject: {fileID: 5410133222558200442, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 392544878}
   m_SourcePrefab: {fileID: 100100000, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
