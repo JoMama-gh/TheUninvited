@@ -28,14 +28,27 @@ public class GameManager : MonoBehaviour {
 
     public Animator crystalballanimator;
     public GameObject crystalballsmoke;
+    public GameObject Gameopeningimage;
 
     // [SerializeField] int currentDay = 0; // visible just for debug
     // [SerializeField] int currentGuest = 0; // visible just for debug
     [SerializeField] List<DayData> days;
 
     bool guestInteractionOver = false;
+    bool UIdialogopen = false;
     public void EndGuestInteraction() {
         guestInteractionOver = true;
+    }
+
+    public void ClosingUIdialog()
+    {
+        UIdialogopen = false;
+    }
+
+     void Start()
+    {
+     StartGame();
+
     }
     public void Update() {
         if (gameState == GameState.Menu) {
@@ -57,18 +70,22 @@ public class GameManager : MonoBehaviour {
         // TODO: Coroutine to run the days and in-between phases. 
         // Will pause during the guest being served (separate script)
         // and continue after.
+        Gameopeningimage.SetActive(true);
+        UIdialogopen = true;
         StartCoroutine(RunGame());
     }
 
     void UpdateDuringGame() {
         if (Keyboard.current.spaceKey.wasPressedThisFrame) {
-            EndGuestInteraction();
+            //EndGuestInteraction();
         }        
     }
 
     IEnumerator RunGame() {
         // TODO: start-of-game events?
         print("Starting game");
+        yield return new WaitUntil(() => !UIdialogopen);
+        Gameopeningimage.SetActive(false);
 
         for (int day = 0; day < days.Count; day++) {
             yield return RunDay(days[day]);

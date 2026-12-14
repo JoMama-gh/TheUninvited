@@ -506,6 +506,11 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!1 &376792539 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2041042382995232330, guid: f2fe2a66e0adba0498148e17b60e1f7f, type: 3}
+  m_PrefabInstance: {fileID: 1088205303}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &411355737
 GameObject:
   m_ObjectHideFlags: 0
@@ -1354,9 +1359,33 @@ PrefabInstance:
       propertyPath: m_Name
       value: GameOpeningImage
       objectReference: {fileID: 0}
-    - target: {fileID: 2041042382995232330, guid: f2fe2a66e0adba0498148e17b60e1f7f, type: 3}
-      propertyPath: m_IsActive
+    - target: {fileID: 2132205513546178940, guid: f2fe2a66e0adba0498148e17b60e1f7f, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2132205513546178940, guid: f2fe2a66e0adba0498148e17b60e1f7f, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2132205513546178940, guid: f2fe2a66e0adba0498148e17b60e1f7f, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1887972728813703573}
+    - target: {fileID: 2132205513546178940, guid: f2fe2a66e0adba0498148e17b60e1f7f, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2132205513546178940, guid: f2fe2a66e0adba0498148e17b60e1f7f, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: ClosingUIdialog
+      objectReference: {fileID: 0}
+    - target: {fileID: 2132205513546178940, guid: f2fe2a66e0adba0498148e17b60e1f7f, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: GameManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 2132205513546178940, guid: f2fe2a66e0adba0498148e17b60e1f7f, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 3170409967512233148, guid: f2fe2a66e0adba0498148e17b60e1f7f, type: 3}
       propertyPath: m_Pivot.x
@@ -3219,6 +3248,10 @@ PrefabInstance:
       propertyPath: Crystalsmoketext
       value: 
       objectReference: {fileID: 1128190651}
+    - target: {fileID: 3632853066778072680, guid: 658d6a28f59382a4f83f2bc586a53fd5, type: 3}
+      propertyPath: Gameopeningimage
+      value: 
+      objectReference: {fileID: 376792539}
     - target: {fileID: 3632853066778072680, guid: 658d6a28f59382a4f83f2bc586a53fd5, type: 3}
       propertyPath: crystalballsmoke
       value: 
