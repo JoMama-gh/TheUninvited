@@ -42,7 +42,7 @@ public class GameManager : MonoBehaviour {
     public void EndGuestInteraction() {
         guestInteractionOver = true;
     }
-
+    
     public void ClosingUIdialog()
     {
         UIdialogopen = false;
@@ -111,12 +111,12 @@ public class GameManager : MonoBehaviour {
 
     IEnumerator RunGuest(GuestData guest)
     {
+        yield return new WaitForSeconds(2f);
         AudioFW.Play("Bell");
-        yield return new WaitForSeconds(0.5f);
 
-        bell.Play("Bell");
+        bell.Play("Bell-animation");
         yield return new WaitForSeconds(5f);
-        Crystalsmoketext.transform.parent.gameObject.SetActive(false);
+  
 
 
         current = GuestOutCome.Undisided;
