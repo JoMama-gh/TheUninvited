@@ -3276,7 +3276,7 @@ PrefabInstance:
     - target: {fileID: 3632853066778072680, guid: 658d6a28f59382a4f83f2bc586a53fd5, type: 3}
       propertyPath: 'days.Array.data[0]'
       value: 
-      objectReference: {fileID: 11400000, guid: 441464c5aee8449da9d5130ded1f154a, type: 2}
+      objectReference: {fileID: 11400000, guid: 74f039863680a4917a4bf1321c54c717, type: 2}
     - target: {fileID: 3632853066778072680, guid: 658d6a28f59382a4f83f2bc586a53fd5, type: 3}
       propertyPath: 'days.Array.data[1]'
       value: 
