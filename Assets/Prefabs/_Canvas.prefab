@@ -2414,9 +2414,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2281332252855508942, guid: afb98205502db4a4587d1252afdc7257, type: 3}
+      propertyPath: m_SortingLayer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6100730447788800520, guid: afb98205502db4a4587d1252afdc7257, type: 3}
       propertyPath: m_Name
       value: Animation
+      objectReference: {fileID: 0}
+    - target: {fileID: 8159033897317907816, guid: afb98205502db4a4587d1252afdc7257, type: 3}
+      propertyPath: m_SortingLayer
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2666,7 +2674,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6830506206739977469, guid: 28a068545c20815488f450eba07b1974, type: 3}
       propertyPath: m_Value
-      value: -0.00000078473704
+      value: -0.0000005667545
       objectReference: {fileID: 0}
     - target: {fileID: 7166648282634470099, guid: 28a068545c20815488f450eba07b1974, type: 3}
       propertyPath: m_Pivot.x
