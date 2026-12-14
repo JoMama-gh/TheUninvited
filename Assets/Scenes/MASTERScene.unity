@@ -1359,6 +1359,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: GameOpeningImage
       objectReference: {fileID: 0}
+    - target: {fileID: 2041042382995232330, guid: f2fe2a66e0adba0498148e17b60e1f7f, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2132205513546178940, guid: f2fe2a66e0adba0498148e17b60e1f7f, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
       value: 1
@@ -1580,6 +1584,11 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!95 &1396925394 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 5000810534466051485, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
+  m_PrefabInstance: {fileID: 8539021297195147031}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1415867571
 GameObject:
   m_ObjectHideFlags: 0
@@ -3221,6 +3230,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 3632853066778072680, guid: 658d6a28f59382a4f83f2bc586a53fd5, type: 3}
+      propertyPath: bell
+      value: 
+      objectReference: {fileID: 1396925394}
+    - target: {fileID: 3632853066778072680, guid: 658d6a28f59382a4f83f2bc586a53fd5, type: 3}
       propertyPath: Datetext
       value: 
       objectReference: {fileID: 848669530}
@@ -3242,7 +3255,7 @@ PrefabInstance:
       objectReference: {fileID: 3702476820099663191}
     - target: {fileID: 3632853066778072680, guid: 658d6a28f59382a4f83f2bc586a53fd5, type: 3}
       propertyPath: days.Array.size
-      value: 2
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 3632853066778072680, guid: 658d6a28f59382a4f83f2bc586a53fd5, type: 3}
       propertyPath: Crystalsmoketext
@@ -3263,11 +3276,31 @@ PrefabInstance:
     - target: {fileID: 3632853066778072680, guid: 658d6a28f59382a4f83f2bc586a53fd5, type: 3}
       propertyPath: 'days.Array.data[0]'
       value: 
-      objectReference: {fileID: 11400000, guid: ac99dfcdfdd884748be25d5225684794, type: 2}
+      objectReference: {fileID: 11400000, guid: 441464c5aee8449da9d5130ded1f154a, type: 2}
     - target: {fileID: 3632853066778072680, guid: 658d6a28f59382a4f83f2bc586a53fd5, type: 3}
       propertyPath: 'days.Array.data[1]'
       value: 
-      objectReference: {fileID: 11400000, guid: 441464c5aee8449da9d5130ded1f154a, type: 2}
+      objectReference: {fileID: 11400000, guid: 74f039863680a4917a4bf1321c54c717, type: 2}
+    - target: {fileID: 3632853066778072680, guid: 658d6a28f59382a4f83f2bc586a53fd5, type: 3}
+      propertyPath: 'days.Array.data[2]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 64cf74d4f8bd0e941901dba2bc83bc29, type: 2}
+    - target: {fileID: 3632853066778072680, guid: 658d6a28f59382a4f83f2bc586a53fd5, type: 3}
+      propertyPath: 'days.Array.data[3]'
+      value: 
+      objectReference: {fileID: 11400000, guid: ac99dfcdfdd884748be25d5225684794, type: 2}
+    - target: {fileID: 3632853066778072680, guid: 658d6a28f59382a4f83f2bc586a53fd5, type: 3}
+      propertyPath: 'days.Array.data[4]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 6e51e5dd2210b2747822d448165ed2a8, type: 2}
+    - target: {fileID: 3632853066778072680, guid: 658d6a28f59382a4f83f2bc586a53fd5, type: 3}
+      propertyPath: 'days.Array.data[5]'
+      value: 
+      objectReference: {fileID: 11400000, guid: e55f57f934889cf4dbd6367e575aa48a, type: 2}
+    - target: {fileID: 3632853066778072680, guid: 658d6a28f59382a4f83f2bc586a53fd5, type: 3}
+      propertyPath: 'days.Array.data[6]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 41c7c24f59e585b4d8fce790107fb37f, type: 2}
     - target: {fileID: 3632853066778072680, guid: 658d6a28f59382a4f83f2bc586a53fd5, type: 3}
       propertyPath: crystalballanimator
       value: 
@@ -3978,6 +4011,14 @@ PrefabInstance:
     - target: {fileID: 8010946546733230963, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: -198
+      objectReference: {fileID: 0}
+    - target: {fileID: 8041558155241285112, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 599.3117
+      objectReference: {fileID: 0}
+    - target: {fileID: 8041558155241285112, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 249.65598
       objectReference: {fileID: 0}
     - target: {fileID: 8263936432186708732, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
       propertyPath: m_SizeDelta.x
