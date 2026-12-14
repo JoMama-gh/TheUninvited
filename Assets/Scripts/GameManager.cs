@@ -24,6 +24,8 @@ public class GameManager : MonoBehaviour {
     [SerializeField] TextMeshProUGUI LicenceTexts;
     [SerializeField] TextMeshProUGUI Datetext;
 
+    public Animator animator;
+
     // [SerializeField] int currentDay = 0; // visible just for debug
     // [SerializeField] int currentGuest = 0; // visible just for debug
     [SerializeField] List<DayData> days;
@@ -80,7 +82,8 @@ public class GameManager : MonoBehaviour {
         // TODO: end day stuff
     }
 
-    IEnumerator RunGuest(GuestData guest) {
+    IEnumerator RunGuest(GuestData guest)
+    {
         current = GuestOutCome.Undisided;
         print(guest.characterName + " entered the chat");
         guestVisual.gameObject.SetActive(true);
@@ -100,7 +103,7 @@ public class GameManager : MonoBehaviour {
         {
             InvitationTexts.transform.parent.gameObject.SetActive(true);
             InvitationTexts.text = inv.personName +
-                "\n"+inv.region.regionName;
+                "\n" + inv.region.regionName;
         }
 
         var ver = guest.weaponCertificate;
@@ -136,13 +139,29 @@ public class GameManager : MonoBehaviour {
 
         if (current == GuestOutCome.Undisided)
             Debug.LogError("no decision for guest");
+
         // TODO: run game logic based on decision
         // dialogs etc!
 
         // TODO: guest departure
         guestVisual.gameObject.SetActive(false);
         print(guest.characterName + " left the chat");
+
+        if ((current == GuestOutCome.Welcome && !guest.shouldAllowIn) ||
+            (current == GuestOutCome.Nope && guest.shouldAllowIn))
+
+        {
+            AudioFW.Play("CrystalBall");
+            yield return new WaitForSeconds(0.5f);
+            animator.Play("CrystalBall");
+
+
+        }
     }
+public bool shouldAllowIn = true;
+
+
+    
 
     public void LetGuestIn(bool allowed)
     {
