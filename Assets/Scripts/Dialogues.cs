@@ -48,9 +48,9 @@ public class Dialogues : MonoBehaviour
                 continue;
             }
 
-            dialogueDisplay.text = (playerSpeaking ? "Player: " : "NPC: ") + line;
+            dialogueDisplay.text = (playerSpeaking ? "" : "") + line;
             playerSpeaking = !playerSpeaking;
-            yield return new WaitForSeconds(1f);
+            yield return new WaitForSeconds(4f);
         }
         // TODO: enable UI interaction
 

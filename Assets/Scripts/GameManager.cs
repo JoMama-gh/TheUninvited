@@ -11,10 +11,10 @@ using UnityEngine.UI;
 using TMPro;
 using UnityEditor.Search;
 
-public class GameManager : MonoBehaviour { 
+public class GameManager : MonoBehaviour {
     enum GameState { Menu, GameRunning };
     GameState gameState = GameState.Menu;
-    enum GuestOutCome { Undisided, Welcome, Nope};
+    enum GuestOutCome { Undisided, Welcome, Nope };
     GuestOutCome current = GuestOutCome.Undisided;
 
     [SerializeField] Image guestVisual;
@@ -27,6 +27,7 @@ public class GameManager : MonoBehaviour {
 
 
     public Animator crystalballanimator;
+    public Animator bell;
     public GameObject crystalballsmoke;
     public GameObject Gameopeningimage;
 
@@ -45,9 +46,9 @@ public class GameManager : MonoBehaviour {
         UIdialogopen = false;
     }
 
-     void Start()
+    void Start()
     {
-     StartGame();
+        StartGame();
 
     }
     public void Update() {
@@ -64,7 +65,7 @@ public class GameManager : MonoBehaviour {
             crystalballanimator.Play("CrystalBall_Animation");
         }
     }
-    
+
     void StartGame() {
         gameState = GameState.GameRunning;
         // TODO: Coroutine to run the days and in-between phases. 
@@ -78,7 +79,7 @@ public class GameManager : MonoBehaviour {
     void UpdateDuringGame() {
         if (Keyboard.current.spaceKey.wasPressedThisFrame) {
             //EndGuestInteraction();
-        }        
+        }
     }
 
     IEnumerator RunGame() {
@@ -108,6 +109,14 @@ public class GameManager : MonoBehaviour {
 
     IEnumerator RunGuest(GuestData guest)
     {
+        AudioFW.Play("Bell");
+        yield return new WaitForSeconds(0.5f);
+
+        bell.Play("Bell");
+        yield return new WaitForSeconds(5f);
+        Crystalsmoketext.transform.parent.gameObject.SetActive(false);
+
+
         current = GuestOutCome.Undisided;
         print(guest.characterName + " entered the chat");
         guestVisual.gameObject.SetActive(true);
@@ -184,6 +193,7 @@ public class GameManager : MonoBehaviour {
             Crystalsmoketext.transform.parent.gameObject.SetActive(false);
 
         }
+
     }
 public bool shouldAllowIn = true;
 
