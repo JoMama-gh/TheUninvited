@@ -1736,6 +1736,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!95 &1610462538 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 6194682804551968324, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
+  m_PrefabInstance: {fileID: 8539021297195147031}
+  m_PrefabAsset: {fileID: 0}
 --- !u!114 &1644798374 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 1079121902144227364, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
@@ -3168,6 +3173,10 @@ PrefabInstance:
       propertyPath: Datetext
       value: 
       objectReference: {fileID: 848669530}
+    - target: {fileID: 3632853066778072680, guid: 658d6a28f59382a4f83f2bc586a53fd5, type: 3}
+      propertyPath: animator
+      value: 
+      objectReference: {fileID: 1610462538}
     - target: {fileID: 3632853066778072680, guid: 658d6a28f59382a4f83f2bc586a53fd5, type: 3}
       propertyPath: guestVisual
       value: 

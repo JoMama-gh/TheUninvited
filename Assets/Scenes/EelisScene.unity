@@ -2600,6 +2600,14 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 177
       objectReference: {fileID: 0}
+    - target: {fileID: 3845807379920032050, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
+      propertyPath: m_fontSize
+      value: 25
+      objectReference: {fileID: 0}
+    - target: {fileID: 3845807379920032050, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 25
+      objectReference: {fileID: 0}
     - target: {fileID: 4102731681901219862, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 

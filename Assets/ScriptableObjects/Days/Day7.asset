@@ -14,6 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DayData
   dayName: Sunday
   date: 16.6.
+  scrolldata: {fileID: 4900000, guid: 95f9f73d62b1bca47a465831e2e47b57, type: 3}
+  rulebookdata: {fileID: 4900000, guid: 6960ec2c2dbf1d341afc7262e3912db0, type: 3}
   arrivingGuests:
   - {fileID: 11400000, guid: fa41180652cfc544496a9b9e9da7a99d, type: 2}
   - {fileID: 11400000, guid: bf32c99501bb1924595329ceb1c660ce, type: 2}
