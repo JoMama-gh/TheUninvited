@@ -35,8 +35,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 664.666, y: -17.8275}
-  m_SizeDelta: {x: -1699.735, y: -788.8217}
+  m_AnchoredPosition: {x: 353.02222, y: -71.68109}
+  m_SizeDelta: {x: -1174.5892, y: -732.1337}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7400315441066345098
 CanvasRenderer:
