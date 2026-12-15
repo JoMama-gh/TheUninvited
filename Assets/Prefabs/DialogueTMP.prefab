@@ -99,8 +99,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 219.11395, y: -117.37}
-  m_SizeDelta: {x: 299.5757, y: 106.42}
+  m_AnchoredPosition: {x: 219.11395, y: -78.24024}
+  m_SizeDelta: {x: 299.5757, y: 129.6553}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2645628480791960069
 CanvasRenderer:
@@ -157,8 +157,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 40
-  m_fontSizeBase: 40
+  m_fontSize: 35
+  m_fontSizeBase: 35
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -196,7 +196,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -10.795525, y: -6.1847267, z: -37.87996, w: -0.6872099}
+  m_margin: {x: -13.583763, y: -6.1847267, z: -5.3505554, w: -0.6872099}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -236,8 +236,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 214.32167, y: -108.57702}
-  m_SizeDelta: {x: 528.6431, y: 186.6541}
+  m_AnchoredPosition: {x: 212.1067, y: -76.09191}
+  m_SizeDelta: {x: 524.2131, y: 230.952}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7224525418152201164
 CanvasRenderer:

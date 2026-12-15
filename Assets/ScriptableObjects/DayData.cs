@@ -10,4 +10,5 @@ public class DayData : ScriptableObject
     public TextAsset scrolldata;
     public TextAsset rulebookdata;
     public List<GuestData> arrivingGuests;
+    public string eveningImageObjName;
 }

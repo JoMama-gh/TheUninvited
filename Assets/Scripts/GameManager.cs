@@ -33,6 +33,8 @@ public class GameManager : MonoBehaviour {
     public Animator bell;
     public GameObject crystalballsmoke;
     public GameObject Gameopeningimage;
+    public GameObject GameopeningTexts;
+    public GameObject MorningImageDay1;
     public Animator guesttomoat;
 
 
@@ -58,8 +60,7 @@ public class GameManager : MonoBehaviour {
     }
     public void Update() {
         if (gameState == GameState.Menu) {
-            if (Keyboard.current.spaceKey.wasPressedThisFrame) {
-                StartGame();
+ {
             }
         }
         else if (gameState == GameState.GameRunning) {
@@ -92,6 +93,15 @@ public class GameManager : MonoBehaviour {
         print("Starting game");
         yield return new WaitUntil(() => !UIdialogopen);
         Gameopeningimage.SetActive(false);
+        GameopeningTexts.SetActive(true);
+        UIdialogopen = true;
+        yield return new WaitUntil(() => !UIdialogopen);
+        GameopeningTexts.SetActive(false);
+        MorningImageDay1.SetActive(true);
+        UIdialogopen = true;
+        yield return new WaitUntil(() => !UIdialogopen);
+        MorningImageDay1.SetActive(false);
+
 
         for (int day = 0; day < days.Count; day++) {
             yield return RunDay(days[day]);
@@ -112,6 +122,14 @@ public class GameManager : MonoBehaviour {
         yield return new WaitForSeconds(1f);
         // yield return new WaitUntil(() => dayOver);
         // TODO: end day stuff
+        var eveningImage = GameObject.Find(day.eveningImageObjName);
+        if (eveningImage != null)
+        {
+            eveningImage.SetActive(true);
+            UIdialogopen = true;
+            yield return new WaitUntil(() => !UIdialogopen);
+            eveningImage.SetActive(false);
+        }
     }
 
     IEnumerator RunGuest(GuestData guest)
