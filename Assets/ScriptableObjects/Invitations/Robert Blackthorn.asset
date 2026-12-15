@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InvitationData
   personName: Robert Blackthorn
   expirationDate: 15.6.
-  picture: {fileID: 0}
+  picture: {fileID: -1133639866289658995, guid: 8cf981a599130b34f8ad273638835373, type: 3}
   region: {fileID: 11400000, guid: 879b5e9d2da63ae46b39cae674e0547f, type: 2}
   title: {fileID: 11400000, guid: 31fbf971de6a1594bab865ac3954bf84, type: 2}
   seal: {fileID: -3070805531719022386, guid: 58a2b8588306fce4b92cd3b39e6800f5, type: 3}
