@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InvitationData
   personName: Arvid Stenmark
   expirationDate: 15.6.
-  picture: {fileID: 0}
+  picture: {fileID: -5236266739311931709, guid: bdefc13d9cb8eb746834466fda8a602d, type: 3}
   region: {fileID: 11400000, guid: 605d7f6753ccd9446a02dfd403a810e2, type: 2}
   title: {fileID: 11400000, guid: 35d614e3b5f77ec43a264e06fadcdd34, type: 2}
   seal: {fileID: -1905175489289942998, guid: cd214d0c7ed174843906bf44b1d5c38c, type: 3}

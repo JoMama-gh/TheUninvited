@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InvitationData
   personName: Henry Wycliffe
   expirationDate: 13.6.
-  picture: {fileID: 0}
+  picture: {fileID: -1133639866289658995, guid: 8cf981a599130b34f8ad273638835373, type: 3}
   region: {fileID: 11400000, guid: 422100488d9c941e3bbf4b9e1e84a07a, type: 2}
   title: {fileID: 11400000, guid: 31fbf971de6a1594bab865ac3954bf84, type: 2}
   seal: {fileID: -2775538712090282509, guid: a5e34c4ca95c9984bb384fc1f9a6ddef, type: 3}

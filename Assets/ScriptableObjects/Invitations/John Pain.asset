@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InvitationData
   personName: John Pain
   expirationDate: 16.6.
-  picture: {fileID: 0}
+  picture: {fileID: -8438084941134437396, guid: 8895971dc69553f4d85a42033bc0b895, type: 3}
   region: {fileID: 11400000, guid: 9da39698044e299419d779efc4706231, type: 2}
   title: {fileID: 11400000, guid: 11d2049202bff4aff948062d63b7b43b, type: 2}
   seal: {fileID: 2436594637518469725, guid: e2d363acbb813aa4aa5294e5ef9851a2, type: 3}
