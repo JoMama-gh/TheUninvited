@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InvitationData
   personName: Elsbeth Moonvale
   expirationDate: 12.6.
-  picture: {fileID: 0}
+  picture: {fileID: 6979533265287367571, guid: 02d3252fb14478d40ab40f8bda5661c2, type: 3}
   region: {fileID: 11400000, guid: 879b5e9d2da63ae46b39cae674e0547f, type: 2}
   title: {fileID: 11400000, guid: 1c994659d53d52048a4b0d80fd7088ff, type: 2}
   seal: {fileID: -3070805531719022386, guid: 58a2b8588306fce4b92cd3b39e6800f5, type: 3}
