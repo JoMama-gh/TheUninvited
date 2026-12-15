@@ -2698,6 +2698,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 24
       objectReference: {fileID: 0}
+    - target: {fileID: 1541829440983314303, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
+      propertyPath: m_Name
+      value: Background_Documen
+      objectReference: {fileID: 0}
     - target: {fileID: 1975548036072647236, guid: 892040f40fea71a47bd2bb122b0cfc3c, type: 3}
       propertyPath: m_AnchoredPosition.x
       value: 868
