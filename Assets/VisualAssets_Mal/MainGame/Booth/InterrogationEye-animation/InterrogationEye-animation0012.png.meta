@@ -1,0 +1,405 @@
+fileFormatVersion: 2
+guid: e99c560e27b63ca459a07ba2b90fa47f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5416179242853949783
+    second: InterrogationEye-animation0012_0
+  - first:
+      213: -6467970419565214344
+    second: InterrogationEye-animation0012_1
+  - first:
+      213: 6209827797479561386
+    second: InterrogationEye-animation0012_2
+  - first:
+      213: 5462478684630095744
+    second: InterrogationEye-animation0012_3
+  - first:
+      213: 6126623631160035499
+    second: InterrogationEye-animation0012_4
+  - first:
+      213: -17215818994748197
+    second: InterrogationEye-animation0012_5
+  - first:
+      213: -2988747247077533716
+    second: InterrogationEye-animation0012_6
+  - first:
+      213: -4492111755602613237
+    second: InterrogationEye-animation0012_7
+  - first:
+      213: 3490415352368519229
+    second: InterrogationEye-animation0012_8
+  - first:
+      213: 2017682137868962911
+    second: InterrogationEye-animation0012_9
+  - first:
+      213: 1887919382721320675
+    second: InterrogationEye-animation0012_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: InterrogationEye-animation0012_0
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 752
+        width: 137
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 751672243522a2b40800000000000000
+      internalID: 5416179242853949783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterrogationEye-animation0012_1
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 834
+        width: 64
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 875c4141c272d36a0800000000000000
+      internalID: -6467970419565214344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterrogationEye-animation0012_2
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 876
+        width: 158
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa89d111b7dbd2650800000000000000
+      internalID: 6209827797479561386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterrogationEye-animation0012_3
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 834
+        width: 64
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08715861c6f9ecb40800000000000000
+      internalID: 5462478684630095744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterrogationEye-animation0012_4
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 752
+        width: 137
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba8cec77bb3260550800000000000000
+      internalID: 6126623631160035499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterrogationEye-animation0012_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 167
+        width: 1050
+        height: 688
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd4fc48cd46d2cff0800000000000000
+      internalID: -17215818994748197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterrogationEye-animation0012_6
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 95
+        width: 137
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce7548eb636d586d0800000000000000
+      internalID: -2988747247077533716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterrogationEye-animation0012_7
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 131
+        width: 64
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c23f39820d8a1c0800000000000000
+      internalID: -4492111755602613237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterrogationEye-animation0012_8
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 131
+        width: 64
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d38de7c1542707030800000000000000
+      internalID: 3490415352368519229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterrogationEye-animation0012_9
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 95
+        width: 137
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c8459d63f300c10800000000000000
+      internalID: 2017682137868962911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InterrogationEye-animation0012_10
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 0
+        width: 158
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e6ddab0dac333a10800000000000000
+      internalID: 1887919382721320675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      InterrogationEye-animation0012_0: 5416179242853949783
+      InterrogationEye-animation0012_1: -6467970419565214344
+      InterrogationEye-animation0012_10: 1887919382721320675
+      InterrogationEye-animation0012_2: 6209827797479561386
+      InterrogationEye-animation0012_3: 5462478684630095744
+      InterrogationEye-animation0012_4: 6126623631160035499
+      InterrogationEye-animation0012_5: -17215818994748197
+      InterrogationEye-animation0012_6: -2988747247077533716
+      InterrogationEye-animation0012_7: -4492111755602613237
+      InterrogationEye-animation0012_8: 3490415352368519229
+      InterrogationEye-animation0012_9: 2017682137868962911
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
