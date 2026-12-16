@@ -186,8 +186,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -3.9104, y: -10.428}
-  m_SizeDelta: {x: 895.0891, y: 387.3683}
+  m_AnchoredPosition: {x: 0, y: -56}
+  m_SizeDelta: {x: 1259.65, y: 437.08}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2454577516897953301
 CanvasRenderer:
@@ -217,7 +217,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "The guests gather in the great hall, and Cedric is crowned king. Linnea Swan, who gave you the portrait of a woman at the gate, comes to see you and reveals that the late king had an illegitimate daughter, Lenora, born to a mage. As his eldest child, she should have been crowned instead of Cedric. The portrait was of her, but you did not let her in. \n\nThe new king rules with an iron fist. Mages are still persecuted, and Roland remains in prison. Your heart is broken. Had Lenora become queen, all mages would have been freed and allowed to live in peace. But she did not make it to the coronation and now it is too late\u2026 \r\n\r\n\n\n "
+  m_text: "Cedric is crowned king in the great hall. Linnea Swan, who gave you the woman's portrait at the gate, reveals that the late king had an illegitimate daughter, Lenora, born to a mage. As his eldest child, she was the rightful heir. The portrait showed Lenora, whom you turned away.\n\nCedric rules with an iron fist. Mages remain persecuted, and Roland is still imprisoned. Your heart breaks, knowing Lenora would have freed all mages and brought peace. But she never reached the coronation, and now it's too late\u2026\r\n\r\n\n\n "
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2bcc46f96ebffcd4dba20ca331e2ccbc, type: 2}
   m_sharedMaterial: {fileID: 6569626652975734383, guid: 2bcc46f96ebffcd4dba20ca331e2ccbc, type: 2}
@@ -283,7 +283,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -169.45456, y: 68.754944, z: -175.18286, w: -52.139557}
+  m_margin: {x: -5.402008, y: -2.5001984, z: 2.1264646, w: 2.5445402}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
