@@ -92,6 +92,8 @@ public class GameManager : MonoBehaviour {
         // TODO: start-of-game events?
         print("Starting game");
         yield return new WaitUntil(() => !UIdialogopen);
+
+
         Gameopeningimage.SetActive(false);
         GameopeningTexts.SetActive(true);
         UIdialogopen = true;
@@ -109,10 +111,15 @@ public class GameManager : MonoBehaviour {
 
         print("Game over because days are over");
     }
-    IEnumerator RunDay(DayData day) {
+    IEnumerator RunDay(DayData day)
+    {
+        AudioFW.PlayLoop("DayStart");
+        // TODO: play animation
         scrollText.text = day.scrolldata.text;
         rulebookText.text = day.rulebookdata.text;
         Datetext.text = day.date;
+        yield return new WaitForSeconds(5f); // wait for animation / DayStart sound
+
         AudioFW.PlayLoop("GameBackground");
         // TODO: start day stuff
         for (int guestIdx = 0; guestIdx < day.arrivingGuests.Count; guestIdx++) {
@@ -239,6 +246,7 @@ public bool shouldAllowIn = true;
            
         }
       else { current = GuestOutCome.Nope; }
+        AudioFW.Play("Handle");
 
     }
    }
