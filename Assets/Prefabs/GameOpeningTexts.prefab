@@ -476,9 +476,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'The old king Leopold Lancaster IV has just died. Prince Cedric is about to be crowned the new ruler, as he is the eldest of the king''s children. People from all corners of the kingdom are arriving for the coronation which takes place the 16th of June during the summer solstice.
-
-'
+  m_text: "Old King Leopold IV has passed away. \n\nHis eldest child, Prince Cedric, will be crowned on June 16th, the summer solstice. Guests from across the kingdom gather for the coronation.\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2bcc46f96ebffcd4dba20ca331e2ccbc, type: 2}
   m_sharedMaterial: {fileID: 6569626652975734383, guid: 2bcc46f96ebffcd4dba20ca331e2ccbc, type: 2}

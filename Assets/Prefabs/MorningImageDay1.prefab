@@ -589,7 +589,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -517, y: 161}
+  m_AnchoredPosition: {x: -517, y: 99.764}
   m_SizeDelta: {x: 679.5342, y: 334.7342}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7135150842348881254
@@ -620,7 +620,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "This is a godsend! I'm completely broke. Now I can buy some food and sneak into the dungeon to bring it to Roland. It's awful that he has to languish there. I can\u2019t believe they are imprisoning all mages nowadays. It's not Roland\u2019s fault he's a mage! He was just born that way. Fortunately nobody knows about our relationship and I am able to help him. I love him so\u2026\r\n"
+  m_text: "This is a godsend! I'm broke, but now I can buy food and sneak it to Roland in the dungeon. I can't believe they're imprisoning mages just for being born that way! Luckily, nobody knows about us, so I can help him. I love him so\u2026\r\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2bcc46f96ebffcd4dba20ca331e2ccbc, type: 2}
   m_sharedMaterial: {fileID: 6569626652975734383, guid: 2bcc46f96ebffcd4dba20ca331e2ccbc, type: 2}
@@ -801,8 +801,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -517.9698, y: 145.81787}
-  m_SizeDelta: {x: 600, y: 400}
+  m_AnchoredPosition: {x: -517, y: 143.63}
+  m_SizeDelta: {x: 600, y: 300}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3432769963250334548
 CanvasRenderer:
@@ -1026,8 +1026,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 408, y: 186}
-  m_SizeDelta: {x: 1000, y: 600}
+  m_AnchoredPosition: {x: 410, y: 155}
+  m_SizeDelta: {x: 1000, y: 500}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8403521221022157280
 CanvasRenderer:
@@ -1101,7 +1101,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 411.67, y: 229.926}
+  m_AnchoredPosition: {x: 426, y: 186}
   m_SizeDelta: {x: 902.91, y: 408.2243}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2454577516897953301
@@ -1132,7 +1132,12 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Marian! You have been chosen to welcome the coronation guests at the castle gates. They will be arriving over the course of a week. Follow my instructions and do your job well, and you will receive ten copper coins in wages every day.\n \r\nAnd make sure you don't let any mages in! As you know I am the only one allowed to use magic in this kingdom. Cedric wants no trouble during his festivities.\r\n"
+  m_text: 'Marian! You''ve been chosen to welcome guests at the castle gates during coronation week. Follow my instructions. Do your job well and earn 10 copper coins every day!
+
+
+    Remember: no valid documents, no entry! Anyone can be a mage in disguice. I''m the kingdom''s only permitted magic user, and Cedric wants no trouble during the festivities.
+
+'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2bcc46f96ebffcd4dba20ca331e2ccbc, type: 2}
   m_sharedMaterial: {fileID: 6569626652975734383, guid: 2bcc46f96ebffcd4dba20ca331e2ccbc, type: 2}
