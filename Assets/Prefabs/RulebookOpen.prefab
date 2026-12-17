@@ -65,7 +65,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Check all invitations carefully and stamp acceptable ones with Cedric\u2019s seal. Only guests from Eldermere, Ravensmarch, Northwatch, Kingsfield and Darkwyn are accepted. Don't let guests in from other regions.\n \r\nDeny any entrant with a false expiration date or wrong region. Send the impostors swimming in the moat! \r\n\r\n"
+  m_text: "Check all invitations carefully and stamp acceptable ones with Cedric\u2019s seal. Only guests from Eldermere, Ravensmarch, Northwatch, Kingsfield and Darkwyn are accepted. Don't let guests in from other regions.\n \r\nDeny any entrant with a false expiration date or wrong region. Send the impostors swimming in the moat!\r\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2bcc46f96ebffcd4dba20ca331e2ccbc, type: 2}
   m_sharedMaterial: {fileID: 6569626652975734383, guid: 2bcc46f96ebffcd4dba20ca331e2ccbc, type: 2}
@@ -92,8 +92,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 22
-  m_fontSizeBase: 22
+  m_fontSize: 21
+  m_fontSizeBase: 21
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -131,7 +131,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: -77.76945, z: -171.01605, w: -128.76212}
+  m_margin: {x: -6.7593384, y: -68.19364, z: -185.09808, w: -149.04037}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0

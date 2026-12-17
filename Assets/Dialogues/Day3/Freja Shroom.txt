@@ -1,5 +1,7 @@
 Invitation, please.
-I was invited to bring desserts for the coronation. Let me in quickly before my chocolates melt!
+I was invited to bring desserts for the coronation. 
+
+Let me in quickly before my chocolates melt!
 INTERROGATION
 ENDWELCOME
 Welcome!

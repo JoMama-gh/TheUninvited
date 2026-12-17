@@ -1,5 +1,7 @@
 Invitation, please.
-Here are my documents. I was invited to keep the new king safe during the coronation.
+Here are my documents. 
+
+I was invited to keep the new king safe during the coronation.
 INTERROGATION
 ENDWELCOME
 Welcome to the party!

@@ -1,5 +1,7 @@
 Invitation, please.
-I was invited to entertain the crowd! You see, it is better to be a witty fool than a foolish wit!
+I was invited to entertain the crowd! 
+
+You see, it is better to be a witty fool than a foolish wit! Ha ha!
 INTERROGATION
 ENDWELCOME
 Welcome to the party!

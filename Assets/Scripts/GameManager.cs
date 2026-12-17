@@ -29,12 +29,15 @@ public class GameManager : MonoBehaviour {
     [SerializeField] TextMeshProUGUI scrollText;
     [SerializeField] TextMeshProUGUI rulebookText;
 
+    [SerializeField] List<GameObject> eveningUIObjects = new List<GameObject>();
     public Animator crystalballanimator;
     public Animator bell;
+    public Animator crowdcoming;
     public GameObject crystalballsmoke;
     public GameObject Gameopeningimage;
     public GameObject GameopeningTexts;
     public GameObject MorningImageDay1;
+    public GameObject InstructionsImage;
     public Animator guesttomoat;
 
 
@@ -89,6 +92,7 @@ public class GameManager : MonoBehaviour {
     }
 
     IEnumerator RunGame() {
+        AudioFW.PlayLoop("GameEndHappy");
         // TODO: start-of-game events?
         print("Starting game");
         yield return new WaitUntil(() => !UIdialogopen);
@@ -99,10 +103,17 @@ public class GameManager : MonoBehaviour {
         UIdialogopen = true;
         yield return new WaitUntil(() => !UIdialogopen);
         GameopeningTexts.SetActive(false);
+      
         MorningImageDay1.SetActive(true);
         UIdialogopen = true;
         yield return new WaitUntil(() => !UIdialogopen);
         MorningImageDay1.SetActive(false);
+
+        InstructionsImage.SetActive(true);
+        UIdialogopen = true;
+        yield return new WaitUntil(() => !UIdialogopen);
+        InstructionsImage.SetActive(false);
+        AudioFW.StopLoop("GameEndHappy");
 
 
         for (int day = 0; day < days.Count; day++) {
@@ -114,6 +125,7 @@ public class GameManager : MonoBehaviour {
     IEnumerator RunDay(DayData day)
     {
         AudioFW.PlayLoop("DayStart");
+        crowdcoming.Play("Crowd-coming",0,0);
         // TODO: play animation
         scrollText.text = day.scrolldata.text;
         rulebookText.text = day.rulebookdata.text;
@@ -126,10 +138,12 @@ public class GameManager : MonoBehaviour {
             yield return RunGuest(day.arrivingGuests[guestIdx]);
         }
         AudioFW.StopLoop("GameBackground");
+
         yield return new WaitForSeconds(1f);
         // yield return new WaitUntil(() => dayOver);
         // TODO: end day stuff
-        var eveningImage = GameObject.Find(day.eveningImageObjName);
+        //var eveningImage = GameObject.Find(day.eveningImageObjName);
+        var eveningImage = eveningUIObjects.Find(x => x.name == day.eveningImageObjName);
         if (eveningImage != null)
         {
             eveningImage.SetActive(true);
@@ -137,6 +151,7 @@ public class GameManager : MonoBehaviour {
             yield return new WaitUntil(() => !UIdialogopen);
             eveningImage.SetActive(false);
         }
+
     }
 
     IEnumerator RunGuest(GuestData guest)
@@ -145,7 +160,7 @@ public class GameManager : MonoBehaviour {
         AudioFW.Play("Bell");
 
         bell.Play("Bell-animation");
-        yield return new WaitForSeconds(5f);
+        yield return new WaitForSeconds(4f);
   
 
 
@@ -214,6 +229,7 @@ public class GameManager : MonoBehaviour {
 
         // TODO: guest departure
         guestVisual.gameObject.SetActive(false);
+        dialogues.ClearDialog();
         print(guest.characterName + " left the chat");
 
         if ((current == GuestOutCome.Welcome && !guest.shouldAllowIn) ||

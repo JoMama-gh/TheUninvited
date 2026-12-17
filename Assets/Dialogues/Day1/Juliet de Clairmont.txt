@@ -1,5 +1,7 @@
 Invitation, please.
-Here. I'm coming to help with the coronation arrangements. Could you speed things up? I'm in a hurry.
+Here. I'm coming to help with the coronation arrangements. 
+
+Could you speed things up? I'm in a hurry.
 INTERROGATION
 ENDWELCOME
 Welcome to the party!

@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InvitationData
   personName: Sten Falkenberg
   expirationDate: 11.6.
-  picture: {fileID: 0}
+  picture: {fileID: 477477520219984150, guid: 092ea368a8c5ee04a9a7dfbcd1199631, type: 3}
   region: {fileID: 11400000, guid: 1a2bbd7faa50c8846a11e47b3736a6fa, type: 2}
   title: {fileID: 11400000, guid: 3466c3f1f0902604bafd28826fdda78a, type: 2}
   seal: {fileID: 882261037500093962, guid: cd2185d5aed0bf242b0742dbb1e33875, type: 3}

@@ -2,7 +2,9 @@ Invitation, please.
 Here you go. I'm so excited to see the coronation!
 INTERROGATION
 Invitation seems to have a wrong date?
-Listen, I just bought it from the black market - was really expensive! Please let me in! 
+Listen, I just bought it from the black market. 
+
+It was really expensive! Please let me in! 
 
 I won't cause any trouble. I'm just a big fan of LowKi and want to see the show!
 ENDWELCOME

@@ -39,6 +39,10 @@ public class Dialogues : MonoBehaviour
         }
 
     }
+    public void ClearDialog()
+    {
+        dialogueDisplay.text = "";
+    }
     public IEnumerator RunDialogue(List<string> lines) {
         // TODO: disable UI interaction while dialogue is running
         bool playerSpeaking = true;
@@ -48,7 +52,7 @@ public class Dialogues : MonoBehaviour
                 continue;
             }
 
-            dialogueDisplay.text = (playerSpeaking ? "" : "") + line;
+            dialogueDisplay.text = (playerSpeaking ? "<color=\"white\">" : "<color=\"black\">") + line +"</color>";
             playerSpeaking = !playerSpeaking;
             yield return new WaitForSeconds(4f);
         }

@@ -5,6 +5,8 @@ INTERROGATION
 Your portrait does look quite odd?
 I hear that a lot. I'm afraid the artist was drunk while doing that.
 ENDWELCOME
-Welcome to the party! You should get a new portrait for the future. It's really bad...
+Welcome to the party! 
+
+You should get a new portrait for the future. It's really bad...
 ENDNOPE
-Your documents are not right. I'm sorry, but maybe mudddy swim in the moat will make them more accurate...?
+Your documents are not right. Maybe mudddy swim will make them more accurate...?
