@@ -33,12 +33,14 @@ public class GameManager : MonoBehaviour {
     public Animator crystalballanimator;
     public Animator bell;
     public Animator crowdcoming;
+    public Animator guestToMoat;
+    public Animator guestToParty;
+    public Animator stamp;
     public GameObject crystalballsmoke;
     public GameObject Gameopeningimage;
     public GameObject GameopeningTexts;
     public GameObject MorningImageDay1;
     public GameObject InstructionsImage;
-    public Animator guesttomoat;
 
 
     // [SerializeField] int currentDay = 0; // visible just for debug
@@ -211,14 +213,26 @@ public class GameManager : MonoBehaviour {
         // wait for guest handling logic to call EndGuestInteraction()
         yield return new WaitUntil(() => guestInteractionOver);
         guestInteractionOver = false;
-        yield return new WaitForSeconds(0.5f);
+
+        if (current == GuestOutCome.Nope)
+        {
+            guestToMoat.Play("GuestToMoat0000", 0, 0);
+
+        }
+        if (current == GuestOutCome.Welcome)
+        {
+            guestToParty.Play("GuestToParty0000", 0, 0);
+
+        }
+
+        yield return new WaitForSeconds(0.2f);
         // TODO: disable guest interaction UI
         InvitationTexts.transform.parent.gameObject.SetActive(false);
-        yield return new WaitForSeconds(0.5f);
+        yield return new WaitForSeconds(0.2f);
         LicenceTexts.transform.parent.gameObject.SetActive(false);
-        yield return new WaitForSeconds(0.5f);
+        yield return new WaitForSeconds(0.2f);
         LicenceTexts.transform.parent.gameObject.SetActive(false);
-        yield return new WaitForSeconds(0.5f);
+        yield return new WaitForSeconds(0.2f);
 
 
         if (current == GuestOutCome.Undisided)
@@ -232,9 +246,10 @@ public class GameManager : MonoBehaviour {
         dialogues.ClearDialog();
         print(guest.characterName + " left the chat");
 
-        if ((current == GuestOutCome.Welcome && !guest.shouldAllowIn) ||
-
+        if ((current == GuestOutCome.Welcome && !guest.shouldAllowIn)
+            ||
             (current == GuestOutCome.Nope && guest.shouldAllowIn))
+
 
         {
             AudioFW.Play("CrystalBall");
@@ -255,15 +270,20 @@ public bool shouldAllowIn = true;
 
     public void LetGuestIn(bool allowed)
     {
-      if (allowed)
+        if (allowed)
         {
             AudioFW.Play("Seal");
-           current = GuestOutCome.Welcome;
-           
+            stamp.Play("StampTool0000");
+            current = GuestOutCome.Welcome;
+
         }
-      else { current = GuestOutCome.Nope; }
-        AudioFW.Play("Handle");
+        else { current = GuestOutCome.Nope;
+            AudioFW.Play("Handle");
+        }
+        
+
+
 
     }
-   }
+}
    
