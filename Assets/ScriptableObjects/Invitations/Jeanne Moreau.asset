@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InvitationData
   personName: Jeanne Moreau
   expirationDate: 12.6.
-  picture: {fileID: -5697869163632447063, guid: 2c9ef1b4d3749074aa2ed46798695d73, type: 3}
+  picture: {fileID: 6151068554280529762, guid: 3dd6c9fc883b0174a85b8b7bee7a678f, type: 3}
   region: {fileID: 11400000, guid: 5fc967f4c4e66e24395954f40dcd5bf3, type: 2}
   title: {fileID: 11400000, guid: b0f0eac8f203ec84c82690a2e8af5718, type: 2}
   seal: {fileID: -5566150334110202567, guid: 0f81c25f5657bbd45a7670d3cd27b83f, type: 3}

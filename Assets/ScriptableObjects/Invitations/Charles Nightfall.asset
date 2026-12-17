@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InvitationData
   personName: Charles Nightfall
   expirationDate: 14.6.
-  picture: {fileID: -6913063314106010606, guid: 879f237077db82c42b6b41ed05a1b9bf, type: 3}
+  picture: {fileID: 1683664359082337044, guid: d99768e1323cac2409782f90ab14a208, type: 3}
   region: {fileID: 11400000, guid: 605d7f6753ccd9446a02dfd403a810e2, type: 2}
   title: {fileID: 11400000, guid: ef362147a6f199d4fa6ba69d84c04363, type: 2}
   seal: {fileID: -1905175489289942998, guid: cd214d0c7ed174843906bf44b1d5c38c, type: 3}

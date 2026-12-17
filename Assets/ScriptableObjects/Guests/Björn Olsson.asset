@@ -20,6 +20,6 @@ MonoBehaviour:
   crystalFailText: {fileID: 4900000, guid: 4f840f03ecb2d57459f09194db30e219, type: 3}
   invitation: {fileID: 0}
   workLicense: {fileID: 0}
-  photo: {fileID: 6550229403945522988, guid: 25348267f97c1084a95e370297f0cebc, type: 3}
+  photo: {fileID: -190674856530511424, guid: 091700c52f0ec25418fc25c6795bc91d, type: 3}
   weaponCertificate: {fileID: 0}
   shouldAllowIn: 1

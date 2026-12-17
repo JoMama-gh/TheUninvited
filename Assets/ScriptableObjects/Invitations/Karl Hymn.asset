@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InvitationData
   personName: Karl Hymn
   expirationDate: 15.6.
-  picture: {fileID: 5995646942441941477, guid: 6c2c7b2df9edb8149be4ac5a229a0ca6, type: 3}
+  picture: {fileID: -5032752443020853820, guid: a1d1e17cc64d00c429764c46fadbd791, type: 3}
   region: {fileID: 11400000, guid: 422100488d9c941e3bbf4b9e1e84a07a, type: 2}
   title: {fileID: 11400000, guid: d2d3b4e5f1bcab549b2eb28c15ac6d0a, type: 2}
   seal: {fileID: -2775538712090282509, guid: a5e34c4ca95c9984bb384fc1f9a6ddef, type: 3}

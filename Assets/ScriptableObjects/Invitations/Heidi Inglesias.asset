@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InvitationData
   personName: Heidi Inglesias
   expirationDate: 14.6.
-  picture: {fileID: -503758517651421230, guid: 64935c01fc7f1344cb0e4f9748404c03, type: 3}
+  picture: {fileID: -7403976258361645927, guid: 446fa2ccf8690674fa5c13a5e7b68036, type: 3}
   region: {fileID: 11400000, guid: 605d7f6753ccd9446a02dfd403a810e2, type: 2}
   title: {fileID: 11400000, guid: 3dc44f5e74ca5654f9534c099ab17076, type: 2}
   seal: {fileID: -1905175489289942998, guid: cd214d0c7ed174843906bf44b1d5c38c, type: 3}

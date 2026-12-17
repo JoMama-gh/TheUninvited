@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InvitationData
   personName: Emma Hymn
   expirationDate: 16.6.
-  picture: {fileID: -7225288347469428764, guid: d1233579258e67c43b30803e6bc5c624, type: 3}
+  picture: {fileID: -1865386821685109375, guid: 96996a5e2a11f5242bd500741024b7b7, type: 3}
   region: {fileID: 11400000, guid: 422100488d9c941e3bbf4b9e1e84a07a, type: 2}
   title: {fileID: 11400000, guid: d2d3b4e5f1bcab549b2eb28c15ac6d0a, type: 2}
   seal: {fileID: -2775538712090282509, guid: a5e34c4ca95c9984bb384fc1f9a6ddef, type: 3}

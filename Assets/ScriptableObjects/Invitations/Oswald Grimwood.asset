@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InvitationData
   personName: Oswald Grimwood
   expirationDate: 16.6.
-  picture: {fileID: 5092474665577430184, guid: 2bf2306a719a5eb479125bd3458bf919, type: 3}
+  picture: {fileID: 3198137919912133585, guid: d774b738e1d32604d86280f0d8b6a76a, type: 3}
   region: {fileID: 11400000, guid: 605d7f6753ccd9446a02dfd403a810e2, type: 2}
   title: {fileID: 11400000, guid: 5755c35adecf3144ba1793b22def52ab, type: 2}
   seal: {fileID: -1905175489289942998, guid: cd214d0c7ed174843906bf44b1d5c38c, type: 3}

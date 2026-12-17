@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InvitationData
   personName: Isabella Lancaster
   expirationDate: 14.6.
-  picture: {fileID: 1157204252694098682, guid: 340dcacfea9085746a5ce5a6c385414f, type: 3}
+  picture: {fileID: 0}
   region: {fileID: 11400000, guid: 9da39698044e299419d779efc4706231, type: 2}
   title: {fileID: 11400000, guid: 9fcf4af93ae9eb44eb32d69d6557e29d, type: 2}
   seal: {fileID: 2436594637518469725, guid: e2d363acbb813aa4aa5294e5ef9851a2, type: 3}

@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InvitationData
   personName: George Guard
   expirationDate: 14.6.
-  picture: {fileID: -6620857786081273714, guid: 9e72a5428fd987641b067132c083831c, type: 3}
+  picture: {fileID: 1120699635689956227, guid: 28e9cdfd70ab4d54d97f0fa86af8e6f7, type: 3}
   region: {fileID: 11400000, guid: 879b5e9d2da63ae46b39cae674e0547f, type: 2}
   title: {fileID: 11400000, guid: ef362147a6f199d4fa6ba69d84c04363, type: 2}
   seal: {fileID: -3070805531719022386, guid: 58a2b8588306fce4b92cd3b39e6800f5, type: 3}

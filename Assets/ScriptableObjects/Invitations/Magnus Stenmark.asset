@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InvitationData
   personName: Magnus Stenmark
   expirationDate: 16.6.
-  picture: {fileID: 5092474665577430184, guid: 2bf2306a719a5eb479125bd3458bf919, type: 3}
+  picture: {fileID: 9155085443682776277, guid: 6e28abe8a87aed3498f921f397b63053, type: 3}
   region: {fileID: 11400000, guid: 422100488d9c941e3bbf4b9e1e84a07a, type: 2}
   title: {fileID: 11400000, guid: 5755c35adecf3144ba1793b22def52ab, type: 2}
   seal: {fileID: -2775538712090282509, guid: a5e34c4ca95c9984bb384fc1f9a6ddef, type: 3}

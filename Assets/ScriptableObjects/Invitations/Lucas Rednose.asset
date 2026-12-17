@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InvitationData
   personName: Lucas Rednose
   expirationDate: 11.6.
-  picture: {fileID: 5995646942441941477, guid: 6c2c7b2df9edb8149be4ac5a229a0ca6, type: 3}
+  picture: {fileID: 6384012890100097016, guid: 3935bec5c55a8a5478801d5b859c6973, type: 3}
   region: {fileID: 11400000, guid: 9da39698044e299419d779efc4706231, type: 2}
   title: {fileID: 11400000, guid: 86bf51297d35665438338bfee477b231, type: 2}
   seal: {fileID: 2436594637518469725, guid: e2d363acbb813aa4aa5294e5ef9851a2, type: 3}

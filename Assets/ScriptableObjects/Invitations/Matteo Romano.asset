@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InvitationData
   personName: Matteo Romano
   expirationDate: 14.6.
-  picture: {fileID: 8600936194142760570, guid: 744b44bfd2c95134d8fe3659ec9ba6ef, type: 3}
+  picture: {fileID: -3640987582179569067, guid: efabaa456e50da44395442f1b79e5590, type: 3}
   region: {fileID: 11400000, guid: 605d7f6753ccd9446a02dfd403a810e2, type: 2}
   title: {fileID: 11400000, guid: dbcb980b1b74d434dbf557bc8d34efb1, type: 2}
   seal: {fileID: -1905175489289942998, guid: cd214d0c7ed174843906bf44b1d5c38c, type: 3}

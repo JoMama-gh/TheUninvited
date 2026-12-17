@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InvitationData
   personName: Gandalf the White
   expirationDate: 15.6.
-  picture: {fileID: -6033911691745692149, guid: da17bd19d23e9664b9a5cbee99f7a5a5, type: 3}
+  picture: {fileID: -6902103756547063150, guid: 9ffff5332682eb245825d670a6f67d33, type: 3}
   region: {fileID: 11400000, guid: 9da39698044e299419d779efc4706231, type: 2}
   title: {fileID: 11400000, guid: f7c801a2e3eeac04c9cb04b31f286cab, type: 2}
   seal: {fileID: 2436594637518469725, guid: e2d363acbb813aa4aa5294e5ef9851a2, type: 3}

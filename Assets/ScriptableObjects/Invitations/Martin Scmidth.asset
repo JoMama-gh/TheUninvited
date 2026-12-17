@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InvitationData
   personName: Martin Scmidth
   expirationDate: 11.6.
-  picture: {fileID: -6759228436200046179, guid: 73112cd4e51af804d9a8707661cb5ec2, type: 3}
+  picture: {fileID: 0}
   region: {fileID: 11400000, guid: 605d7f6753ccd9446a02dfd403a810e2, type: 2}
   title: {fileID: 11400000, guid: 912a3d9583f0a464dbd1e88f22e870a1, type: 2}
   seal: {fileID: -1905175489289942998, guid: cd214d0c7ed174843906bf44b1d5c38c, type: 3}
